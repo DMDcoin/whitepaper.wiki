@@ -1,4 +1,4 @@
-Here's a repository of the DMD Diamond Blockchain Version-4 (DMD v4.0) whitepaper. 
+**Here's a repository of the DMD Diamond Blockchain Version-4 (DMD v4.0) whitepaper!**
 
 DMDv4 is currently at the Alpha stage of testing. More developments are undergoing, and every day, we are moving closer to the beta stage. 
 
