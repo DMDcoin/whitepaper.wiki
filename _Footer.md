@@ -1,1 +1,1 @@
-Your Community Driven Blockchain
+Your Community-Driven Blockchain
