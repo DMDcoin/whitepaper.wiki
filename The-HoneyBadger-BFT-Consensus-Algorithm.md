@@ -1,6 +1,6 @@
 To meet the market demands of speed and security, the DMD team has analyzed different consensus algorithms available today including one of the most promising developments, the Honey Badger Byzantine Fault Tolerant consensus algorithm.
 
-The Honey Badger Byzantine Fault Tolerant (HBBFT) consensus algorithm5 was developed in 2016 by Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song specifically to address the issues of slow transaction times and the difficulties of having synchronous communication on a large global network. After extensive research, the DMD Diamond team has determined that using HBBFT will dramatically increase the efficiency and improve the security of the DMD blockchain.
+The Honey Badger Byzantine Fault Tolerant (HBBFT) consensus algorithm was developed in 2016 by Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song specifically to address the issues of slow transaction times and the difficulties of having synchronous communication on a large global network. After extensive research, the DMD Diamond team has determined that using HBBFT will dramatically increase the efficiency and improve the security of the DMD blockchain.
 
 Advantages of moving to the HBBFT include:
 1. Improved security for Byzantine Fault Tolerance.
