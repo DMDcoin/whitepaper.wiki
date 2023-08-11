@@ -1,12 +1,10 @@
 
 ---> DMD Diamond v1 
-
-
-● Blockchain codebase – (*Bitcoin)
-● Hybrid PoW/PoS – (*Peercoin)
-● Scrypt mining algorithm – (*Litecoin)
-● Random superblocks – (*Luckycoin)
-● Transaction messages – (*Florincoin)
+1. Blockchain codebase – (*Bitcoin)
+2. Hybrid PoW/PoS – (*Peercoin)
+3. Scrypt mining algorithm – (*Litecoin)
+4. Random superblocks – (*Luckycoin)
+5. Transaction messages – (*Florincoin)
 
 
 
