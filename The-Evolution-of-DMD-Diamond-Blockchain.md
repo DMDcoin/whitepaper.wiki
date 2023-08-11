@@ -8,30 +8,30 @@
 
 
 
+
 ---> DMD Diamond v2 
+1. Fixed PoS issues – (*Mintcoin).
+2. Changed mining algorithm to Groestl (*Groestlcoin).
+3. Removed superblocks for security concerns.
+4. Changed coin economic setup from an 8-year to a 40+ year timeframe.
 
 
-● Fixed PoS issues – (*Mintcoin).
-● Changed mining algorithm to Groestl (*Groestlcoin).
-● Removed superblocks for security concerns.
-● Changed coin economic setup from an 8-year to a 40+ year timeframe.
 
 
 ---> DMD Diamond v3 
+1. Changed from PoW/PoS to PoS/Masternode technology – (*DASH,*PIVX).
+2. Removed transaction messages.
 
 
-● Changed from PoW/PoS to PoS/Masternode technology – (*DASH,*PIVX).
-● Removed transaction messages.
+
 
 
 ---> DMD Diamond v4 
-
-
-● Changed blockchain codebase from Bitcoin to Ethereum (*OpenEthereum).
-● Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family (*POA Network,*original HBBFT research paper https://eprint.iacr.org/2016/199.pdf)).
-● Added POSDAO validator election contracts. (*xDAI, *LUKSO)
-● Expanded coin economic system into a sustainable infinite timeframe one that reinserts abandoned/unclaimed coins and fees (an industry first).
-● Removed masternodes.
+1. Changed blockchain codebase from Bitcoin to Ethereum (*OpenEthereum).
+2. Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family (*POA Network,*original HBBFT research paper https://eprint.iacr.org/2016/199.pdf)).
+3. Added POSDAO validator election contracts. (*xDAI, *LUKSO)
+4. Expanded coin economic system into a sustainable infinite timeframe one that reinserts abandoned/unclaimed coins and fees (an industry first).
+5. Removed masternodes.
 
 
 Аs true believers of open source, we credit the projects, our implementations are based on with more or less adaptation and adjustment by our own team towards the needs of the DMD Diamond project.
