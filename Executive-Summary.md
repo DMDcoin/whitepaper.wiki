@@ -1,5 +1,5 @@
 
-**................."DMD Diamond Blockchain --->Combining the best of Bitcoin, Ethereum, and beyond to ensure the long-term viability of the DMD Diamond blockchain.”**
+**"DMD Diamond Blockchain ---> Combining the best of Bitcoin, Ethereum, and beyond to ensure the long-term viability of the DMD Diamond blockchain.”**
 
 
 
