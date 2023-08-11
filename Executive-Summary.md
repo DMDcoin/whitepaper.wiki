@@ -28,8 +28,7 @@ DMDv4 is also the first blockchain that implements sustainable endless coin rewa
 consensus nodes and dPOS stakers while maintaining a coin maximum by utilizing a new
 mechanism that reinserts unclaimed and abandoned coins into circulation after several
 years. This mechanism is designed for the long-term limitless growth of the networks and
-prevents a possible imbalance within scarce-supply coin ecosystems. (More Details in
-sections 5 and 5.5 under DMD Diamond Coin Economy)
+prevents a possible imbalance within scarce-supply coin ecosystems.
 
 Moving with the industry's progress, the DMD Diamond team has implemented changes
 that allow interoperability between DMD and other blockchains, using an addressing
