@@ -1,0 +1,33 @@
+
+
+---> DMD Diamond v1 
+● Blockchain codebase – (*Bitcoin)
+● Hybrid PoW/PoS – (*Peercoin)
+● Scrypt mining algorithm – (*Litecoin)
+● Random superblocks – (*Luckycoin)
+● Transaction messages – (*Florincoin)
+
+---> DMD Diamond v2 
+● Fixed PoS issues – (*Mintcoin).
+● Changed mining algorithm to Groestl (*Groestlcoin).
+● Removed superblocks for security concerns.
+● Changed coin economic setup from an 8-year to a 40+ year timeframe.
+
+---> DMD Diamond v3 
+● Changed from PoW/PoS to PoS/Masternode technology – (*DASH,*PIVX).
+● Removed transaction messages.
+
+---> DMD Diamond v4 
+● Changed blockchain codebase from Bitcoin to Ethereum (*OpenEthereum).
+● Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family (*POA Network,*original HBBFT research paper https://eprint.iacr.org/2016/199.pdf)).
+● Added POSDAO validator election contracts. (*xDAI, *LUKSO)
+● Expanded coin economic system into a sustainable infinite timeframe one that reinserts abandoned/unclaimed coins and fees (an industry first).
+● Removed masternodes.
+
+
+Аs true believers of open source, we credit the projects, our implementations are based on with more or less adaptation and adjustment by our own team towards the needs of the DMD Diamond project.
+
+DMD Diamond blockchain has always been known for its reputable team and constant development, as well as the scarcity of the coin and the fierce loyalty of the coin holders. The move to on-chain governance will finally set in motion the formal mechanisms that ensure that the community truly owns the network and that DMD Diamond can continue to be reliable and future proof.
+
+This upgrade provides the value that was promised at the very beginning of the crypto craze — a trusted coin that has long term viability and isn’t just a trading scheme that will need to be replaced in the future. By building in its own governance and the capabilities for upgrading itself, DMD stands out as a crypto project that takes a forward-thinking approach to robustness and trust and follows the old-school logic of no ICO and no pre-mine, just a purely open, decentralized, fully-featured blockchain.
+
