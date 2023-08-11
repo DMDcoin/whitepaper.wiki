@@ -12,3 +12,4 @@ Advantages of moving to the HBBFT include:
 7. Identification and elimination of malicious nodes.
 8. Ability to implement dynamic block times.
 
+
