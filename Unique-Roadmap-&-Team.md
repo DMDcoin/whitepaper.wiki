@@ -14,7 +14,7 @@
 
 **DMD v4.1:** DMDv4.1 core content will be on-chain governance systems (DMDDAO) that interact with staking contracts for voting weights.
 
-**--> ** Future goals are set and voted on by the stakeholders and DAO participants.
+**Note** Future goals are set and voted on by the stakeholders and DAO participants.
 
 
 **Possible future goals:**
