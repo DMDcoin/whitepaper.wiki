@@ -20,4 +20,4 @@ Diamond DMDv4 uses a suite of technologies that integrate the latest proven tech
 
 ● The consensus mechanism, in this case, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol, determines the transaction validation rules. HBBFT is used in combination with a POSDAO election of nodes for distributed and secure transaction validation.
 
-![Screenshot_20230812_201104_Drive](https://github.com/DMDcoin/whitepaper/assets/122611862/62163ee3-45ee-4257-bd29-126b1dbec500)
+
