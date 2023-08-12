@@ -1,3 +1,5 @@
+## Roadmap
+
 ![Screenshot_20230812_222049_Drive](https://github.com/DMDcoin/whitepaper/assets/122611862/56cf144b-c17c-4b63-92d7-2e6e33ca53a5)
 
 **Done**: White Paper DMD Diamond releases its v4 White Paper.
@@ -14,7 +16,9 @@
 
 **--> ** Future goals are set and voted on by the stakeholders and DAO participants.
 
+
 **Possible future goals:**
+
 ● Message Bridge
 
 (AMB) development: A bridge designed for universal cross-chain data transfer.
@@ -27,6 +31,7 @@ Additionally, we know third party projects which are in development to be launch
 
 
 **Examples:**
+
 **• uniq.diamonds** - a project from blockserv.at that create a NFT collector game that let u create unique NFT diamonds out of DMD coins
 
 **• uniq.directory**
