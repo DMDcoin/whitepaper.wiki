@@ -96,5 +96,5 @@ Diamond DMDv4 participants can potentially be one of three types:
 
 Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux). Read more on the validator requirements in the Validators section. It is possible to hold DMDv4 coins without staking or participating actively in the network.
 
-![Screenshot_20230812_212941_Drive](https://github.com/DMDcoin/whitepaper/assets/122611862/f437c1e2-3cc3-4544-94e2-8e72d97d172a)
+
 
