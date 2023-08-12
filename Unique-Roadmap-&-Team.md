@@ -12,11 +12,14 @@ Leading the vision and research on the mechanics and technology of the coin, Hel
 ### Thomas Haller, Chief Technical Officer (CTO)
 Bringing deep experience in software development and blockchain, Thomas provides technical guidance for the implementation of the DMD technology.
 
+### Dieter Biernat, The Website Expert
+In charge of the blockchain's website and online-marketing.
+
 ### Braineeq, Social Media, Community Interactions, and Content Creator
 Braineeq brings many years of experience in content writing and community management in the blockchain ecosystem, hence blowing the trumpet of the DMD diamond blockchain and its usecases to the whole world. 
 
-### Dr. David Forstenlechner, contributor
+### Dr. David Forstenlechner, The HBBFT Protocol Expert
 David brings more than 15 years of software development experience to the project as a contributor.
 
-### Dietmar Hofer, contributor
-An expert in complex software development projects, Dietmar brings his expertise to create the most advanced blockchain technology features to the project.
+### Shveicar, supporter.
+Supporting DMD diamond blockchain selflessly 
