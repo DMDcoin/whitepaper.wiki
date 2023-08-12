@@ -1,5 +1,5 @@
 
-**"-----> Combining the best of Bitcoin, Ethereum, and beyond to ensure the long-term viability of the DMD Diamond blockchain.”**
+## "Combining the Best of Bitcoin, Ethereum, and Beyond to Ensure the Long-term Viability of the DMD Diamond Blockchain.”
 
 Being one of the oldest projects on the cryptocurrency market, the DMD Diamond blockchain has
 undergone several significant changes in its architecture as a response to the constantly
