@@ -1,32 +1,22 @@
 
----> DMD Diamond v1 
+## DMD Diamond v1 
 1. Blockchain codebase – (*Bitcoin)
 2. Hybrid PoW/PoS – (*Peercoin)
 3. Scrypt mining algorithm – (*Litecoin)
 4. Random superblocks – (*Luckycoin)
 5. Transaction messages – (*Florincoin)
 
-
-
-
----> DMD Diamond v2 
+## DMD Diamond v2 
 1. Fixed PoS issues – (*Mintcoin).
 2. Changed mining algorithm to Groestl (*Groestlcoin).
 3. Removed superblocks for security concerns.
 4. Changed coin economic setup from an 8-year to a 40+ year timeframe.
 
-
-
-
----> DMD Diamond v3 
+## DMD Diamond v3 
 1. Changed from PoW/PoS to PoS/Masternode technology – (*DASH,*PIVX).
 2. Removed transaction messages.
 
-
-
-
-
----> DMD Diamond v4 
+## DMD Diamond v4 
 1. Changed blockchain codebase from Bitcoin to Ethereum (*OpenEthereum).
 2. Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family (*POA Network,*original HBBFT research paper https://eprint.iacr.org/2016/199.pdf)).
 3. Added POSDAO validator election contracts. (*xDAI, *LUKSO)
