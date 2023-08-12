@@ -32,7 +32,7 @@ Additionally, we know third party projects which are in development to be launch
 
 **Examples:**
 
-**• uniq.diamonds** - a project from blockserv.at that create a NFT collector game that let u create unique NFT diamonds out of DMD coins
+**• uniq.diamonds** - a project from Blockserv.at that create a NFT collector game that let you create unique NFT diamonds out of DMD coins
 
 **• uniq.directory**
 
