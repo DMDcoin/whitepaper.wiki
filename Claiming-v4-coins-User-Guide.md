@@ -1,6 +1,6 @@
 # Claiming
 
-### Claiming v4 coins user guide
+### **Claiming v4 coins user guide**
 
 Before the launch of DMD v4 mainnet, a snapshot block for DMD v3 will be created. The announcement of the block will happen at least 2 weeks in advance. The snapshot will happen around 1 week before launch of mainnet. During this time, all exchanges supporting DMD v4 will halt deposits and withdrawals.
 
