@@ -10,10 +10,11 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 
 ### Important information
 
-1. V3 coins have 1to1 value to V4 coins, so for every 1 DMD from the version 3 you will get 1 DMD from the version 4.
-2. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity
-3. We recommend copying the v4 address you want to claim to from the wallet manager in order to avoid differences in the address formats and case-sensitive aspect.
-4. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins
+1. Set up a wallet that can accept DMDv4. Any Ethereum-compatible wallet can accept DMDv4. Minerva Wallet includes DMDv4 as one of its supported coins by default.
+2. V3 coins have 1to1 value to V4 coins, so for every 1 DMD from the version 3 you will get 1 DMD from the version 4.
+3. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity
+4. We recommend copying the v4 address you want to claim to from the wallet manager in order to avoid differences in the address formats and case-sensitive aspect.
+5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins
 
 ### Claiming steps
 
