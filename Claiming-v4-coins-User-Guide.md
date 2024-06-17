@@ -1,5 +1,3 @@
-## Claiming v4 coins user guide
-
 Before the launch of DMD v4 mainnet, a snapshot block for DMD v3 will be created. The announcement of the block will happen at least 2 weeks in advance. The snapshot will happen around 1 week before launch of mainnet. During this time, all exchanges supporting DMD v4 will halt deposits and withdrawals.
 
 To make the claiming process easier, users should consolidate their DMD v3 coins into fewer addresses. Each address must be claimed separately, so if you hold funds across 10 addresses, you’ll need to claim them 10 times. Manual claiming can only be done for coins held in a DMDv3 wallet, where you have access to the linked private keys.
