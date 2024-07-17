@@ -56,7 +56,7 @@ Important note: We can process all Signatures that start with ‘I’ or ‘H’
 
 ![Image.png](https://lh7-us.googleusercontent.com/T7D7ltkyBb49zWhjY4e_HSZqSsSx402GCqVI6XVrnyd6gsi-X67yIA-hFqc4tvZecDxzlqOBC6_7e5h4wYAW3QybQR4SxYvxDImh30lgzmd6w1sAcxP-GZLIq05pJe_EdnoiOkrEJ_wVQ1bkXURTts4)
 
-12. Enter your v4 address, which was specified in the massage you’ve signed from v3 wallet. Please note, if the address is in incorrect format, you will get the error message like this:
+12. Enter your v4 address, which was specified in the message you’ve signed from v3 wallet. Please note, if the address is in incorrect format, you will get the error message like this:
 
 ![Image.png](https://lh7-us.googleusercontent.com/v-3VTSsIN9mS_qOsz8Pu7ll5-Rx3x7HtETqqrvDKYAp31NYaklO008fKhL0BACodL_XpHi64AJuheecloamyYuy-e7CEaTqZcK4L0p0480AyK23WVcwUrtCofgZL3FH2D8Xcc4kpQHSX4nXppGZ_b0A)
 
