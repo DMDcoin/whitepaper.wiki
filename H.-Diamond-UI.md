@@ -1,9 +1,9 @@
 
 # Diamond UI
 
-### 1.0 GENERAL INFORMATION
+### H.1 GENERAL INFORMATION
 
-#### 1.1 System Overview
+#### H.1.1 System Overview
 
 **Diamond UI** is a unified platform for the DMD community’s operations. It gives access to the validator candidates list, Epoch and Network statistics, DMD news and partners, Decentralized Autonomous Organization decisions, and a personal profile for every network participant. The user has the ability to lock coins in staking mode, receive rewards, unstake the coins and many other operations.
 
@@ -11,7 +11,7 @@ The web application is created with the purpose of providing an understandable a
 
 The DAO is part of the new Diamond UI, but it is a separate module from the user flow point of view, so you can see the User Guide for the functionality [here](https://github.com/DMDcoin/whitepaper/wiki/7.-Decentralized-Autonomous-Organization).
 
-#### 1.2 User Access Levels
+#### H.1.2 User Access Levels
 
 **User, who doesn’t connect a wallet:** the user who has access to the Staking UI Homepage, which contains network/epoch statistics, the validator candidates list with the detailed page, and the DAO proposal list with voting details.
 
@@ -24,13 +24,13 @@ The DAO is part of the new Diamond UI, but it is a separate module from the user
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/c6c3dd7c-e2f8-487f-8c60-110e60a79dce">
 
 
-### 2.0 GETTING STARTED
+### H.2 GETTING STARTED
 
 The DMD network allows any full node with 10,000 DMD to become a validator candidate, and any coin holder with at least 100 DMD can stake their coins on validator candidate nodes. In this way, coin holders can signal the nodes they trust most to be reliable or stable, increasing their chance of being selected to be part of the active validator set more often. The maximum DMD per node is 50,000 DMD, either held by the node or staked by DMD coin holders. Up to 438 nodes are possible, based on the amount of DMD in circulation.
 
 Validation rotates among the validation candidates, with 25 being picked randomly every 12 hours, called the Epoch. During the Epoch, the validator nodes use the Honey Badger Byzantine Fault Tolerance consensus protocol to validate transactions, and Epoch rewards are distributed equally among nodes. The distribution algorithm is weighted such that every node will get chosen to be in the Validator Set in proportion to the amount of staking on the node.
 
-#### 2.1 Accessing the Staking Platform
+#### H.2.1 Accessing the Staking Platform
 
 _Option 1_
 
@@ -46,7 +46,7 @@ In this case, you don’t need to interact with our UI page, but you can directl
 
 Some centralized stored data like Grafana statistics could be empty if the centralized servers are offline, but basic interaction with the DMD network for staking purposes will be possible even if all our websites are offline.
 
-#### 2.2 Homepage
+#### H.2.2 Homepage
 
 Users who haven’t connected wallets have access to the main page of the Staking UI with
 
@@ -71,7 +71,7 @@ Once a wallet is connected, the users see their personal profile, where all the 
 9. Network and Epoch statistics (the indexes related to the network and epoch state)
 10. Top 5 validator candidates (top 5 with the highest total stake)
 
-#### 2.3 Create a pool
+#### H.2.3 Create a pool
 
 Any user who meets the conditions to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
 
@@ -84,7 +84,7 @@ After that, a pop-up appears where you can choose the number of coins you want t
 
 After that click the ‘Create’ button. A wallet popup will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the pool creation. After the transaction is completed, the amount appears in the my stake and node stake information, and the voting power is calculated for your stake.
 
-#### 2.4 Remove a pool
+#### H.2.4 Remove a pool
 
 It is possible to remove a pool, but the following conditions must be accomplished: 1) no delegates 2) the validator candidate is not a part of active set. A new pool can never be setup with the same address that was used in a previous pool (by removing empty pools we can exclude them for all data collections and history). To perform the pool removal, click on the ‘Remove node’ button in the personal profile. 
 
@@ -93,7 +93,7 @@ It is possible to remove a pool, but the following conditions must be accomplish
 
 The button appears if the conditions above are accomplished. Moreover, you can’t remove or unstake the part of the pool, the full amount of coins must be removed at once.
 
-#### 2.5 Validator candidate list
+#### H.2.5 Validator candidate list
 
 To see all the available validators, click the Validators candidates tab or the ‘See full list’ button below the Top 5 validator candidates on the Homepage. A list of all validators will be shown. To see more validators, you can click the pagination arrows at the bottom of the page.
 
@@ -109,7 +109,7 @@ Filters for the page include
 - Invalid candidates
 - Candidates I've staked on
 
-#### 2.6 Delegate coins
+#### H.2.6 Delegate coins
 
 To delegate tokens to your desired validator, click the ‘Stake’ button near the validator you wish to delegate on the Validator candidates list page. You can also delegate from the Validator candidate detailed page.
 
@@ -121,7 +121,7 @@ Your tokens are now delegated to the selected validator. You can now see the del
 
 In the next releases, there will be the ability to ‘Redelegate’ the coins from one validator candidate to another. In this case, if you want to move your tokens to a different validator, you can use the ‘Stake’ button. Once you click it, a popup will show up with information about the validators you have already staked coins on and the proposal that you choose the amount you would like to redelegate to the new validator. Click on the ‘Lock coins’ button and approve the transaction in your wallet as you did before. At this point, a popup will appear indicating that the redelegation succeeded.
 
-#### 2.7 Unstake coins
+#### H.2.7 Unstake coins
 
 If you want to remove your tokens from a validator, you can use the ‘Unstake’ button on the Validator candidates list or detailed page. Once you click on it, a popup will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
 ‘Unstake’ button triggers the calculation of DMD you are able to unstake at the moment. You need to unstake them to proceed with the order flow. Click on the ‘Unstake’ button and approve the transaction in your wallet, as you did before. At this point, a popup will appear indicating that the unstake succeeded. 
@@ -138,7 +138,7 @@ To order DMD you need to create a separate unstake request by clicking on ‘Uns
 
 To claim coins, please, click ‘Claim’ button near your stake amount in the validator candidates list. The button appears near your staked coins on the Epoch end. Moreover, you can order your coins from active validator in such a way, that 100 DMD must be left in staking mode, they can be further claimed, once the validator candidate is moved from the active set. 
 
-#### 2.8 Auto-restake
+#### H.2.8 Auto-restake
 
 Every Epoch end all claimable rewards are accredited to the staked balance of the validator and his delegates. It means that there is no additional entity for reward storage, but your rewards are added to the stake and can be further unstaked if needed.
 
@@ -146,7 +146,7 @@ Example:
 
 You have staked 500 DMD on the validator, common reward received is 100 DMD (let’s assume that your reward is 10%). It means that at the next Epoch your stake becomes 510 DMD.
 
-#### 2.9 Validator candidate detailed page
+#### H.2.9 Validator candidate detailed page
 
 You can inspect the main information about every validator on the validator candidate detailed page. Here there are
 
