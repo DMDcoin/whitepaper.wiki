@@ -1,4 +1,4 @@
-## 5.1 **The Components of DMD Diamond v4 Blockchain**
+## E.1 **The Components of DMD Diamond v4 Blockchain**
 
 The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the Honey Badger Byzantine Fault Tolerant consensus protocol combined with the implementation of a POSDAO, a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub
 
@@ -17,7 +17,8 @@ Diamond DMDv4 uses a suite of technologies that integrate the latest proven tech
 ● The consensus mechanism, in this case, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol, determines the transaction validation rules. HBBFT is used in combination with a POSDAO election of nodes for distributed and secure transaction validation.
 
 
-## 5.2 Node Selection Through POSDAO
+## E.2 Node Selection Through POSDAO
+
 
 The Proof-of-Stake Decentralized Autonomous Organization (POSDAO) algorithm is designed to create a decentralized consensus for public blockchains, based on a voting mechanism to elect the active nodes (validators) that participate in block creation. POSDAO provides a leaderless structure that incentivizes validators to act in the best interests of the network. The following picture shows the leaderless block authoring architecture, with POSDAO selecting the validators, and then the validators approving the transactions and receiving the Epoch rewards. 
 
@@ -28,8 +29,11 @@ In DMD, a cap of 438 validator candidates possible because of the scarcity of th
 POSDAO is a highly secure mechanism with protections against breaches, outlined in detail in the POSDAO whitepaper. Participants stake coins to protect the network via electing reliable and stable nodes to take part in the active HBBFT consensus Epoch. Staking tokens allows the participants to earn rewards and take part in on-chain governance.
 
 
-## 5.3 Consensus Mechanism
-### 5.3.1 Lightweight Consensus Mechanism
+## E.3 Consensus Mechanism
+
+
+### E.3.1 Lightweight Consensus Mechanism
+
 The move from Proof-of-Work to a lightweight consensus mechanism is an essential improvement in blockchains and is being undertaken in the Ethereum network as well as in newer blockchains. Proof-of-Work is reliable but it has proven inappropriate for the long-term health of blockchains for three reasons: 
 
 ● high carbon footprint; 
@@ -46,7 +50,7 @@ DMDv4 prevents forking by completely eliminating this problem by utilizing a coo
 
 In Proof-of-Stake, anyone in the network can participate in the network security and governance, and PoS is being used in more recent blockchains, but PoS is still a competitive algorithm and it doesn’t guarantee the performance that the Diamond DMD team was seeking. Therefore, DMDv4 uses the Honey Badger BFT protocol which achieves consensus without competition, sharing rewards among validators, again making this a more distributed and democratized network. The combination of HBBFT with the validator selection mentioned above is the key to achieving high performance and highly distributed ,governance without any trade-offs or compromises.
 
-### 5.3.2 Honey Badger BFT Protocol
+### E.3.2 Honey Badger BFT Protocol
 
 DMDv4 includes the adoption of the best-proven consensus algorithms to date, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol. DMD Diamond v4 is implementing the HBBFT protocol for faster throughput, higher security, dynamic block times, robustness, and elimination of orphan blocks and forking potential. HBBFT allows nodes in a distributed environment to use an asynchronous methodology to reach consensus on transactions. As stated in the Honey Badger BFT whitepaper “In fact, Bitcoin provides terrible performance by distributed systems standards: a transaction takes on average 10 minutes to be committed, and the system as a whole achieves throughput on the order of 10 transactions per second. … the demand for robustness is often closely related to the demand for decentralization— since decentralization would typically require the participation of a large number of diverse participants in a wide-area network.”
 
@@ -66,15 +70,15 @@ With Honey Badger BFT, block finality is immediate, and transactions can be conf
 
 ● No empty blocks are produced. HBBFT approves blocks as quickly or slowly as needed for the blockchain. In the DMDv4 implementation, we will include a heartbeat if there is a long period (10 minutes) with no block production on the chain, but it will be a very small transaction so as not to impact the size of the blockchain.
 
-### 5.3.2.1 HBBFT Features to Guard Against Attacks
+### E.3.2.1 HBBFT Features to Guard Against Attacks
 
 Even when there is heavy traffic, messages can be delivered asynchronously, so information is not lost. Even if a malicious actor is trying to overload the network, or a particular dApp is experiencing a spike for some reason, the network will continue to function, delivering messages as it can. Validators must reach an agreement on transactions while they are encrypted so that no validator can censor particular messages. The contents of the transaction are decrypted only after consensus is confirmed, preventing malicious nodes from selectively approving messages, because the validators can’t know what is in a transaction before they approve it. Malicious nodes can be identified and are reported through a fault log. Networks can then decide the best methods to remove them.
 
-### 5.3.2.2 Instant Block Finality
+### E.3.2.2 Instant Block Finality
 
 The HBBFT protocol provides instant block finality. A block is only produced after the transactions have been finalized by the validating nodes in the network. If a block is signed by the validators, it is finalized, even if it is the latest block. This prevents transitory forking and creates an immutable, immediate ledger of transactions.
 
-### 5.3.2.3 Block validation
+### E.3.2.3 Block validation
 
 HBBFT relies on the following assumptions: 
 
