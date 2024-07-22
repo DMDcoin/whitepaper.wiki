@@ -1,4 +1,4 @@
-## 6.1 DMD Diamond Blockchain Coin Features
+## F.1 DMD Diamond Blockchain Coin Features
 
 **The functions of the DMDv4 coin include:**
 
@@ -16,11 +16,11 @@
 
 In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD tokens from Block explorer as of June 2024, showing the highly distributed nature of the token holdings, with less than half of the tokens being held by the top 100 people in the network.
 
-## 6.2 Issuance of Tokens
+## F.2 Issuance of Tokens
 
 Token issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond White Paper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
 
-### 6.2.1 Coins Rollout & Supply
+### F.2.1 Coins Rollout & Supply
 
 DMD Diamond’s emission model was remodelled with the advent of the second iteration of the core software in 2014. It implied ever-decreasing inflation from a steep 50% APR progressively to around 1% in the years to come. The premise was based on block numbers as signposts for when to introduce changes to the monetary supply. This made it clear and intuitive when and how much the adjustment would have taken place.
 
@@ -30,7 +30,7 @@ To stay true to the previously arranged coin emission there will be a new way of
 
 DMDv4 release coincides with DMD going through Stage 3 of the emission model as outlined in DMDv3 White Paper where issuance of network rewards slow down from 0.5 DMD to 0.157 DMD per block, while annual monetary inflation will fall from 3.5% to 0.96% within the period of approximately 8 years.
 
-## 6.3 Network Initiation 
+## F.3 Network Initiation 
 
 At the release of DMDv4, all smart contracts are initiated in the genesis block, together with information about bootstrapping validators. In order to start the network, a predefined number of nodes must be selected to provide service for the duration of the initial staking Epoch. That process requires a high degree of coordination, therefore the core team serves as the technical enablers of this blockchain and will host a trusted set of DMD Diamond Foundation nodes to launch the network.
 
@@ -38,13 +38,13 @@ There is no monetary advantage for initiating validators, as their pools are emp
 
 Registration to join the new network can take place during the initial Epoch, with full registration taking an effect at the next staking Epochs. 
 
-## 6.4 Migration from DMDv3 to DMDv4 
+## F.4 Migration from DMDv3 to DMDv4 
 
-### 6.4.1 DMDv3 coins to DMDv4 coins claiming guide (https://github.com/DMDcoin/whitepaper/wiki/Claiming-v4-coins-User-Guide)
+### F.4.1 DMDv3 coins to DMDv4 coins claiming guide (https://github.com/DMDcoin/whitepaper/wiki/Claiming-v4-coins-User-Guide)
 
 When you transition to DMDv4, you will also be able to stake DMD on validator nodes for the purpose of earning coins for validation, as well as for voting on proposals in the DAO that will govern the DMD chain. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins.
 
-### 6.4.2 Claiming roadmap
+### F.4.2 Claiming roadmap
 
 ● **Claiming DMDv4 balance within 3 months of release** entitles coin holders to the full amount of coins, with 1 DMDv4 coin for every 1 DMDv3 coin owned by the coin holder. The release of DMDv4 is at least 3 months after the release of this White Paper. The rollout will include a trusted phase at the start to ensure that the first validators on the network are known.
 
@@ -54,7 +54,7 @@ When you transition to DMDv4, you will also be able to stake DMD on validator no
 
 ● **After 5 years**, all leftover coins are redirected to the governance and reinsert pot and the claiming period ends.
 
-## 6.5 Solving the Lost Coins Problem (Previously Treasure Digging)
+## F.5 Solving the Lost Coins Problem (Previously Treasure Digging)
 
 All coins are created at the genesis block and put in different pools for distribution over time through the blockchain rules of DMD. DMDv4 has four pots:
 
@@ -68,7 +68,7 @@ All coins are created at the genesis block and put in different pools for distri
 
 The block rewards that are allocated from the Delta and Reinsert pools are related to the amount of funds in those pools. As the size of the pool reduces, the amount of DMD per transaction will also reduce. Depending on the value of the coins at the time, this may or may not represent a real change in the reward value for the validators.
 
-### 6.5.1 Coins Recovery Schedule
+### F.5.1 Coins Recovery Schedule
 
 ● If a DMDv3 holder does not claim their coins within 3 months of the DMDv4 mainnet release, 25% of the coins are recovered and split between the Reinsert and DAO pools. As of the publication of this White Paper, DMDv3 holders can claim their coins, so in fact, they have 6 months from the date of release of the White Paper to claim DMDv4.
 
@@ -80,6 +80,6 @@ The block rewards that are allocated from the Delta and Reinsert pools are relat
 
 These mechanisms are sustainable over the long term to remove the problem of missing coins, and also to continuously fund the DAO and the Reinsert pool.
 
-## 6.6 Use of Funds
+## F.6 Use of Funds
 
 During the coin rollout, 10% of coins are used to fund the development. In addition, the DAO is funded by 50% of the unclaimed coins in the transition from v3 to v4. The DAO funds will be used to promote the DMD project, as voted on by the community members. Funds can be used for chain upgrade developments, marketing, or any other activity that the coin holders choose to fund based on proposals to the Governance DAO.
