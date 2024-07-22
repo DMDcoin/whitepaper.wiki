@@ -4,7 +4,7 @@ To make the claiming process easier, users should consolidate their DMD v3 coins
 
 Coins held on exchanges can only be claimed by the exchange itself. Users should verify whether their exchange supports the v3 to v4 process and whether they will distribute v4 coins based on the user’s v3 exchange balance. Additionally, after the snapshot block, exchanges may choose to continue supporting DMD v3, but the development team will no longer provide support for v3. Any events occurring after the snapshot block will not impact DMD distribution or claimability on v4.
 
-### Important information
+### I.1 Important information
 
 1. Set up a wallet that can accept DMDv4. Any Ethereum-compatible wallet can accept DMDv4. Minerva Wallet includes DMDv4 as one of its supported coins by default.
 2. V3 coins have 1to1 value to V4 coins, so for every 1 DMD from the version 3 you will get 1 DMD from the version 4.
@@ -12,7 +12,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 4. We recommend copying the v4 address you want to claim to from the wallet manager in order to avoid differences in the address formats and case-sensitive aspect.
 5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins
 
-### Claiming steps
+### I.2 Claiming steps
 
 1. Open your v3 Diamond wallet.
 
