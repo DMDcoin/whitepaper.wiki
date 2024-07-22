@@ -1,12 +1,12 @@
 # DAO
 
-### 7.1 GENERAL INFORMATION
+### G.1 GENERAL INFORMATION
 
-#### 7.1.1 System Overview
+#### G.1.1 System Overview
 
 **DMD Decentralized Autonomous Organization** enables decentralized decision-making, ownership, and governance inside the DMD ecosystem. The application represents a new tool offering a voting-based decision-making process and a transparent way of operating. The DAO aspect of the project represents decentralized governance, where all the participants of the ecosystem can propose the changes to the platform, such as new features, partnerships, or tokenomics adjustments. After that the validator candidates vote according to their percentage of total DAO weight. The percentage includes the amount staked on top of the own stake of the validator candidate. So that any DMD token holder participates in the voting process by staking on the validator candidate, who makes the choice for all the people who staked on him. This process ensures that decisions are made collectively by the community, rather than being controlled by a central authority.
 
-#### 7.1.2 User Access Levels
+#### G.1.2 User Access Levels
 
 **User, who doesn’t connect a wallet:** the user who has access to the DMD DAO proposal list, DAO voting results, and historic proposals. It is not possible to create proposals or vote for the role.
 
@@ -14,14 +14,14 @@
 
 **Any DMD token holder, who connects a wallet:** the user who prefers not to run their own validator candidate node or doesn't own enough minimum DMD (10000). He can still participate in a similar delegated staking way (a minimum of 100 DMD possession is required). Such users can stake on one or several validator candidates to give them the authority to vote as his representatives. It means that the DMD token holders participate in the voting indirectly but have an influence on the voting results, as their DMD amount influences the percentage of total DAO weight of the validator candidate they have chosen to stake on top. So they can move their delegated stake to another validator, who votes the way they like and participates in the voting process in this way. Anyway, any DMD token holder can create a proposal if he agrees to pay a fee of the creation.
 
-### 7.2 GETTING STARTED
+### G.2 GETTING STARTED
 
-#### 7.2.1 Getting Started
+#### G.2.1 Getting Started
 
 - Visit the DAO platform to connect your wallet. User, who doesn’t connect a wallet, can access the DAO functionality in read-only mode, including the list of proposals and the results of voting, but they can’t perform any actions without wallet connection.
 - Familiarize yourself with the voting mechanisms and decision-making processes of the DAO.
 
-#### 7.2.2 DAO Governance Participation
+#### G.2.2 DAO Governance Participation
 
    - Access the governance section of the platform to review and vote on proposals submitted by the community. Every DMD holder can create a proposal, but only validator candidates can participate in the voting process; other DMD token holders can’t make the choice directly, but they can stake on top of the validator candidate who, from their point of view, makes the right decisions. 
    - Participate in discussions and debates within the DAO community to share your opinions and perspectives on proposed changes or decisions.
@@ -31,7 +31,7 @@
 
 There are 2 main voting phases in the DMD DAO: proposal phase and voting phase. Each phase lasts 14 days. Voting phase starts straight after the proposal phase is finished. During the proposal phase, DMD holders can create votings shared within the community. The new proposals stay in the ‘new proposal’ state till the voting phase starts or the proposal is dismissed by the creator. During a voting phase, the list of proposals are moved from ‘new proposal’ state to ‘ongoing’ state so that every validator candidate can vote on the proposal. Once the voting phase is finished, a new proposal phase starts.
 
-#### 7.2.3 Proposal Submission
+#### G.2.3 Proposal Submission
 
   - Submit proposals for consideration by the DAO community if you have ideas or suggestions for improvements, changes, or new initiatives. ‘Create proposal’ functionality is available during a Proposal phase to every DMD participant. Creation fee and network fee are paid by the creator of a proposal when a new voting is created.  
   - Follow the guidelines and requirements for submitting proposals, including providing relevant information and details to support your proposal. 
@@ -53,7 +53,7 @@ Open proposal fields:
 - optional amount in 2 currencies: DMD and DDust - an amount sent to the payout address (mandatory, if the address is filled)
 - optional transaction text - the note which can be passed with the transaction
 
-Open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the 7.2.4 Voting results calculation
+Open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
 \- Ecosystem parameters' change proposal
 
@@ -82,7 +82,7 @@ The full list of ecosystem parameters with values:
 
 When more than one proposal to change the same parameter is created during the same proposal phase, only that proposal with higher participation for the same parameter will be processed at the end of voting calculation. The other proposals for the same parameter will end as “duplicate” and the result will have no effect on parameters.
 
-Ecosystem parameters’ change proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the 7.2.4 Voting results calculation
+Ecosystem parameters’ change proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
 \- Contract upgrade proposal
 
@@ -94,7 +94,7 @@ The proposal can engage in discussions about potential upgrades, share technical
 - Target address - a contract address to be upgraded
 - Calldata - a contract function calldata
 
-Contract upgrade proposal requires 50% of total DAO weight participation and 50% of exceeding yes votes. See more in the 7.2.4 Voting results calculation
+Contract upgrade proposal requires 50% of total DAO weight participation and 50% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
 ##### Proposal fee
 
@@ -104,7 +104,7 @@ The proposal fee is fixed and stays the same for every proposal type. The start 
 
 A proposal can be dismissed by the creator during a proposal phase, but the creation (proposal) fee and the network fee are lost in this case.
 
-#### 7.2.4 Voting process
+#### G.2.4 Voting process
 
 The voting starts as soon as the Voting phase starts straight after the Proposal phase. The voting process is available only for validator candidates. The other community members participate in the voting process indirectly by staking on top of a validator candidate, who makes the right decisions from their perspective.
 
@@ -129,7 +129,7 @@ In regard to participation %, it means that there is a mandatory % of participan
 5. Ecosystem parameters' change - 33%
 6. Contract upgrade - 50%
 
-If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization. (See 7.2.5 Finalization).
+If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization. (See G.2.5 Finalization).
 
 If not - the decision is not accepted by the community, but it still needs to be finalized.
 
@@ -175,13 +175,13 @@ Result: the majority agrees with the decision, but the participation is low, the
 
 Every validator candidate can change the decision on the voting he has previously participated in. It can be possible if the discussion about the topic changes direction and the vote needs to be changed according to the new ideas or facts. The decision can only be changed to the opposite, not dismissed. Delegates should monitor their validator voting behavior and to switch to a validator that doesn't change his opinion at the last minute. We encourage validators to make decisions early and stick with them, in order to attract further delegates who search for predictable voting results. Validators are encouraged to vote early in order to display their opinion by voting for an option in a proposal. Delegates are encouraged to stake their funds on active validators that vote according to their preference.
 
-#### 7.2.5 Proposal finalization
+#### G.2.5 Proposal finalization
 
 Finalization needs to be done for each accepted or declined proposal. Once a voting phase is over and a new proposal phase starts, new proposals cannot be created before all old proposals from the previous phase are finalized.
-Every proposal that needs to be finalized stays in his proposal list until the action is done. Once the proposal is finalized, it is executed and removed from the list of active proposals. If a DMD holder, who proposed, hasn’t finalized his voting, every other ecosystem participant can finalize it (he needs to go to the Historic proposals list and find the proposal here (see 7.2.6 Historic proposals).
+Every proposal that needs to be finalized stays in his proposal list until the action is done. Once the proposal is finalized, it is executed and removed from the list of active proposals. If a DMD holder, who proposed, hasn’t finalized his voting, every other ecosystem participant can finalize it (he needs to go to the Historic proposals list and find the proposal here (see G.2.6 Historic proposals).
 
 Finalization requires the network fees to be paid.
 
-#### 7.2.6 Historic proposals
+#### G.2.6 Historic proposals
 
 The history of the proposals is kept on the blockchain and is available on the separate tab of the DAO UI. It is possible to inspect the historic proposals as well as finalize those that require finalization.
