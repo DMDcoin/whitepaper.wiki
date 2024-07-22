@@ -1,4 +1,4 @@
-## **3.1 Industry Challenges**
+## **C.1 Industry Challenges**
 
 The cryptocurrency industry has indeed fulfilled its promises regarding the store of value and privacy of digital assets. However, like any evolving technology, it also grapples with several challenges that modern blockchains must address:
 * Proof-of-Work is not adequate for fast and low-cost transactions;
@@ -14,7 +14,7 @@ The cryptocurrency industry has indeed fulfilled its promises regarding the stor
 
 The DMD Diamond team has always been committed to maintaining the best technology and ensuring that the coin holders are protected and that the DMD chain gains momentum and utility in the industry. As such, the current implementation addresses these opportunities and challenges.
 
-## **3.2 The DMD Diamond Blockchain's History**
+## **C.2 The DMD Diamond Blockchain's History**
 
 The _DMD Diamond coin was created in mid-2013_ during an explosion of new coin creation, based on forks of Bitcoin. DMD diamond coin launched as a limited-supply Proof-of-Work (PoW) and Proof-of-Stake (PoS) coin, which already represented an advantage over the competition, but at the time the code for staking wasn’t mature. Despite the initial enthusiasm for the coin, the original creator of DMD disappeared several months after the creation of the coin, which theoretically could have ended badly with the community being disgruntled by the sudden departure of the developer leaving unresolved software issues behind.
 
