@@ -162,7 +162,7 @@ Note that the node address is not the same as the address where the coins are co
 POSDAO whitepaper refers to validators and all dPOS staker on top of him as a mining pool. DMD Diamond prefers the terminology validator candidate because no mining is conducted in the DMD network and the word mining is misleading. 
 
 
-## 4.7 Governance 
+## D.7 Governance 
 
 The DAO Governance module is a weighted voting module that allows validators to vote for system changes, upgrades, and other proposals and optionally approve requested funding from the DMD DAO governance funding pot.
 
