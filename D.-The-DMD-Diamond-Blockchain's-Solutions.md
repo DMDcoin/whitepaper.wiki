@@ -1,4 +1,4 @@
-## 4.1 **Mission**
+## D.1 **Mission**
 
 
 The fourth iteration of DMD Diamond is a cornerstone of a store-of-value monetary system that is not government-issued or controlled. Our mission is to enable people to achieve financial freedom and independence, by creating a platform that provides a safe, affordable, and rewarding smart contract powered blockchain economy.
@@ -6,9 +6,7 @@ The fourth iteration of DMD Diamond is a cornerstone of a store-of-value monetar
 Our vision is to contribute to the blockchain ecology through the development of Open Source protocols, utilities, and services, forwarding the interoperability of blockchains, thus increasing the viability of the entire cryptoverse.
 
 
-
-
-## 4.2 **Features and Benefits** 
+## D.2 **Features and Benefits** 
 
 
 To address the industry challenges, the DMD Diamond team presents version 4 of its blockchain. DMDv4 is the first cooperative consensus blockchain with a delegated PoS-powered validator election which allows for high speed and performance, absolute censorship resistance and fork resistance, instant finality of transactions, and other advantages that a competitive consensus cannot deliver.
@@ -51,7 +49,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 15. Sustainable long-term coin and ecosystem maintenance and issuance.
 
 
-## 4.3 Interoperability and Migration for DApps
+## D.3 Interoperability and Migration for DApps
 
 DMD Diamond has taken the approach that cooperation and interoperability across chains is a must for the sustainable and long-term development of the crypto industry. For that reason, the DMDv4 is being created as a system that is fully compatible with Ethereum, using Open Ethereum addressing systems and foundations, and running EVM apps according to the protocol standards. The result is that dApps can be easily migrated across chains.
 
@@ -62,12 +60,12 @@ Other solutions can interact with or run on DMD in the future. For example via T
 Such solutions allow for migration of fee intense parts or whole DeFi protocols, or decentralized exchanges, or similar projects to run partly or as a whole on DMD Diamond blockchain and still able to move assets back to other chains, for example, Ethereum.
 
 
-## 4.4 Smart Contract Support
+## D.4 Smart Contract Support
 
 DMDv4 will include smart contract support based on EVM so that existing smart contracts developed on other chains can run on DMD. DMDv4 supports Solidity and the other languages that are supported by the Ethereum blockchain. Because of the much faster transaction times, lower fees, the ability to run the same code on multiple chains, and easy smart contract migration back and forth, DMD represents an appealing alternative to Ethereum. DMD Diamond is a long-running blockchain with a highly distributed community of holders, meaning that it is a very secure and stable network, so application developers can feel comfortable with using DMD as a fast-throughput alternative to Ethereum.
 
 
-## 4.5 Secure Consensus
+## D.5 Secure Consensus
 
 DMDv4 is a decentralized multipurpose blockchain with a highly secure and distributed consensus algorithm and a distributed system for rewarding the nodes that secure the system. Diamond has an old community with many coin holders and uses delegated Proof-of-Stake so that every coin holder can be part of the validation mechanism and cast their weight to the validators that are acting in good faith on the system.
 
@@ -90,9 +88,9 @@ To find more information about validation, read the Node Selection through POSDA
 5. HBBFT consensus algorithm allows fast/instant final transactions, high transaction throughput, and increased security of the system via threshold encryption.
 
 
-## 4.6 Network Participants
+## D.6 Network Participants
 
-### 4.6.1 Coin Holders & Wallets
+### D.6.1 Coin Holders & Wallets
 
 Diamond DMDv4 participants can potentially be one of three types:
 
@@ -106,7 +104,7 @@ The staking will be available from a web-based dApp accessible for anyone with a
 
 Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in the Migration from DMDv3 to DMDv4 section, and then they can easily participate in the securing and governance of the network. The manual how to claim coins is available here: https://github.com/DMDcoin/whitepaper/wiki/Claiming-v4-coins-User-Guide
 
-### 4.6.2 Validators
+### D.6.2 Validators
 
 DMD Diamond v4 utilizes validators for the transactions, as per the HBBFT protocol. Each elected (active) validator receives an equal share of Epoch rewards for cooperative contributing to block creation and validating the transactions and compute smart contract executions on the DMD blockchain in a defined timeframe (one Epoch), each active validator shares the rewards among themselves and their delegates. The validation process has been described in detail in the Secure Consensus section.
 
