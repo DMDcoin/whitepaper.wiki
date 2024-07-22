@@ -9,7 +9,7 @@
 
 The web application is created with the purpose of providing an understandable and transparent way to operate your DMD coins. It is a huge upgrade to the ‘old’ Staking UI with updated features and design.
 
-The DAO is part of the new Diamond UI, but it is a separate module from the user flow point of view, so you can see the User Guide for the functionality [here](https://github.com/DMDcoin/whitepaper/wiki/7.-Decentralized-Autonomous-Organization).
+The DAO is part of the new Diamond UI, but it is a separate module from the user flow point of view, so you can see the User Guide for the functionality [here](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
 #### H.1.2 User Access Levels
 
