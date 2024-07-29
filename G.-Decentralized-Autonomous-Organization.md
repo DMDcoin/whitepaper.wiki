@@ -117,19 +117,19 @@ The voting results are calculated based on 2 main indexes:
 - Exceeding Yes answers %
 - Participation %.
 
-Every validator candidate has his own % of total DAO weight. It depends on the weight of his stake inside the whole DAO DMD possession. It means that for every decision it is possible to calculate the % of total DAO weight, who answered ‘yes’ and the % of total DAO weight, who answered ‘no’. The difference between the % is the ‘Exceeding Yes answers’. For every proposal type, we have a minimum required Exceeding Yes answers value, which is mandatory to be reached so that the proposal is accepted:
+Every validator candidate has his own Voting power(%). It depends on the weight of his stake inside the whole DAO DMD possession. It means that for every decision it is possible to calculate the % of total DAO weight, who answered ‘yes’ and the % of total DAO weight, who answered ‘no’. The difference between the % is the ‘Exceeding Yes answers’. For every proposal type, we have a minimum required Exceeding Yes answers value, which is mandatory to be reached so that the proposal is accepted:
 
 1. Open proposal - 33%
 2. Ecosystem parameters' change - 33%
 3. Contract upgrade - 50%
 
-In regard to participation %, it means that there is a mandatory % of participants for every proposal, which needs to be reached so that the proposal can be accepted. It is based on the % of total DAO weight for every particular validator candidate. The % depends on the proposal type as well:
+In regard to participation %, it means that there is a mandatory % of participants for every proposal, which needs to be reached so that the proposal can be accepted. It is based on the Voting weight(%) of every particular validator candidate. The % depends on the proposal type as well:
 
 4. Open proposal - 33%
 5. Ecosystem parameters' change - 33%
 6. Contract upgrade - 50%
 
-If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization. (See G.2.5 Finalization).
+If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization. (See G.2.5 Finalization and G.2.6 Execution).
 
 If not - the decision is not accepted by the community, but it still needs to be finalized.
 
@@ -177,11 +177,15 @@ Every validator candidate can change the decision on the voting he has previousl
 
 #### G.2.5 Proposal finalization
 
-Finalization needs to be done for each accepted or declined proposal. Once a voting phase is over and a new proposal phase starts, new proposals cannot be created before all old proposals from the previous phase are finalized.
-Every proposal that needs to be finalized stays in his proposal list until the action is done. Once the proposal is finalized, it is executed and removed from the list of active proposals. If a DMD holder, who proposed, hasn’t finalized his voting, every other ecosystem participant can finalize it (he needs to go to the Historic proposals list and find the proposal here (see G.2.6 Historic proposals).
+Finalization needs to be done for each accepted or declined proposal. Once a voting phase is over and a new proposal phase starts, new proposals cannot be created before all old proposals from the previous phase are finalized. Finalization of the proposal doesn’t mean the execution of it.
+If a DMD holder, who proposed, hasn’t finalized his voting, every other ecosystem participant can finalize it (he needs to go to the Historic proposals list and find the proposal here (see G.2.7 Historic proposals).
 
 Finalization requires the network fees to be paid.
 
-#### G.2.6 Historic proposals
+#### G.2.6 Proposal execution
 
-The history of the proposals is kept on the blockchain and is available on the separate tab of the DAO UI. It is possible to inspect the historic proposals as well as finalize those that require finalization.
+Every accepted proposal needs to be executed so that the decision taken is exercised. Execution can be made during the new proposal phase, and it is possible to create new proposals in parallel. But there is a timeframe of 14 days after finalization for the proposal execution. Once the period is over, the proposals can not be executed. Contract upgrades can be finalized as all other proposals, but the execution must be done by the person, who proposed it.
+
+#### G.2.7 Historic proposals
+
+The history of the proposals is kept on the blockchain and is available on the separate tab of the DAO UI. It is possible to inspect the historic proposals as well as finalize or execute those that require the actions.
