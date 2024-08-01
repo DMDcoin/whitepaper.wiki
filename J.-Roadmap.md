@@ -1,45 +1,20 @@
-# **Here's our roadmap:**
+### Completed:
+- 2018: DMD Diamond held a community vote, which approved the start of development of DMD v4. The goal was to build a completely new blockchain that is ready to be a pillar of future blockchain space, because it adds new layer1 features and smart contract abilities. DMD v4 was planned to replace the old network. Existing v3 DMD Diamond coins could be claimed at a 1:1 ratio for the new v4 version coins.
+- 2019: DMD Diamond Blockchain released its first v4 White Paper as a PDF (since 2024, it has been hosted on a GitHub wiki and is constantly updated with information about the blockchain and its user guides).
+- 2021: Open Alpha testnet for public testing/hardening; beta release candidate under development.
+- 2023: Open Alpha2 testnet with added features for public testing/hardening; beta release candidate under development.
 
-**Done**: White Paper DMD Diamond releases its v4 White Paper.
+### Ongoing:
+- Since August 2024: Awareness campaign to increase visibility for DMD v4 after 6 years of low profile, focusing solely on development.
 
-**Done**: Open alpha testnet for public testing/hardening while beta release candidate is developed.
+### Upcoming Plans:
+- August/September 2024:
+     - Open Beta testnet launch with the release candidate of DMD v4, once coding with all v4 features (including claiming tool and DAO governance) is complete.
+     - Code audit of core contract, claiming contract, and DAO contract.
+- November 2024: V3 snapshot and DMD v4 mainnet release schedule finalization.
+- December 2024: Official release of the DMD v4 mainnet.
+- Spring 2025: Release of multiple 3rd party projects on top of the DMD Diamond chain, such as uniq.diamonds and gladiators.diamonds.
+- Spring/Summer 2025: Support by one or multiple multichain protocols like pantos.io.
+- Autumn/Winter 2025: DMD v4.1 release, including Diamond Naming Service (similar to, but different from ENS), Diamond CSRC (censorship-resistant chat), representing an on-chain message board, and a DAO generator tool for 3rd party projects to easily set up a DAO on DMD Diamond.
 
-**Open beta testnet** starts with release candidate of DMD v4 once we code complete with all v4 features.
-
-**Claiming tool tests** Around the same time The claiming tool is being tested like on mainnet relkeale with snapshot and claiming.
-
-**DMD v4 mainnet** >= 3 months after open beta release we plan to shedule v3 snapshot and the DMD v4 mainnet release date.
-
-**DMD v4.1:** DMDv4.1 core content will be on-chain governance systems (DMDDAO) that interact with staking contracts for voting weights.
-
-**Note:** Future goals are set and voted on by the stakeholders and DAO participants.
-
-
-**Possible future goals:**
-
-● Message Bridge
-
-(AMB) development: A bridge designed for universal cross-chain data transfer.
-
-● DEX or protocol for automated liquidity provision with a positive impact on the DMD coin economic model, with fees to reinsert pot and bonus rewards for active stakeholders.
-
-● Any other suggestions initiated by the community of stakeholders and validators.
-
-Additionally, we know third party projects which are in development to be launched on top of DMDv4 mainnet
-
-
-**Examples:**
-
-**• uniq.diamonds** - a project from Blockserv.at that create a NFT collector game that let you create unique NFT diamonds out of DMD coins
-
-**• uniq.directory**
-
-**• uniq.forsale**
-
-**• uniq blockchain certified assets**
-
-They are also projects in the pipeline from Blockserv that aim the digital twinn usecase which links uniq rare valueable real world assets with a NFT based digital twinn that expend its abilities.
-
-Already in 2019, a POC was shown at monaco yachting show presenting the world first digital twinn NFT of an custom motorbike http://uniq.blockserv.at/
-
-
+### Looking Ahead: Future goals and developments will be determined by community voting and participation through the DAO.
