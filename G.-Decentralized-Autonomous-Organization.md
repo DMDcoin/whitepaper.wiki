@@ -184,7 +184,9 @@ Finalization requires the network fees to be paid.
 
 #### G.2.6 Proposal execution
 
-Every accepted proposal needs to be executed so that the decision taken is exercised. Execution can be made during the new proposal phase, and it is possible to create new proposals in parallel. But there is a timeframe of 14 days after finalization for the proposal execution. Once the period is over, the proposals can not be executed. Contract upgrades can be finalized as all other proposals, but the execution must be done by the person, who proposed it.
+Every accepted proposal needs to be executed so that the decision taken is exercised. Execution can be made during the new DAO phase (following the phase, when the proposal was created and finalized), and it is possible to create new proposals and vote on them in parallel. So there is a timeframe of 28 days for the proposal execution (the period of the next proposal+voting phase). Once the period is over, the proposals can not be executed. Contract upgrades can be finalized as all other proposals, but the execution must be done by the person, who proposed it.
+
+Execution requires the network fees to be paid.
 
 #### G.2.7 Historic proposals
 
