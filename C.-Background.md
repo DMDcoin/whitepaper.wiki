@@ -71,5 +71,3 @@ _DMD Diamond v4_
 DMD Diamond blockchain has always been known for its reputable team and constant development, as well as the scarcity of the coin and the fierce loyalty of the coin holders. The move to on-chain governance will finally set in motion the formal mechanisms that ensure that the community truly owns the network and that DMD Diamond can continue to be reliable and future proof.
 
 This upgrade provides the value that was promised at the very beginning of the crypto craze — a trusted coin that has long term viability and isn’t just a trading scheme that will need to be replaced in the future. By building in its own governance and the capabilities for upgrading itself, DMD stands out as a crypto project that takes a forward-thinking approach to robustness and trust and follows the old-school logic of no ICO and no pre-mine, just a purely open, decentralized, fully-featured blockchain.
-
-![evolution of dmd blockchain](https://github.com/DMDcoin/whitepaper/assets/170653468/9c91d038-bbfa-41a4-a7bb-2ad3d5ea9bb0)
