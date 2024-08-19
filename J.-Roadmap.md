@@ -17,5 +17,4 @@
 - Spring/Summer 2025: Support by one or multiple multichain protocols like pantos.io.
 - Autumn/Winter 2025: DMD v4.1 release, including Diamond Naming Service (similar to, but different from ENS), Diamond CSRC (censorship-resistant chat), representing an on-chain message board, and a DAO generator tool for 3rd party projects to easily set up a DAO on DMD Diamond.
 
-### Looking Ahead 
 Future goals and developments will be determined by community voting and participation through the DAO.
