@@ -15,6 +15,8 @@ The DMD v4 blockchain adds the smart contract functionality and sets out to alig
 
 Diamond is also designed so that it can be a participant in future blockchain-based ecosystems that utilize bridges and other cross-chain value transaction methods. The aim is to provide every participant with maximal freedom to host projects on the platforms that best apply to their needs. The DMD blockchain answers many of those needs, and other blockchains are part of answering specific needs for other developers and participants.
 
+![Leaderless block authority  EN](https://github.com/user-attachments/assets/771b0dc4-c3f5-4ea7-91d5-d75bc6cc8b62)
+
 **To sum it up, the list of DMD Diamond v4 features includes the following important**
 **capabilities:**
 
@@ -48,6 +50,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 15. Sustainable long-term coin and ecosystem maintenance and issuance.
 
+![Leaderless block authority final](https://github.com/user-attachments/assets/c838712a-61dd-4308-a05d-7e5dc50fe0b6)
 
 ## D.3 Interoperability and Migration for DApps
 
@@ -87,6 +90,7 @@ To find more information about validation, read the Node Selection through POSDA
 
 5. HBBFT consensus algorithm allows fast/instant final transactions, high transaction throughput, and increased security of the system via threshold encryption.
 
+![The Components of DMD Diamond v4 Blockchain (3)](https://github.com/user-attachments/assets/b4d43109-6828-45c8-83a3-3ad9c77534e9)
 
 ## D.6 Network Participants
 
