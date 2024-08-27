@@ -1,5 +1,3 @@
 
-![Logo-512x512](https://github.com/user-attachments/assets/2fbf73bc-9696-4978-ba45-665ac03e7ee0)
-
-
+![1500x500](https://github.com/user-attachments/assets/8244ba99-cf68-4055-928a-8ff9b1beb8b0)
 
