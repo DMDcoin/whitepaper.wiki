@@ -40,7 +40,9 @@ Registration to join the new network can take place during the initial Epoch, wi
 
 ## F.4 Migration from DMDv3 to DMDv4 
 
-### F.4.1 DMDv3 coins to DMDv4 coins claiming guide (https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide)
+### F.4.1 DMDv3 coins to DMDv4 coins claiming
+
+[Link to the guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide)
 
 When you transition to DMDv4, you will also be able to stake DMD on validator nodes for the purpose of earning coins for validation, as well as for voting on proposals in the DAO that will govern the DMD chain. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins.
 
