@@ -61,7 +61,7 @@ _DMD Diamond v3_
 _DMD Diamond v4_
 
 1. Changed blockchain codebase from Bitcoin to Ethereum (*OpenEthereum).
-2. Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family (POA Network,original HBBFT research paper https://eprint.iacr.org/2016/199.pdf)).
+2. Added HoneyBadger BFT consensus (an industry first mainnet implementation in Ethereum codebase family [(POA Network, original HBBFT research paper)](https://eprint.iacr.org/2016/199.pdf).
 3. Added POSDAO validator election contracts. 
 4. Expanded coin economic system into a sustainable infinite timeframe one that reinserts abandoned/unclaimed coins and fees (an industry first).
 5. Removed masternodes.
