@@ -1,1 +1,1 @@
-![1500x500](https://github.com/user-attachments/assets/8244ba99-cf68-4055-928a-8ff9b1beb8b0)
+![DMD_Hor_Positive_White](https://github.com/user-attachments/assets/ac7dd88c-df36-4e38-8812-18340da13620)
