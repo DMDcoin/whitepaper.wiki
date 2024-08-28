@@ -104,9 +104,9 @@ Diamond DMDv4 participants can potentially be one of three types:
 
 ● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every Epoch to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux). Read more on the validator requirements in the Validators section. It is possible to hold DMDv4 coins without staking or participating actively in the network.
 
-The staking will be available from a web-based dApp accessible for anyone with a wallet that supports a custom Ethereum style network and WalletConnect, such as Minerva, Metamask, or MyEtherWallet. https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI
+The staking will be available from a [web-based dApp](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) accessible for anyone with a wallet that supports a custom Ethereum style network and WalletConnect, such as Minerva, Metamask, or MyEtherWallet.
 
-Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in the Migration from DMDv3 to DMDv4 section, and then they can easily participate in the securing and governance of the network. The manual how to claim coins is available here: https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide
+Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in the Migration from DMDv3 to DMDv4 section, and then they can easily participate in the securing and governance of the network. The manual how to claim coins is available [here](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide).
 
 ### D.6.2 Validators
 
@@ -181,4 +181,4 @@ To stake, coin holders use a web interface or the interface of a compatible wall
 
 All proposals and voting are public and transparent. This is important so that participants can delegate their stake to the validators that are voting aligned with their interests.
 
-Link to the DAO manual https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization
+Link to [the DAO manual](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization)
