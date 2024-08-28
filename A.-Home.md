@@ -54,6 +54,7 @@ Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://dis
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
 
 ### Wiki table of contents
+***
 
 [A. Home](https://github.com/DMDcoin/whitepaper/wiki/A.-Home)
 
