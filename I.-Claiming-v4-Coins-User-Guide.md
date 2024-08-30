@@ -64,7 +64,7 @@ Important note: We can process all Signatures that start with ‘I’ or ‘H’
 
 ![Image.png](https://lh7-us.googleusercontent.com/3b5pZHo2eSiovtpG8WotLbJIhsDci_K9QV4vDWh6GUkFKDvo_SkB-3ssdm4g5AKuW8OPSIIf60Si5laXo1A2ue_Vd1fKoM5cFvJAd8BxVdaigPkOgkPRMAzbTHUXiwlT9EIv0OH9Lirg2QbdE4LziS8)
 
-14. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols.
+14. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols. If not - please correct it.
 
 ![Image.png](https://lh7-us.googleusercontent.com/qJkNcEa3FjHzhDjpy151rIdw_m5lKdOU311G3J-1V72FJ18dSqnFXoZoICHMmpHLUcqZaFjUV8Vk1gAcwJhqqLYbU_qgmvqx7Efv5M_czyCW9Xfl1Hz7Q6fIvle33P7EuHQaQKhzYQckhmFPAU_6RAU)
 
