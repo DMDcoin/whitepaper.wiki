@@ -73,7 +73,7 @@ Once a wallet is connected, the users see their personal profile, where all the 
 
 #### H.2.3 Create a pool
 
-Any user who meets the conditions to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
+Any user who meets the conditions and wants to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
 
 <img width="536" alt="Снимок экрана 2024-07-17 в 16 12 55" src="https://github.com/user-attachments/assets/808d9518-957d-4716-b77b-24c8fa3c75f2">
 
