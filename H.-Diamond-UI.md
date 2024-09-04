@@ -123,16 +123,16 @@ In the next releases, there will be the ability to ‘Redelegate’ the coins fr
 
 #### H.2.7 Unstake coins
 
-If you want to remove your tokens from a validator, you can use the ‘Unstake’ button on the Validator candidates list or detailed page. Once you click on it, a popup will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
+If you want to remove your coins from a validator, you can use the ‘Unstake’ button on the Validator candidates list or detailed page. Once you click on it, a popup will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake as well, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
 ‘Unstake’ button triggers the calculation of DMD you are able to unstake at the moment. You need to unstake them to proceed with the order flow. Click on the ‘Unstake’ button and approve the transaction in your wallet, as you did before. At this point, a popup will appear indicating that the unstake succeeded. 
 
 <img width="368" alt="Снимок экрана 2024-07-18 в 16 03 51" src="https://github.com/user-attachments/assets/7ffe267b-384f-45dd-80ba-5a7767830fdd">
 
-Order flow takes place if some of the coins are not available to be unstaked at the moment, as they are part of the stake of the active validator. You need to order them after the available coins are withdrawn. 
+Order flow takes place if some of the coins are not available to be unstaked at the moment, as they are part of the stake of the active validator. You need to order them after the available coins are withdrawn. So firstly you need to unstake all available coins, Diamond UI tells you the amount.
 
 <img width="369" alt="Снимок экрана 2024-07-18 в 16 07 20" src="https://github.com/user-attachments/assets/d1f5b0f6-0122-4242-a29d-442ecaf74608">
 
-To order DMD you need to create a separate unstake request by clicking on ‘Unstake’ once again. Your ordered coins will be kept till you claim them as soon as the Epoch ends.
+To order DMD you need to create a separate unstake request by clicking on ‘Unstake’ once again. In this case, as well, the amount to be ordered will be shown on the UI. Your ordered coins will be kept till you claim them as soon as the Epoch ends.
 
 <img width="1171" alt="image" src="https://github.com/user-attachments/assets/c50bb8f8-73ba-47e0-a70d-4b706b93d98c">
 
