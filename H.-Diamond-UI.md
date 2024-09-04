@@ -113,7 +113,7 @@ Filters for the page include
 
 To delegate tokens to your desired validator, click the ‘Stake’ button near the validator you wish to delegate on the Validator candidates list page. You can also delegate from the Validator candidate detailed page.
 
-A form will appear, showing the validator and a field to enter the amount to lock in staking mode. Enter the amount of tokens you wish to lock and click ‘Lock coins’. A wallet popup will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the lock in staking mode. After the transaction is completed, a popup will indicate that the tokens were successfully locked. Click ‘Done’ to continue.
+A form will appear, showing the validator and a field to enter the amount to lock in staking mode. Enter the amount of tokens you wish to lock and click ‘Stake’. Please note, that the minimum required amount for delegation is 100 DMD. A wallet popup will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the lock in staking mode. After the transaction is completed, a popup will indicate that the tokens were successfully locked. Click ‘Done’ to continue.
 
 Your tokens are now delegated to the selected validator. You can now see the delegated amount next to the validator in the validator list. You will also be given the additional option to ‘Unstake’ from this validator. If you choose the active validator to stake on top, the coins locked will become active and earn rewards for you in the next Epoch only. The staking pop-up will notify about it.
 
