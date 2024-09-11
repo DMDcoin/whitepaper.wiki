@@ -31,6 +31,7 @@ POSDAO is a highly secure mechanism with protections against breaches, outlined 
 
 ## E.3 Consensus Mechanism
 
+![Cooperative consensus vs  competitive consensus dark](https://github.com/user-attachments/assets/e43a9f21-c1f0-4e80-a644-9326a534ff08)
 
 ### E.3.1 Lightweight Consensus Mechanism
 
