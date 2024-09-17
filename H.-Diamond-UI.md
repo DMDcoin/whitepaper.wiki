@@ -151,7 +151,7 @@ You can inspect the main information about every validator on the validator cand
 
 - Username (if exists) - future releases
 - Wallet
-- Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected; Invalid - a candidate, who is banned or inactive for some period of time)
+- Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected; Invalid - a candidate, who is inactive for some period of time)
 - Total candidate’s stake
 - Node stake
 - Stake on other candidates
