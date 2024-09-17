@@ -86,12 +86,11 @@ After that click the ‘Create’ button. A wallet popup will appear, asking for
 
 #### H.2.4 Remove a pool
 
-It is possible to remove a pool, but the following conditions must be accomplished: 1) no delegates 2) the validator candidate is not a part of active set. A new pool can never be setup with the same address that was used in a previous pool (by removing empty pools we can exclude them for all data collections and history). To perform the pool removal, click on the ‘Remove node’ button in the personal profile. 
+It is possible to remove a pool, but the validator candidate must not be a part of active set. A new pool can never be setup with the same address that was used in a previous pool (by removing empty pools we can exclude them for all data collections and history). To perform the pool removal, click on the ‘Remove node’ button in the personal profile.
 
 ![screenshot_from_2024-07-17_18-07-17 (1)](https://github.com/user-attachments/assets/c95f5da3-c20c-417d-96fc-d8f604319eda)
 
-
-The button appears if the conditions above are accomplished. Moreover, you can’t remove or unstake the part of the pool, the full amount of coins must be removed at once.
+You can’t remove or unstake the part of the pool (less than 10000 DMD minimum required), the full amount of coins must be removed at once.
 
 #### H.2.5 Validator candidate list
 
