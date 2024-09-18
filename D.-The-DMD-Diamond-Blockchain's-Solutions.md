@@ -167,7 +167,7 @@ Please note, if a validator node has not been part of the active validator set f
 
 POSDAO whitepaper refers to validators and all dPOS staker on top of him as a mining pool. DMD Diamond prefers the terminology validator candidate because no mining is conducted in the DMD network and the word mining is misleading. 
 
-![Node Selection through POSDAO final](https://github.com/user-attachments/assets/4edbf72c-ded6-411e-b9c6-73c4361214d5)
+![Node Selection through POSDAO updated](https://github.com/user-attachments/assets/c45e2cc5-c815-46e0-8072-b374db0936c5)
 
 ## D.7 Governance 
 
