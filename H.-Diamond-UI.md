@@ -13,16 +13,15 @@ The DAO is part of the new Diamond UI, but it is a separate module from the user
 
 #### H.1.2 User Access Levels
 
-**User, who doesn’t connect a wallet:** the user who has access to the Staking UI Homepage, which contains network/epoch statistics, the validator candidates list with the detailed page, and the DAO proposal list with voting details.
+**User, who doesn’t connect a wallet:** the user who has access to the Staking UI Homepage, which contains Network/Epoch statistics, the validator candidates list with the detailed page.
 
 **Validator Candidate, who connects a wallet:** the user who meets the conditions required to become a validator candidate inside the DMD ecosystem. The user has access to his profile, where he can manage his stake, and see the score and the voting power. Moreover, the validator candidate's detailed page shows the delegates who staked on top of him.
 
 ![image](https://github.com/user-attachments/assets/61db5307-d1de-4849-bd14-245e399b3986)
 
-**Any DMD token holder, who connects a wallet:** the user who prefers not to run his own validator candidate node or doesn't own enough minimum DMD (10000). The user has the ability to stake on validator candidates and receive rewards. He has his own version of the profile to see the stake on other candidate and the button to create a pool.
+**Any DMD token holder, who connects a wallet:** the user who prefers not to run his own validator candidate node or doesn't own enough minimum DMD (10000). The user has the ability to stake on validator candidates and receive rewards. He has his own version of the profile to see the stake on other candidate.
 
 <img width="551" alt="image" src="https://github.com/user-attachments/assets/c6c3dd7c-e2f8-487f-8c60-110e60a79dce">
-
 
 ### H.2 GETTING STARTED
 
@@ -34,8 +33,8 @@ Validation rotates among the validation candidates, with 25 being picked randoml
 
 _Option 1_
 
-1. Visit the official website of the DMD blockchain staking platform
-2. Click ‘Sign in’ to connect your wallet.
+1. Visit the official website of the DMD blockchain staking platform. Link: To be added by dev team once open beta is launched
+2. Click ‘Connect’ to connect your wallet.
 <img width="1237" alt="Снимок экрана 2024-07-17 в 16 08 32" src="https://github.com/user-attachments/assets/f549c976-a1ce-4278-9d02-4529194725be">
 
 _Option 2_
@@ -51,14 +50,13 @@ Some centralized stored data like Grafana statistics could be empty if the centr
 Users who haven’t connected wallets have access to the main page of the Staking UI with
 
 1. Network and Epoch statistics (the indexes related to the network and epoch state)
-2. DMD news (the section related to the latest news inside the DMD ecosystem)
+2. DMD news (the section related to the latest news inside the DMD ecosystem) - future planned upgrade
 3. Top 5 validator candidates list (top 5 with the highest total stake)
 4. DMD Ecosystem participants (the partner’s list)
 5. FAQ.
 
-Moreover, they can go to the full validator candidate list with the total stake, voting power, and score visible. The validator candidate detailed page is available as well. As well as the DAO functionality.
-
-Once a wallet is connected, the users see their personal profile, where all the important information about their coins is stored with
+Moreover, they can go to the full validator candidate list with the total stake, voting power, and score visible. The validator candidate detailed page is available as well.
+Once a wallet is connected, the users see their personal profile, where all the important information about their coins is stored with:
 
 1. Username (can be changed through DMD renaming system) - future planned upgrade
 2. Stake (if enough they can create a pool as a validator candidate)
@@ -67,13 +65,13 @@ Once a wallet is connected, the users see their personal profile, where all the 
 5. Score (for validator candidates; combined score value, based on the results of generating the shared key, the stability of the validator connection and misbehavior reports from other validators)
 6. Delegates list (for validator candidates; the list of accounts, who staked on the validator candidate)
 7. DAO proposal phase (the DAO period: either Proposal phase or Voting phase)
-8. DMD News (the section related to the latest news inside the DMD ecosystem)
+8. DMD News (the section related to the latest news inside the DMD ecosystem) - future planned upgrade
 9. Network and Epoch statistics (the indexes related to the network and epoch state)
 10. Top 5 validator candidates (top 5 with the highest total stake)
 
 #### H.2.3 Create a pool
 
-Any user who meets the conditions and wants to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
+Any user who wants to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
 
 <img width="536" alt="Снимок экрана 2024-07-17 в 16 12 55" src="https://github.com/user-attachments/assets/808d9518-957d-4716-b77b-24c8fa3c75f2">
 
@@ -81,8 +79,7 @@ After that, a pop-up appears where you can choose the number of coins you want t
 
 <img width="371" alt="image" src="https://github.com/user-attachments/assets/758d37f7-e79a-4a17-8852-6b73063f76e8">
 
-
-After that click the ‘Create’ button. A wallet popup will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the pool creation. After the transaction is completed, the amount appears in the my stake and node stake information, and the voting power is calculated for your stake.
+After that click the ‘Create’ button. A wallet pop-up will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the pool creation. After the transaction is completed, the amount appears in the my stake and node stake information, and the voting power is calculated for your stake.
 
 #### H.2.4 Remove a pool
 
@@ -103,9 +100,9 @@ Every validator candidate has Wallet or Username information, status, total stak
 Filters for the page include
 
 - All
-- Active candidates
-- Valid candidates
-- Invalid candidates
+- Active candidates (the candidates who are part of active validators set)
+- Valid candidates (the candidates who can be elected to be active in the next epoch)
+- Invalid candidates (inactive candidates)
 - Candidates I've staked on
 
 #### H.2.6 Delegate coins
@@ -118,12 +115,12 @@ Your tokens are now delegated to the selected validator. You can now see the del
 
 <img width="373" alt="image" src="https://github.com/user-attachments/assets/ceecb09f-d6d4-4df7-922c-aedf56342a8e">
 
-In the next releases, there will be the ability to ‘Redelegate’ the coins from one validator candidate to another. In this case, if you want to move your tokens to a different validator, you can use the ‘Stake’ button. Once you click it, a popup will show up with information about the validators you have already staked coins on and the proposal that you choose the amount you would like to redelegate to the new validator. Click on the ‘Lock coins’ button and approve the transaction in your wallet as you did before. At this point, a popup will appear indicating that the redelegation succeeded.
+In the next releases, there will be the ability to ‘Redelegate’ the coins from one validator candidate to another. In this case, if you want to move your tokens to a different validator, you can use the ‘Stake’ button. Once you click it, a popup will show up with information about the validators you have already staked coins on and the proposal that you choose the amount you would like to redelegate to the new validator. 
 
 #### H.2.7 Unstake coins
 
-If you want to remove your coins from a validator, you can use the ‘Unstake’ button on the Validator candidates list or detailed page. Once you click on it, a popup will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake as well, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
-‘Unstake’ button triggers the calculation of DMD you are able to unstake at the moment. You need to unstake them to proceed with the order flow. Click on the ‘Unstake’ button and approve the transaction in your wallet, as you did before. At this point, a popup will appear indicating that the unstake succeeded. 
+If you want to remove your coins from a validator, you can use the ‘Unstake’ button on the Validator candidates list or detailed page. Once you click on it, a pop-up will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake as well, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
+‘Unstake’ button triggers the calculation of DMD you are able to unstake at the moment and the amount, which can be ordered. You need to unstake them to proceed with the order flow. Click on the ‘Unstake’ button and approve the transaction in your wallet, as you did before. At this point, a pop-up will appear indicating that the unstake succeeded. 
 
 <img width="368" alt="Снимок экрана 2024-07-18 в 16 03 51" src="https://github.com/user-attachments/assets/7ffe267b-384f-45dd-80ba-5a7767830fdd">
 
@@ -149,7 +146,7 @@ You have staked 500 DMD on the validator, common reward received is 100 DMD (let
 
 You can inspect the main information about every validator on the validator candidate detailed page. Here there are
 
-- Username (if exists) - future releases
+- Username (if exists) - planned in future releases
 - Wallet
 - Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected; Invalid - a candidate, who is inactive for some period of time)
 - Total candidate’s stake
@@ -162,4 +159,4 @@ You can inspect the main information about every validator on the validator cand
 
 <img width="1176" alt="image" src="https://github.com/user-attachments/assets/6e316c70-077a-4691-8dfd-a68205e12106">
 
-If you have already staked on the candidate, it is possible to lock more coins in staking mode on the page, redelegate to another candidate or unstake your coins.
+If you have already staked on the candidate, it is possible to lock more coins in staking mode on the page or unstake your coins.
