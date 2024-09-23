@@ -18,7 +18,7 @@
 
 #### G.2.1 Getting Started
 
-- Visit the DAO platform to connect your wallet. User, who doesn’t connect a wallet, can access the DAO functionality in read-only mode, including the list of proposals and the results of voting, but they can’t perform any actions without wallet connection.
+- Visit the DAO platform to connect your wallet. Link: To be added by dev team as soon as an open beta starts (for everyone to test it).
 - Familiarize yourself with the voting mechanisms and decision-making processes of the DAO.
 
 #### G.2.2 DAO Governance Participation
@@ -42,15 +42,15 @@ There are 3 proposal types supported by the DMD DAO community: open proposal, ec
 
 \- Open proposal
 
-The open proposal invites members of the decentralized autonomous organization to contribute their ideas and expertise towards a common goal. The proposal aims to foster collaboration and innovation within the DAO community by encouraging members to share their thoughts, suggestions, and feedback on various projects and initiatives. Open proposal can include one or several transactions that are executed in the event that the proposal is accepted.
+The open proposal invites members of the decentralized autonomous organization to contribute their ideas and expertise towards a common goal. The proposal aims to foster collaboration and innovation within the DAO community by encouraging members to share their thoughts, suggestions, and feedback on various projects and initiatives. Open proposal can include one or several transactions that are executed in the event that the proposal is accepted an executed.
 
 Open proposal fields:
 
 - title - a name of the proposal, which is passed to the blockchain together with the description and discussion link
 - description - detailed information about the proposal
 - optional discussion link - an external link to the community topic outside the DAO platform
-- optional payout address - a destination address the amount is sent on the proposal finalization
-- optional amount in 2 currencies: DMD and DDust - an amount sent to the payout address (mandatory, if the address is filled)
+- optional payout address - a destination address the amount is sent on the proposal execution
+- optional amount in DMD - an amount sent to the payout address (mandatory, if the address is filled in)
 - optional transaction text - the note which can be passed with the transaction
 
 Open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
@@ -86,7 +86,7 @@ Ecosystem parameters’ change proposal requires 33% of total DAO weight partici
 
 \- Contract upgrade proposal
 
-The proposal can engage in discussions about potential upgrades, share technical expertise, and propose changes to enhance the functionality, security, and efficiency of the smart contracts. By submitting proposals and participating in transparent voting processes, members can collectively decide on which upgrades should be implemented and ensure that the DMD's smart contracts remain up-to-date and aligned with the evolving needs of the community. Contract upgrade proposal can include one or several transactions which are executed in the event that the proposal is accepted.
+The proposal can engage in discussions about potential upgrades, share technical expertise, and propose changes to enhance the functionality, security, and efficiency of the smart contracts. By submitting proposals and participating in transparent voting processes, members can collectively decide on which upgrades should be implemented and ensure that the DMD's smart contracts remain up-to-date and aligned with the evolving needs of the community. Contract upgrade proposal can include one or several transactions which are executed in the event that the proposal is accepted and executed.
 
 - title - a name of the proposal, which is passed to the blockchain together with the description and the discussion link
 - description - detailed information about the proposal
@@ -129,7 +129,7 @@ In regard to participation %, it means that there is a mandatory % of participan
 5. Ecosystem parameters' change - 33%
 6. Contract upgrade - 50%
 
-If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization. (See G.2.5 Finalization and G.2.6 Execution).
+If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization an execution. (See G.2.5 Finalization and G.2.6 Execution).
 
 If not - the decision is not accepted by the community, but it still needs to be finalized.
 
@@ -173,7 +173,7 @@ Result: the majority agrees with the decision, but the participation is low, the
 
 ##### Change decision
 
-Every validator candidate can change the decision on the voting he has previously participated in. It can be possible if the discussion about the topic changes direction and the vote needs to be changed according to the new ideas or facts. The decision can only be changed to the opposite, not dismissed. Delegates should monitor their validator voting behavior and to switch to a validator that doesn't change his opinion at the last minute. We encourage validators to make decisions early and stick with them, in order to attract further delegates who search for predictable voting results. Validators are encouraged to vote early in order to display their opinion by voting for an option in a proposal. Delegates are encouraged to stake their funds on active validators that vote according to their preference.
+Every validator candidate can change the decision on the voting he has previously participated in. It can be possible if the discussion about the topic changes direction and the vote needs to be changed according to the new ideas or facts. The decision can only be changed to the opposite, not dismissed. Delegates should monitor their validator voting behavior and to switch to a validator that doesn't change his opinion at the last minute. We encourage validators to make decisions early and stick with them, in order to attract further delegates who search for predictable voting results. Delegates are encouraged to stake their funds on active validators that vote according to their preference.
 
 #### G.2.5 Proposal finalization
 
@@ -184,7 +184,7 @@ Finalization requires the network fees to be paid.
 
 #### G.2.6 Proposal execution
 
-Every accepted proposal needs to be executed so that the decision taken is exercised. Execution can be made during the new DAO phase (following the phase, when the proposal was created and finalized), and it is possible to create new proposals and vote on them in parallel. So there is a timeframe of 28 days for the proposal execution (the period of the next proposal+voting phase). Once the period is over, the proposals can not be executed. Contract upgrades can be finalized as all other proposals, but the execution must be done by the person, who proposed it.
+Every accepted proposal needs to be executed so that the decision taken is exercised. Execution can be made during the new DAO phase (following the phase, when the proposal was created and finalized), and it is possible to create new proposals and vote on them when there are some unexecuted proposals from the previous DAO phase. So there is a timeframe of 28 days for the proposal execution (the period of the next proposal+voting phase). Once the period is over, the proposals can not be executed. Contract upgrades can be finalized as all other proposals, but the execution must be done by the person, who proposed it.
 
 Execution requires the network fees to be paid.
 
