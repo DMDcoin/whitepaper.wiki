@@ -11,9 +11,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 3. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity
 4. We recommend copying the v4 address you want to claim to from the wallet manager in order to avoid differences in the address formats and case-sensitive aspect.
 5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins
-After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins.
 6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins. The link to the [Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap).
-
 
 ### I.2 Claiming steps
 
@@ -33,7 +31,8 @@ After the transition, the Diamond DMD team will no longer provide any support fo
 
 ![Image.png](https://lh7-us.googleusercontent.com/A2sqqPaS41SVwm9xkwI0-Xnwj-1NuZFWN75JEnzSXj61o8DZap0LKsatJMv-bSKa_1c00UCPFEYBZMpIdAKlq1U31j7shi8x1xQawWUgHJyW3sPAHDwtd8f93Mngw5pcFKW7smOzzrS08OIcMAKTuXY)
 
-5. Enter the standard claiming message we’ve created for the purpose. See the text: `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address]`. Inside the text, you need to paste your address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
+5. Enter the standard claiming message we’ve created for the purpose. IMPORTANT: The final message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
+Inside the message text, you need to paste your address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
 ![Image.png](https://lh7-us.googleusercontent.com/_dX-UkKNcxBxvfq8apWSh8oHV9C6QctNnFao-xCLiGpTFsYjYrNM9CYN0UfLXLNkxU0qWNuMCXEku5Kuya9CP--PK0bkQEBs6CfQ2V0HjGd64tzZ9DOqefsicaAJFuy-hjpq1iK30mOjQsXzWnDk_cQ)
 
@@ -45,11 +44,11 @@ After the transition, the Diamond DMD team will no longer provide any support fo
 
 ![Image.png](https://lh7-us.googleusercontent.com/TM25r3V4YXarVpDFv0lTrc_2SVPrWbylIfi-iwT_fs_2OHvsUfsnxrmDnvJnJRLUD9h7CekHtvGyV0lUvAUcxVRf0QIXbDeLm2R84z-kPXIqw7kkvIf3z_c6udwxY490Aa3EMPakkSo0eu0MO4x-0tc)
 
-Important note: We can process all Signatures that start with ‘I’ or ‘H’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address. Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] nn`. After you’ve changed the message, please click ‘Sign message’ once again. You can do it several times till you receive the signature started with ‘I’ or ‘H’.
+IMPORTANT: We can process all Signatures that start with ‘I’ or ‘H’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address. Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] nn`. After you’ve changed the message, please click ‘Sign message’ once again. You can do it several times till you receive the signature started with ‘I’ or ‘H’.
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
-9. Open the claiming tool by the link - [https://diamond-claiming-dapp.vercel.app/](https://diamond-claiming-dapp.vercel.app/).
+9. Open the claiming tool. The link: To be added by dev team as soon as claiming is possible.
 
 10. Enter your v3 wallet address from which you want to claim. Previously, you have already signed a message from the wallet.
 
@@ -67,7 +66,7 @@ Important note: We can process all Signatures that start with ‘I’ or ‘H’
 
 ![Image.png](https://lh7-us.googleusercontent.com/3b5pZHo2eSiovtpG8WotLbJIhsDci_K9QV4vDWh6GUkFKDvo_SkB-3ssdm4g5AKuW8OPSIIf60Si5laXo1A2ue_Vd1fKoM5cFvJAd8BxVdaigPkOgkPRMAzbTHUXiwlT9EIv0OH9Lirg2QbdE4LziS8)
 
-14. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols. If not - please correct it.
+14. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols. If not - please correct it manually.
 
 ![Image.png](https://lh7-us.googleusercontent.com/qJkNcEa3FjHzhDjpy151rIdw_m5lKdOU311G3J-1V72FJ18dSqnFXoZoICHMmpHLUcqZaFjUV8Vk1gAcwJhqqLYbU_qgmvqx7Efv5M_czyCW9Xfl1Hz7Q6fIvle33P7EuHQaQKhzYQckhmFPAU_6RAU)
 
