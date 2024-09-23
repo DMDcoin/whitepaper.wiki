@@ -8,7 +8,7 @@
 - Since August 2024: Awareness campaign to increase visibility for DMD v4 after 6 years of low profile, focusing solely on development.
 
 ### Upcoming Plans
-- August/September 2024:
+- mid October 2024:
      - Open Beta testnet launch with the release candidate of DMD v4, once coding with all v4 features (including claiming tool and DAO governance) is complete.
      - Code audit of core contract, claiming contract, and DAO contract.
 - November 2024: V3 snapshot and DMD v4 mainnet release schedule finalization.
