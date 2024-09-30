@@ -49,7 +49,7 @@ DMD #coin is one of the oldest in the blockchain space. In addition, it has impo
 ***
 Our community is the hidden gem behind us. Ready to become a part of us and dive into the world of DMD Diamond?
 
-Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://discord.com/invite/TStv6gm).
+Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://discord.com/channels/1267133854154756178/1267151457346392065).
 
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
 
