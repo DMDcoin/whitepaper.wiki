@@ -2,33 +2,33 @@
 
 **The functions of the DMDv4 coin include:**
 
-● On-chain governance.
+● On-chain governance
 
-● Network security.
+● Network security
 
-● Payments.
+● Payments
 
-● Network fees and deployment of smart contracts.
+● Network fees and deployment of smart contracts
 
-● DMD represents a limited and constant-size resource that has reward earning abilities.
+● DMD represents a limited and constant-size resource that has reward earning abilities
 
-● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain.
+● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain
 
 In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD tokens from Block explorer as of June 2024, showing the highly distributed nature of the token holdings, with less than half of the tokens being held by the top 100 people in the network.
 
 ## F.2 Issuance of Tokens
 
-Token issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond White Paper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
+Token issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond Whitepaper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
 
 ### F.2.1 Coins Rollout & Supply
 
-DMD Diamond’s emission model was remodelled with the advent of the second iteration of the core software in 2014. It implied ever-decreasing inflation from a steep 50% APR progressively to around 1% in the years to come. The premise was based on block numbers as signposts for when to introduce changes to the monetary supply. This made it clear and intuitive when and how much the adjustment would have taken place.
+DMD Diamond’s emission model was remodelled with the advent of the second iteration of the core software in 2014. It implied ever-decreasing inflation from a step 50% APR progressively to around 1% in the years to come. The premise was based on block numbers as signposts for when to introduce changes to the monetary supply. This made it clear and intuitive when and how much the adjustment would have taken place.
 
 The coin rollout is the cornerstone of DMD’s monetary system, however, changes to the way this new blockchain works and accounts change with DMDv4. As a leaderless consensus, there are no blocks in a classical UTXO sense; transactions are approved as fast as they come, which makes it impossible to follow a model where block numbers happen at a predefined time. The only predefined transaction is that if there is no network traffic for 10 minutes, the blockchain emits a heartbeat transaction.
 
 To stay true to the previously arranged coin emission there will be a new way of calculating daily inflation, and it ties to the way rewards are distributed among delegates and validators from Epoch rewards that are funded by delta pot and reinsert pot and governed by a sophisticated smart contract construct. More details can be found in Solving the Lost Coin Problem section.
 
-DMDv4 release coincides with DMD going through Stage 3 of the emission model as outlined in DMDv3 White Paper where issuance of network rewards slow down from 0.5 DMD to 0.157 DMD per block, while annual monetary inflation will fall from 3.5% to 0.96% within the period of approximately 8 years.
+DMDv4 release coincides with DMD going through Stage 3 of the emission model as outlined in DMDv3 Whitepaper where issuance of network rewards slow down from 0.5 DMD to 0.157 DMD per block, while annual monetary inflation will fall from 3.5% to 0.96% within the period of approximately 8 years.
 
 ## F.3 Network Initiation 
 
@@ -48,7 +48,7 @@ When you transition to DMDv4, you will also be able to stake DMD on validator no
 
 ### F.4.2 Claiming roadmap
 
-● **Claiming DMDv4 balance within 3 months of release** entitles coin holders to the full amount of coins, with 1 DMDv4 coin for every 1 DMDv3 coin owned by the coin holder. The release of DMDv4 is at least 3 months after the release of this White Paper. The rollout will include a trusted phase at the start to ensure that the first validators on the network are known.
+● **Claiming DMDv4 balance within 3 months of release** entitles coin holders to the full amount of coins, with 1 DMDv4 coin for every 1 DMDv3 coin owned by the coin holder. The release of DMDv4 is at least 3 months after the release of this Whitepaper. The rollout will include a trusted phase at the start to ensure that the first validators on the network are known.
 
 ● **Between 3-6 months of release**, DMDv3 coin holders can claim 75% of the coins. The other 25% are returned to the coin pool as described in Solving the Lost Coins Problem section.
 
