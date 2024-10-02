@@ -39,7 +39,7 @@ Unlike most projects that ended with the departure of the founders and the team,
 
 ### DMD coin
 ***
-DMD #coin is one of the oldest in the blockchain space. In addition, it has important features that make our coin stand out from the crowd:
+DMD coin is one of the oldest in the blockchain space. In addition, it has important features that make our coin stand out from the crowd:
 
 - DMD retains its original coin emission model with a fixed mintage
 - Our coin is five times more scarce than Bitcoin, with a limited supply of only 4.38 million coins.
