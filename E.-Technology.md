@@ -1,8 +1,8 @@
 ## E.1 **The Components of DMD Diamond v4 Blockchain**
 
-The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the Honey Badger Byzantine Fault Tolerant consensus protocol combined with the implementation of a POSDAO, a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub
+The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the Honey Badger Byzantine Fault Tolerant consensus protocol combined with the implementation of a POSDAO, a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub.
 
-Diamond DMDv4 uses a suite of technologies that integrate the latest proven technologies, allowing for fast transaction times, full smart contract support, and on-chain governance. In this version of DMD, coin holders can take part in the governance and staking mechanisms without running a full node as described in the Network Participants section.
+Diamond DMDv4 uses the latest suite of proven technologies, allowing for fast transaction times, full smart contract support, and on-chain governance. In this version of DMD, coin holders can take part in the governance and staking mechanisms without running a full node as described in the Network Participants section.
 
 **The components of the DMD blockchain include**:
 
@@ -16,9 +16,7 @@ Diamond DMDv4 uses a suite of technologies that integrate the latest proven tech
 
 ● The consensus mechanism, in this case, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol, determines the transaction validation rules. HBBFT is used in combination with a POSDAO election of nodes for distributed and secure transaction validation.
 
-
 ## E.2 Node Selection Through POSDAO
-
 
 The Proof-of-Stake Decentralized Autonomous Organization (POSDAO) algorithm is designed to create a decentralized consensus for public blockchains, based on a voting mechanism to elect the active nodes (validators) that participate in block creation. POSDAO provides a leaderless structure that incentivizes validators to act in the best interests of the network. The following picture shows the leaderless block authoring architecture, with POSDAO selecting the validators, and then the validators approving the transactions and receiving the Epoch rewards. 
 
@@ -27,7 +25,6 @@ DMD uses HBBFT as a cooperative consensus algorithm to overcome the issues of sl
 In DMD, a cap of 438 validator candidates possible because of the scarcity of the DMD coins. These caps contribute to the fairness and the speed of the network. Based on the current network activity, Diamond DMD expects approximately 50 – 75 active validator сandidates competing for the active Epoch set. A maximum staking ceiling of 50,000 DMD ensures that there is no possibility to buy one’s way in or collude to become more powerful than other validators on the network. The maximum staking amount also makes sure that even candidates with a minimum stake of 10,000 DMD have a chance to get into the active set and POSDAO dPOS stakers can increase that chance by supporting smaller candidates via staking on them.
 
 POSDAO is a highly secure mechanism with protections against breaches, outlined in detail in the POSDAO whitepaper. Participants stake coins to protect the network via electing reliable and stable nodes to take part in the active HBBFT consensus Epoch. Staking tokens allows the participants to earn rewards and take part in on-chain governance.
-
 
 ## E.3 Consensus Mechanism
 
