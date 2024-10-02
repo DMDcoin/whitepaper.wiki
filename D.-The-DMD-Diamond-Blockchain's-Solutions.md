@@ -102,7 +102,7 @@ Diamond DMDv4 participants can potentially be one of three types:
 
 ● Full Node. A full node includes an EVM, the POSDAO codebase, and the full Diamond DMDv4 blockchain.
 
-● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every Epoch to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux). Read more on the validator requirements in the Validators section. It is possible to hold DMDv4 coins without staking or participating actively in the network.
+● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every Epoch to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux)). Read more on the validator requirements in the Validators section.
 
 The staking will be available from a [web-based dApp](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) accessible for anyone with a wallet that supports a custom Ethereum style network and WalletConnect, such as Minerva, Metamask, or MyEtherWallet.
 
@@ -112,8 +112,7 @@ Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in t
 
 DMD Diamond v4 utilizes validators for the transactions, as per the HBBFT protocol. Each elected (active) validator receives an equal share of Epoch rewards for cooperative contributing to block creation and validating the transactions and compute smart contract executions on the DMD blockchain in a defined timeframe (one Epoch), each active validator shares the rewards among themselves and their delegates. The validation process has been described in detail in the Secure Consensus section.
 
-Block rewards for active validators and delegates on them are split proportionally according to the number of coins staked for that validator, but besides it, the validator gets the guaranteed reward on the Epoch end.
-20% of validator rewards get upfront to the node operator. The leftover 80% of validator rewards are distributed proportionally to the coin ownership (node operators coins again get their share).
+Block rewards for active validators and delegates on them are split proportionally according to the number of coins staked for that validator, but besides it, the validator gets the guaranteed reward on the Epoch end: 20% of validator rewards goes upfront to the node operator. The leftover 80% of validator rewards are distributed proportionally to the coin ownership (node operators coins again get their share).
 
 ***
 
@@ -161,7 +160,9 @@ would result in
 
 ● The validator candidate registration and collateral locking through the POSDAO dApp.
 
-Note that the node address is not the same as the address where the coins are coming from. Validator candidates re-stake the coins they earn as rewards. Validator candidates and dPOS stakers on top of them can adjust (deposit or withdraw) staked coins anytime and the change (transaction of coins) happens at the next Epoch (12 hours).
+Note that the node address is not the same as the address where the coins are coming from. 
+
+Validator candidates re-stake the coins they earn as rewards. Validator candidates and dPOS stakers on top of them can adjust (deposit or withdraw) staked coins anytime and the change (transaction of coins) happens at the next Epoch (12 hours).
 
 Please note, if a validator node has not been part of the active validator set for the last 10 years, it is considered abandoned. The coins associated with this validator will be moved to the Reinsert pot.
 
