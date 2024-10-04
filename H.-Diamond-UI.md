@@ -35,6 +35,8 @@ _Option 1_
 
 1. Visit the official website of the DMD blockchain staking platform. Link: To be added by dev team once open beta is launched
 2. Click ‘Connect’ to connect your wallet.
+> [!IMPORTANT]  
+> For open beta the Diamond UI supports just Metamask native wallet, but Walletconnect, Brave and Coinbase wallet are in the roadmap to be implemented before mainnet release.
 <img width="1237" alt="Снимок экрана 2024-07-17 в 16 08 32" src="https://github.com/user-attachments/assets/f549c976-a1ce-4278-9d02-4529194725be">
 
 _Option 2_
