@@ -2,17 +2,17 @@
 
 **The functions of the DMDv4 coin include:**
 
-● On-chain governance
+● On-chain governance;
 
-● Network security
+● Network security;
 
-● Payments
+● Payments;
 
-● Network fees and deployment of smart contracts
+● Network fees and deployment of smart contracts;
 
-● DMD represents a limited and constant-size resource that has reward earning abilities
+● DMD represents a limited and constant-size resource that has reward earning abilities;
 
-● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain
+● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain.
 
 In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD tokens from Block explorer as of June 2024, showing the highly distributed nature of the token holdings, with less than half of the tokens being held by the top 100 people in the network.
 
