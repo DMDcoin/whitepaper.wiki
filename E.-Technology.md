@@ -6,7 +6,7 @@ Diamond DMDv4 uses the latest suite of proven technologies, allowing for fast tr
 
 **The components of the DMD blockchain include**:
 
-● **Ethereum Virtual Machine (EVM)** based on Open Ethereum is responsible for executing the smart contracts. See the Bytecode article for more information about the EVM14.
+● **Ethereum Virtual Machine (EVM)** based on Open Ethereum is responsible for executing the smart contracts.
 
 ● A smart contract language code used by programmers is used to create smart contracts. DMDv4 is a Turing-complete solution that allows the development of any kind of dApp that can be supported on the blockchain. The DMDv4 supports Solidity and the other languages that are supported by the Ethereum blockchain.
 
