@@ -198,4 +198,4 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 
 [J. Roadmap](https://github.com/DMDcoin/whitepaper/wiki/J.-Roadmap)
 
-[K. Team](https://github.com/DMDcoin/whitepaper/wiki/K.-Team)
+[K. Community Representatives](https://github.com/DMDcoin/whitepaper/wiki/K.-DMD-Diamond-Community-Representatives)
