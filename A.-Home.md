@@ -200,4 +200,4 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 
 [K. Community Representatives](https://github.com/DMDcoin/whitepaper/wiki/K.-DMD-Diamond-Community-Representatives)
 
-[L. Glossary] (https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)
+[L. Glossary](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)
