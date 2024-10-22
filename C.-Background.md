@@ -4,19 +4,19 @@ The cryptocurrency industry has indeed fulfilled its promises regarding the stor
 * Proof-of-Work is not adequate for fast and low-cost transactions;
 * Current transaction times take minutes and in the worst case, hours. For real-time purchases, this is simply inadequate for a viable system;
 * Security issues are major concerns in the industry. The latest report reveals that losses from 160 hacks to crypto projects amounted to about 1.7 billion US dollars in 2023, according to Cointelegraph;
-* New developments have been made in BFT (Byzantine Fault Tolerance) and other security solutions, however, alternative consensus mechanisms already achieve comparable or even superior BFT consensus outcomes for specific use cases;
+* New developments have been made in [BFT (Byzantine Fault Tolerance)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) and other security solutions, however, alternative consensus mechanisms already achieve comparable or even superior BFT consensus outcomes for specific use cases;
 * Blockchains that want to provide themselves and the hosted projects with highly customizable on-chain logics need to support smart contracts;
 * Big coin holders are often not involved as guardians of the network and are not incentivized to act as such;
 * On-chain governance is aligning the values of participants in the networks;
 * Many blockchain systems miss a true sustainable coin economic setup ready for centuries. A truly sustainable ecosystem needs to be built around a limited resource, developed in a way that the resource can be “recycled” or is “renewable” (e.g. grows new at the same speed as it’s used up);
-* Competitive consensus blockchains have limitations on minimum block times and instant finality of transactions;
+* [Competitive consensus](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) blockchains have limitations on minimum block times and instant finality of transactions;
 * Interoperability is becoming important as the industry matures and consolidates around a shared mission to create financial inclusion worldwide.
 
 The DMD Diamond team has always been committed to maintaining the best technology and ensuring that the coin holders are protected and that the DMD chain gains momentum and utility in the industry. As such, the current implementation addresses these opportunities and challenges.
 
 ## **C.2 The DMD Diamond Blockchain's History**
 
-The _DMD Diamond coin was created in mid-2013_ during an explosion of new coin creation, based on forks of Bitcoin. DMD diamond coin launched as a limited-supply Proof-of-Work (PoW) and Proof-of-Stake (PoS) coin, which already represented an advantage over the competition, but at the time the code for staking wasn’t mature. Despite the initial enthusiasm for the coin, the original creator of DMD disappeared several months after the creation of the coin, which theoretically could have ended badly with the community being disgruntled by the sudden departure of the developer leaving unresolved software issues behind.
+The _DMD Diamond coin was created in mid-2013_ during an explosion of new coin creation, based on forks of Bitcoin. DMD diamond coin launched as a limited-supply [Proof-of-Work (PoW) and Proof-of-Stake (PoS)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) coin, which already represented an advantage over the competition, but at the time the code for staking wasn’t mature. Despite the initial enthusiasm for the coin, the original creator of DMD disappeared several months after the creation of the coin, which theoretically could have ended badly with the community being disgruntled by the sudden departure of the developer leaving unresolved software issues behind.
 
 Instead, a small community convened, discussing the future and the potential on the Bitcointalk forum. The name of the coin appealed to people, as well as the implicit scarcity and the fairness of the limited coin issue. As a result, a small team of developers and enthusiasts got together to maintain and evolve the code and adjust the vision for the coin, and in April 2014, with the release of DMDv2, the coin’s staking algorithm was made stable and worthwhile for network participants.
 
@@ -34,7 +34,7 @@ With the outbreak of organized ASIC attacks on PoW networks, DMD abandoned the p
 
 When Masternode technology emerged as a potential platform for bringing Diamond closer to its goals by improving both functionality and utility value of the coin, DMDv3 moved to a third-generation PoS protocol, to mitigate some of the security shortcomings of previous PoS algorithms. The requirement to participate proactively in network security resulted in Diamond blockchain’s becoming healthier and more robust. However, the promise of Masternodes did not pan out as we hoped for: it maintained the same limited set of services including coin mixing, reduced minimum confirmations, and voting over proposals, whereas DMD was aimed at evolving into a blockchain for hosting multiple services and projects. Thus, since 2016, the team has been researching alternatives to decrease transaction times and maximize throughput while reducing the environmental damage potential of the blockchain.
 
-Now with version **DMDv4**, we are realizing the vision of a cooperative consensus (HBBFT Honeybadger) blockchain combined with a dPOS node election decentralization mechanic (POSDAO). This allows us to reach rapid throughput - thanks to the advances in asynchronous consensus protocols and the inclusion of smart contract capabilities combined with a high degree of compatibility with the Ethereum ecosystem which creates fertile ground for business creation. 
+Now with version **DMDv4**, we are realizing the vision of a cooperative consensus [(HBBFT Honeybadger)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) blockchain combined with a [dPOS node election decentralization mechanic (POSDAO)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). This allows us to reach rapid throughput - thanks to the advances in asynchronous consensus protocols and the inclusion of smart contract capabilities combined with a high degree of compatibility with the Ethereum ecosystem which creates fertile ground for business creation. 
 
 **Evolution of DMD Diamond Blockchain**
 
