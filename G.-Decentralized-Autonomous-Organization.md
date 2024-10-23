@@ -80,7 +80,6 @@ The full list of ecosystem parameters with values:
 | proposalFee, DMD               | 10                 | 90                 | 10,20,30,40,50,60,70,80,90                                                 | 20                             |
 | governancePotShareNominator, % | 10                 | 20                 | 10,11,12,13,14,15,16,17,18,19,20                                           | 10                             |
 
-When more than one proposal to change the same parameter is created during the same proposal phase, only that proposal with higher participation for the same parameter will be processed at the end of voting calculation. The other proposals for the same parameter will end as “duplicate” and the result will have no effect on parameters.
 
 Ecosystem parameters’ change proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
