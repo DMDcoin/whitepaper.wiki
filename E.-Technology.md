@@ -1,6 +1,6 @@
 ## E.1 **The Components of DMD Diamond v4 Blockchain**
 
-The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the Honey Badger Byzantine Fault Tolerant consensus protocol combined with the implementation of a POSDAO, a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub.
+The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the [Honey Badger Byzantine Fault Tolerant consensus protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) combined with the implementation of a [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub.
 
 Diamond DMDv4 uses the latest suite of proven technologies, allowing for fast transaction times, full smart contract support, and on-chain governance. In this version of DMD, coin holders can take part in the governance and staking mechanisms without running a full node as described in the Network Participants section.
 
@@ -12,13 +12,15 @@ Diamond DMDv4 uses the latest suite of proven technologies, allowing for fast tr
 
 ● Node selection, in this case, is based on POSDAO for the selection of nodes for validation in HBBFT. The core code is a set of smart contracts that determines the default functionality of the DMDv4 blockchain. The POSDAO is what makes the blockchain work true decentral by random rotation of power, staking upon different validators and distributing rewards between the active participants, both stakers and validators.
 
-● When the DAO Governance structure is implemented, POSDAO supports it via providing the voters’ weight (total staked coins on a validator candidate) which allows the coin holders to vote for (and potentially have automated implementation of) changes such as block gas limit and minimum gas fees and similar changes in the network.
+● When the [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) structure is implemented, POSDAO supports it via providing the voters’ weight (total staked coins on a validator candidate) which allows the coin holders to vote for (and potentially have automated implementation of) changes such as block gas limit and minimum gas fees and similar changes in the network.
 
 ● The consensus mechanism, in this case, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol, determines the transaction validation rules. HBBFT is used in combination with a POSDAO election of nodes for distributed and secure transaction validation.
 
 ## E.2 Node Selection Through POSDAO
 
-The Proof-of-Stake Decentralized Autonomous Organization (POSDAO) algorithm is designed to create a decentralized consensus for public blockchains, based on a voting mechanism to elect the active nodes (validators) that participate in block creation. POSDAO provides a leaderless structure that incentivizes validators to act in the best interests of the network. The following picture shows the leaderless block authoring architecture, with POSDAO selecting the validators, and then the validators approving the transactions and receiving the Epoch rewards. 
+[The Proof-of-Stake Decentralized Autonomous Organization (POSDAO)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) algorithm is designed to create a decentralized consensus for public blockchains, based on a voting mechanism to elect the active nodes (validators) that participate in block creation. POSDAO provides a leaderless structure that incentivizes validators to act in the best interests of the network. The following picture shows the leaderless block authoring architecture, with POSDAO selecting the validators, and then the validators approving the transactions and receiving the Epoch rewards. 
+
+![Node Selection through POSDAO updated](https://github.com/user-attachments/assets/38d9546b-7792-4909-9fb5-5aa7649e8811)
 
 DMD uses HBBFT as a cooperative consensus algorithm to overcome the issues of slow transaction time and limitations of competitive consensus protocols, but HBBFT requires a low maximum of 25 validator nodes (in the DMD implementation) to take advantage of these improvements. However, the permanent distribution of power in a network of 25 static nodes is not adequate. To solve this, DMD uses a POSDAO implementation in order to select the nodes that will act as active validators every Epoch that runs 12 hours. By electing a new subset from the candidate nodes every Epoch, POSDAO allows for the distribution over any number of validator candidates, both maintaining the speed of the network and creating a fairly distributed mechanism of securing the system and earning rewards. Note that chances of being selected are increased for nodes that are most trusted, represented by the number of coins staked on top of them.
 
@@ -32,7 +34,7 @@ POSDAO is a highly secure mechanism with protections against breaches, outlined 
 
 ### E.3.1 Lightweight Consensus Mechanism
 
-The move from Proof-of-Work to a lightweight consensus mechanism is an essential improvement in blockchains and is being undertaken in the Ethereum network as well as in newer blockchains. Proof-of-Work is reliable but it has proven inappropriate for the long-term health of blockchains for three reasons: 
+The move from [Proof-of-Work](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to a lightweight consensus mechanism is an essential improvement in blockchains and is being undertaken in the Ethereum network as well as in newer blockchains. Proof-of-Work is reliable but it has proven inappropriate for the long-term health of blockchains for three reasons: 
 
 ● high carbon footprint; 
 
@@ -40,13 +42,13 @@ The move from Proof-of-Work to a lightweight consensus mechanism is an essential
 
 ● and high transaction costs.
 
-For all these reasons, DMDv4 adopts a PoS protocol. To learn more about the energy efficiency of PoS versus PoW blockchains, read the Artis blog article that shows the numbers that are relevant for DMDv4 as well. PoW protocols require specialized hardware requirements for running a hardware node, particularly because of the competition to make an income from mining. Without specific mining equipment expertise and very cheap electricity, it’s impossible to become profitable.
+For all these reasons, DMDv4 adopts a [PoS protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). To learn more about the energy efficiency of PoS versus PoW blockchains, read the Artis blog article that shows the numbers that are relevant for DMDv4 as well. PoW protocols require specialized hardware requirements for running a hardware node, particularly because of the competition to make an income from mining. Without specific mining equipment expertise and very cheap electricity, it’s impossible to become profitable.
 
 Staying profitable in the PoW mining world means rapid hardware upgrades, increasing waste, and environmental damage. Blockchains developed today no longer consider PoW to be a viable solution. Proof-of-Work blockchains are notorious for their wasteful and unsustainable energy consumption. For further reading see Bitcoin’s Growing Energy Problem and Decarbonizing Bitcoin Another disadvantage of PoW protocols, such as Nakamoto consensus, is that they do not produce block finality. In other words, blocks may be mined at the same time by several miners, resulting in a temporary dual-chain state. This can result in long waits before a transaction is verified, high and static block times, and transactions can be removed altogether if they only exist on the short chain. As a result, these blockchains are notorious for the high incidence of forking due to this competitive consensus algorithm.
 
 DMDv4 prevents forking by completely eliminating this problem by utilizing a cooperative consensus which allows dynamic extreme low block times if there is a demand on the network and long times without blocks if there is no demand. Instant transaction finality is a particularly critical feature for high-value financial systems, such as exchanges and other DeFi applications. For developers of any type of finance application, this feature makes DMDv4 superior to other blockchains.
 
-In Proof-of-Stake, anyone in the network can participate in the network security and governance, and PoS is being used in more recent blockchains, but PoS is still a competitive algorithm and it doesn’t guarantee the performance that the Diamond DMD team was seeking. Therefore, DMDv4 uses the Honey Badger BFT protocol which achieves consensus without competition, sharing rewards among validators, again making this a more distributed and democratized network. The combination of HBBFT with the validator selection mentioned above is the key to achieving high performance and highly distributed ,governance without any trade-offs or compromises.
+In Proof-of-Stake, anyone in the network can participate in the network security and governance, and PoS is being used in more recent blockchains, but PoS is still a competitive algorithm and it doesn’t guarantee the performance that the Diamond DMD team was seeking. Therefore, DMDv4 uses [the Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) which achieves consensus without competition, sharing rewards among validators, again making this a more distributed and democratized network. The combination of HBBFT with the validator selection mentioned above is the key to achieving high performance and highly distributed governance without any trade-offs or compromises.
 
 ### E.3.2 Honey Badger BFT Protocol
 
