@@ -9,7 +9,7 @@ Our vision is to contribute to the blockchain ecology through the development of
 ## D.2 **Features and Benefits** 
 
 
-To address the industry challenges, the DMD Diamond team presents version 4 of its blockchain. DMDv4 is the first cooperative consensus blockchain with a delegated PoS-powered validator election which allows for high speed and performance, absolute censorship resistance and fork resistance, instant finality of transactions, and other advantages that a competitive consensus cannot deliver.
+To address the industry challenges, the DMD Diamond team presents version 4 of its blockchain. DMDv4 is the first [cooperative consensus](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) blockchain with a [delegated PoS-powered](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) validator election which allows for high speed and performance, absolute censorship resistance and fork resistance, instant finality of transactions, and other advantages that a competitive consensus cannot deliver.
 
 The DMD v4 blockchain adds the smart contract functionality and sets out to align with the industry as it is: the coin wars are over and blockchain interoperability is important for the entire industry. Therefore, DMDv4 is compatible with Ethereum EVM smart contracts, making it simple to port smart contracts written for Ethereum towards DMD Diamond v4.
 
@@ -20,11 +20,11 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 **To sum it up, the list of DMD Diamond v4 features includes the following important**
 **capabilities:**
 
-1. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at genesis block, with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
+1. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
 
 2. Smart contract capabilities with Turing-complete programming language.
 
-3. Instant finality of all transactions using the Honey Badger BFT protocol.
+3. Instant finality of all transactions using the [Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
 
 4. Fast throughput: predictions and testing demonstrate a minimum of 400 TPS.
 
@@ -32,7 +32,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 6. Censorship-resistant, utilizing threshold encryption. Single nodes cannot act maliciously against particular transactions because they cannot see the contents of the transaction until it is validated.
 
-7. DMD staking happens with a limited set of validator nodes, and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
+7. DMD staking happens with a limited set of [validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
 
 8. Interoperability and full compatibility with other blockchains: Code written for Ethereum EVM will run on the DMD v4 blockchain enabling easy migration between chains.
 
@@ -46,7 +46,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 13. No wasted network capacity. If there are no transactions, no empty blocks are created as with other blockchains. DMD may include a very small heartbeat block if for periods of time of more than 10 minutes there are no transactions.
 
-14. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in POSDAO after a number of years.
+14. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
 
 15. Sustainable long-term coin and ecosystem maintenance and issuance.
 
@@ -56,11 +56,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 DMD Diamond has taken the approach that cooperation and interoperability across chains is a must for the sustainable and long-term development of the crypto industry. For that reason, the DMDv4 is being created as a system that is fully compatible with Ethereum, using Open Ethereum addressing systems and foundations, and running EVM apps according to the protocol standards. The result is that dApps can be easily migrated across chains.
 
-Open Ethereum Client (formerly Parity) is included as part of the package for DMDv4. This is the most well-known and fastest Ethereum client and is robust and well-proven in the industry. Interoperability Bridges provide connectors to other chains, allowing the transfer of value across coins and other blockchains. DMDv4 allows easy integration by using third-party Layer 2 interoperability solutions that support DeFi apps and other apps that integrate smart contract functionality with multiple different crypto assets. Connectors allow access to games, NFT, DeFi, and other types of dApps across chains.
-
-Other solutions can interact with or run on DMD in the future. For example via TokenBridge 8 Arbitrary Message Bridge (AMB) — a bridge designed for universal cross-chain data transfer — that could potentially allow integration with other chains in the future. The idea behind these bridges is to allow smart contracts from one blockchain to understand and interpret smart contracts from other chains so that they can work together on different types of dApps or communicate across dApps.
-
-Such solutions allow for migration of fee intense parts or whole DeFi protocols, or decentralized exchanges, or similar projects to run partly or as a whole on DMD Diamond blockchain and still able to move assets back to other chains, for example, Ethereum.
+[Open Ethereum Client (formerly Parity)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) is included as part of the package for DMDv4. This is the most well-known and fastest Ethereum client and is robust and well-proven in the industry. Interoperability Bridges provide connectors to other chains, allowing the transfer of value across coins and other blockchains. DMDv4 allows easy integration by using third-party Layer 2 interoperability solutions that support [DeFi apps](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) and other apps that integrate smart contract functionality with multiple different crypto assets. Connectors allow access to games, NFT, DeFi, and other types of dApps across chains.
 
 
 ## D.4 Smart Contract Support
@@ -70,11 +66,11 @@ DMDv4 will include smart contract support based on EVM so that existing smart co
 
 ## D.5 Secure Consensus
 
-DMDv4 is a decentralized multipurpose blockchain with a highly secure and distributed consensus algorithm and a distributed system for rewarding the nodes that secure the system. Diamond has an old community with many coin holders and uses delegated Proof-of-Stake so that every coin holder can be part of the validation mechanism and cast their weight to the validators that are acting in good faith on the system.
+DMDv4 is a decentralized multipurpose blockchain with a highly secure and distributed consensus algorithm and a distributed system for rewarding the nodes that secure the system. Diamond has an old community with many coin holders and uses [delegated Proof-of-Stake](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) so that every coin holder can be part of the validation mechanism and cast their weight to the validators that are acting in good faith on the system.
 
 The DMD network allows any full node with 10,000 DMD to become a validator candidate, and for any coin holder with at least 100 DMD to stake their coins on validator candidate nodes. In this way, coin holders can signal the nodes they trust most to be reliable/stable and increase by adding coin weight on them the chance to get selected to be part of the active validator set more often. The maximum DMD per node is 50,000 DMD, either held by the node or staked by DMD coin holders. Up to 438 nodes are possible, based on the amount of DMD in circulation.
 
-Validation rotates among the validation candidates, with 25 being picked randomly every 12 hours, called Epoch. During the Epoch, the validator nodes use the Honey Badger Byzantine Fault Tolerance consensus protocol to validate transactions, and Epoch rewards are distributed equally among nodes. The distribution algorithm is weighted such that every node will get chosen to be in the Validator Set in proportion to the amount of staking on the node.
+Validation rotates among the validation candidates, with 25 being picked randomly every 12 hours, called Epoch. During the Epoch, the validator nodes use the [Honey Badger Byzantine Fault Tolerance consensus protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to validate transactions, and Epoch rewards are distributed equally among nodes. The distribution algorithm is weighted such that every node will get chosen to be in the Validator Set in proportion to the amount of staking on the node.
 
 To find more information about validation, read the Node Selection through POSDAO section. 
 
@@ -102,7 +98,7 @@ Diamond DMDv4 participants can potentially be one of three types:
 
 ● Full Node. A full node includes an EVM, the POSDAO codebase, and the full Diamond DMDv4 blockchain.
 
-● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every Epoch to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux)). Read more on the validator requirements in the Validators section.
+● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every [Epoch](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux)). Read more on the validator requirements in the Validators section.
 
 The staking will be available from a [web-based dApp](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) accessible for anyone with a wallet that supports a custom Ethereum style network.
 
@@ -110,7 +106,7 @@ Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in t
 
 ### D.6.2 Validators
 
-DMD Diamond v4 utilizes validators for the transactions, as per the HBBFT protocol. Each elected (active) validator receives an equal share of Epoch rewards for cooperative contributing to block creation and validating the transactions and compute smart contract executions on the DMD blockchain in a defined timeframe (one Epoch), each active validator shares the rewards among themselves and their delegates. The validation process has been described in detail in the Secure Consensus section.
+DMD Diamond v4 utilizes validators for the transactions, as per the [HBBFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). Each elected (active) validator receives an equal share of Epoch rewards for cooperative contributing to block creation and validating the transactions and compute smart contract executions on the DMD blockchain in a defined timeframe (one Epoch), each active validator shares the rewards among themselves and their delegates. The validation process has been described in detail in the Secure Consensus section.
 
 Block rewards for active validators and delegates on them are split proportionally according to the number of coins staked for that validator, but besides it, the validator gets the guaranteed reward on the Epoch end: 20% of validator rewards goes upfront to the node operator. The leftover 80% of validator rewards are distributed proportionally to the coin ownership (node operators coins again get their share).
 
@@ -164,7 +160,7 @@ Note that the node address is not the same as the address where the coins are co
 
 Validator candidates re-stake the coins they earn as rewards. Validator candidates and dPOS stakers on top of them can adjust (deposit or withdraw) staked coins anytime and the change (transaction of coins) happens at the next Epoch (12 hours).
 
-Please note, if a validator node has not been part of the active validator set for the last 10 years, it is considered abandoned. The coins associated with this validator will be moved to the Reinsert pot.
+Please note, if a validator node has not been part of the active validator set for the last 10 years, it is considered abandoned. The coins associated with this validator will be moved to the [Reinsert pot](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
 
 POSDAO whitepaper refers to validators and all dPOS staker on top of him as a mining pool. DMD Diamond prefers the terminology validator candidate because no mining is conducted in the DMD network and the word mining is misleading. 
 
@@ -178,7 +174,7 @@ The DAO Governance module is a weighted voting module that allows validators to 
 
 Only validator candidates registered on the permissionless network can vote in the DAO, but coin holders can stake their DMD token with any validator candidate they choose and change their affiliation at any time, with the change taking place when the Epoch changes.
 
-To stake, coin holders use a web interface or the interface of a compatible wallet that can connect to a customized Ethereum-like network and interact with dApps via WalletConnect. The validator votes on behalf of all coins that are delegated to the validator. This way, distributed governance is enabled through delegated Proof-of-Stake.
+To stake, coin holders use a web interface or the interface of a compatible wallet that can connect to a customized Ethereum-like network and interact with dApps via WalletConnect. The validator votes on behalf of all coins that are delegated to the validator. This way, distributed governance is enabled through [delegated Proof-of-Stake](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
 
 All proposals and voting are public and transparent. This is important so that participants can delegate their stake to the validators that are voting aligned with their interests.
 
