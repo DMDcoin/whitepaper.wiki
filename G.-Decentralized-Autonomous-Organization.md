@@ -27,13 +27,13 @@
    - Participate in discussions and debates within the DAO community to share your opinions and perspectives on proposed changes or decisions.
    - Monitor the voting process and outcomes to stay informed about the direction of the DAO and any changes being implemented.
 
-##### Voting phases
+##### DAO phases
 
-There are 2 main voting phases in the DMD DAO: proposal phase and voting phase. Each phase lasts 14 days. Voting phase starts straight after the proposal phase is finished. During the proposal phase, DMD holders can create votings shared within the community. The new proposals stay in the ‘new proposal’ state till the voting phase starts or the proposal is dismissed by the creator. During a voting phase, the list of proposals are moved from ‘new proposal’ state to ‘ongoing’ state so that every validator candidate can vote on the proposal. Once the voting phase is finished, a new proposal phase starts.
+There are 2 main voting phases in the DMD DAO: proposal phase and voting phase. Each phase lasts 14 days. Voting phase starts straight after the proposal phase is finished. During the proposal phase, DMD holders can create votings shared within the community. The proposals of the current proposal + voting phase stay in the Active proposals list till the dao phase finishes. During a voting phase, proposals creation is not available, but every validator candidate can vote on the proposals from the Active list, execpt from the dissmissed ones. Once the voting phase is finished, a new proposal phase starts.
 
 #### G.2.3 Proposal Submission
 
-  - Submit proposals for consideration by the DAO community if you have ideas or suggestions for improvements, changes, or new initiatives. ‘Create proposal’ functionality is available during a Proposal phase to every DMD participant. Creation fee and network fee are paid by the creator of a proposal when a new voting is created.  
+  - Submit proposals for consideration by the DAO community if you have ideas or suggestions for improvements, changes, or new initiatives. ‘Create proposal’ functionality is available during a Proposal phase to every DMD participant. Creation fee and network fee are paid by the creator of a proposal when a new voting is created. If your proposal is accepted by the comminuty, the proposal fee, paid on the proposal creation, is returned back to you on Finalization step.  
   - Follow the guidelines and requirements for submitting proposals, including providing relevant information and details to support your proposal. 
 
 ##### Proposal types
@@ -42,7 +42,7 @@ There are 3 proposal types supported by the DMD DAO community: open proposal, ec
 
 \- Open proposal
 
-The open proposal invites members of the decentralized autonomous organization to contribute their ideas and expertise towards a common goal. The proposal aims to foster collaboration and innovation within the DAO community by encouraging members to share their thoughts, suggestions, and feedback on various projects and initiatives. Open proposal can include one or several transactions that are executed in the event that the proposal is accepted an executed.
+The open proposal invites members of the decentralized autonomous organization to contribute their ideas and expertise towards a common goal. The proposal aims to foster collaboration and innovation within the DAO community by encouraging members to share their thoughts, suggestions, and feedback on various projects and initiatives. Open proposal can include one or several transactions that are executed in the event that the proposal is accepted and executed.
 
 Open proposal fields:
 
@@ -51,7 +51,6 @@ Open proposal fields:
 - optional discussion link - an external link to the community topic outside the DAO platform
 - optional payout address - a destination address the amount is sent on the proposal execution
 - optional amount in DMD - an amount sent to the payout address (mandatory, if the address is filled in)
-- optional transaction text - the note which can be passed with the transaction
 
 Open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
@@ -59,7 +58,7 @@ Open proposal requires 33% of total DAO weight participation and 33% of exceedin
 
 The proposal type where members can propose, discuss, and vote on changes to the parameters that govern the DMD ecosystem. This proposal aims to enable members to suggest modifications to key parameters such as gas price, proposal fee, minimum block wait time, maximum block wait time (heartbeat) and other elements that impact the functioning of the DMD ecosystem.
 
-Open proposal fields:
+Ecosystem parameters' change fields:
 
 - title - a name of the proposal, which is passed to the blockchain together with the description and the discussion link
 - description - detailed information about the proposal
@@ -176,7 +175,7 @@ Every validator candidate can change the decision on the voting he has previousl
 
 #### G.2.5 Proposal finalization
 
-Finalization needs to be done for each accepted or declined proposal. Once a voting phase is over and a new proposal phase starts, new proposals cannot be created before all old proposals from the previous phase are finalized. Finalization of the proposal doesn’t mean the execution of it.
+Finalization needs to be done for each accepted or declined proposal. Once a voting phase is over and a new proposal phase starts, new proposals cannot be created before all old proposals from the previous phase are finalized. Finalization of the proposal doesn’t mean the execution of it. On the step proposal fees paid for the proposal creation are returned back to proposal creator for accepted proposals only.
 If a DMD holder, who proposed, hasn’t finalized his voting, every other ecosystem participant can finalize it (he needs to go to the Historic proposals list and find the proposal here (see G.2.7 Historic proposals).
 
 Finalization requires the network fees to be paid.
