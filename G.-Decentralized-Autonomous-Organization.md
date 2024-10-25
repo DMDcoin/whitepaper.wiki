@@ -90,13 +90,13 @@ The proposal can engage in discussions about potential upgrades, share technical
 - description - detailed information about the proposal
 - GitHub link - an external link to the code changes
 - Target address - a contract address to be upgraded
-- Calldata - a contract function calldata
+- Calldata - a contract function calldata (Encoded function selector and arguments used to tell the target contract which function to execute and with what parameters)
 
 Contract upgrade proposal requires 50% of total DAO weight participation and 50% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
 ##### Proposal fee
 
-The proposal fee is fixed and stays the same for every proposal type. The start amount is 20 DMD. The proposal fee can be changed by creating a parameter change proposal.
+The proposal fee is fixed and stays the same for every proposal type. The start amount is 20 DMD. The proposal fee can be changed by creating an ecosystem parameter change proposal.
 
 ##### Dismiss proposal
 
