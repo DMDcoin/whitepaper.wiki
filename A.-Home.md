@@ -140,7 +140,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 
    + [G.2.2 DAO Governance Participation](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g22-dao-governance-participation)
 
-     + [Voting phases](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#voting-phases)
+     + [DAO phases](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#dao-phases)
 
    + [G.2.3 Proposal Submission](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g23-proposal-submission)
 
