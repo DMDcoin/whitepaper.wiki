@@ -1,11 +1,12 @@
 ## Welcome to the DMD Diamond Blockchain Version-4 (DMD v4.0) Whitepaper Wiki!
 
 1. [What is DMD Diamond?](#What-is-DMD-Diamond?)
-2. [Our values](#Our-values?)
+2. [Our values](#Our-values)
 3. [Early steps of project development](#Early-steps-of-project-development)
 4. [DMD coin](#DMD-coin)
 5. [Community](#Community)
-6. [Wiki table of contents](#Wiki-table-of-contents)
+6. [How to participate in the ecosystem?](#How-to-participate-in-the-ecosystem?)
+7. [Wiki table of contents](#Wiki-table-of-contents)
 
 ### What is DMD Diamond?
 
@@ -52,6 +53,10 @@ Our community is the hidden gem behind us. Ready to become a part of us and dive
 Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://discord.com/channels/1267133854154756178/1267151457346392065).
 
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
+
+### How to participate in the ecosystem?
+***
+As we move closer to the DMDv4 mainnet launch by the end of the year, you should get acquainted with the operations coming with the next version of the DMD diamond blockchain. Please, follow [the link](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem) to explore the opportunities. 
 
 ### Wiki table of contents
 ***
@@ -201,3 +206,5 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 [K. Community Representatives](https://github.com/DMDcoin/whitepaper/wiki/K.-DMD-Diamond-Community-Representatives)
 
 [L. Glossary](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)
+
+[M. How to participate in the DMD ecosystem](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem)
