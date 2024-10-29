@@ -127,7 +127,7 @@ In regard to participation %, it means that there is a mandatory % of participan
 5. Ecosystem parameters' change - 33%
 6. Contract upgrade - 50%
 
-If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization an execution. (See G.2.5 Finalization and G.2.6 Execution).
+If the two conditions are accomplished when the Voting phase is finished, the decision is considered as accepted, after that it requires finalization and execution. (See G.2.5 Finalization and G.2.6 Execution).
 
 If not - the decision is not accepted by the community, but it still needs to be finalized.
 
