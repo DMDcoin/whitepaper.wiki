@@ -33,6 +33,7 @@ _Option 1_
 2. Click ‘Connect’ to connect your wallet.
 > [!IMPORTANT]  
 > Diamond UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets
+
 _Option 2_
 
 The Diamond application is designed as a DApp so you can just download it from a GitHub page and launch it locally from your device inside your browser.
