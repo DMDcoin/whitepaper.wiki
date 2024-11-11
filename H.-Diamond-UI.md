@@ -111,7 +111,7 @@ If you want to remove your coins from a validator, you can use the ‘Unstake’
 
 Order flow takes place if some of the coins are not available to be unstaked at the moment, as they are part of the stake of the active validator or pending validator, who is preparing to become active in the next epoch (ususally the status lasts for 5 minutes maximum). So firstly you need to unstake all available coins, Diamond UI tells you the amount. To order DMD you need to create a separate unstake request by clicking on ‘Unstake’ once again. In this case, as well, the amount to be ordered will be shown on the UI. Your ordered coins will be kept till you claim them as soon as the Epoch ends.
 
-To claim coins, please, click ‘Claim’ button near your stake amount in the validator candidates list. The button appears near your staked coins on the Epoch end and it means, that your ordered coins are ready to be unstaked. Moreover, you can order your coins from active validator in such a way, that 100 DMD must be left in staking mode, they can be further unstaked, once the validator candidate is moved from the active set. 
+To claim coins, please, click ‘Claim’ button near your stake amount in the validator candidates list. The button appears near your staked coins on the Epoch end and it means, that your ordered coins are ready to be unstaked. Moreover, you can order your coins from active validator in such a way, that the delegator minimum stake must be left in staking mode, it can be further unstaked, once the validator candidate is moved from the active set. 
 
 #### H.2.8 Auto-restake
 
