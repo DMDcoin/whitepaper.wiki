@@ -78,7 +78,7 @@ The full list of ecosystem parameters with values:
 | maxBlockTime, minutes          | 60                 | 1800               | 60,300,600,1200,1800                                                      | 600                            |
 | proposalFee, DMD               | 10                 | 90                 | 10,20,30,40,50,60,70,80,90                                                 | 20                             |
 | governancePotShareNominator, % | 10                 | 20                 | 10,11,12,13,14,15,16,17,18,19,20                                           | 10                             |
-| ReportDisallowPeriod, minutes  | 3                  | 30                 | 3,6,9,12,15,18,21,24,27,30                                           | 15                             |
+| reportDisallowPeriod, minutes  | 3                  | 30                 | 3,6,9,12,15,18,21,24,27,30                                           | 15                             |
 
 Ecosystem parameters’ change proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. See more in the G.2.4 Voting results calculation
 
