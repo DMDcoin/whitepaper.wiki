@@ -110,6 +110,14 @@ DMD Diamond v4 utilizes validators for the transactions, as per the [HBBFT proto
 
 Block rewards for active validators and delegates on them are split proportionally according to the number of coins staked for that validator, but besides it, the validator gets the guaranteed reward on the Epoch end: 20% of validator rewards goes upfront to the node operator. The leftover 80% of validator rewards are distributed proportionally to the coin ownership (node operators coins again get their share).
 
+Here's how the epoch reward is calculated: 
+
+-> Epoch reward = (Reinsert pot + Delta pot)/6000 
+
+-> To distribute rewards toward each validator = ((Epoch reward - 10%(the governance pot share)/25))
+
+Where 25 is the total number of active validator candidates.
+
 ***
 
 _Example 1:_
