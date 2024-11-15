@@ -6,7 +6,8 @@ You are welcome to participate in open beta testing once the version is released
 
 ### 2 step - Want to become a validator candidate?
 If you plan to become a validator candidate, it is required you know how to do a complete node installation of the DMDv4 blockchain on a Linux server and the ideal configuration of the DMD diamond version of Open Ethereum, which includes the DMDv4 extensions and HBBFT/POSDAO codebase. Also, an Internet with a Static IP address and a reliable 24/7 uptime is required for a validator node. Here’s a[ DMDv4 testnet setup guide](https://github.com/DMDcoin/dmdv4-testnet) on setting up and running a node. Don’t forget, that pool creation is available with minimum 10000 DMD to be staked through the Diamond-UI. 
-3 step - Want to participate in DMD ecosystem as a delegate?
+
+### 3 step - Want to participate in DMD ecosystem as a delegate?
 If running a full node is not feasible, you can delegate your DMD to an existing validator. This is easier and still earns you rewards proportional to your coin holdings. You need just 100 DMD to start staking. In this case, you can earn rewards as well as participate in dao by either creating proposals or by staking on the validator candidate, who votes on the proposals for all the people who staked on him. This process ensures that decisions are made collectively by the community, rather than being controlled by a central authority. During open beta period you can check all the use cases related to delegate process and give any kind of feedback to the DMD representatives team. 
 
 
