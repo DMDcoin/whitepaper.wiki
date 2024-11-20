@@ -91,7 +91,7 @@ Filters for the page include
 - All
 - Active candidates (the candidates who are part of active validators set)
 - Valid candidates (the candidates who can be elected to be active in the next epoch)
-- Invalid candidates (inactive candidates)
+- Invalid candidates (the candidates who is flagged unavailable on the blockchain or has not enough stake)
 - Candidates I've staked on
 
 #### H.2.6 Delegate coins
@@ -128,7 +128,7 @@ You can inspect the main information about every validator on the validator deta
 
 - Username (if exists) - planned in future releases
 - Wallet
-- Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected and announced availability; Invalid - a candidate, who is inactive for some period of time)
+- Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected and announced availability; Invalid - a candidate who is flagged unavailable on the blockchain or has not enough stake)
 - Total candidate’s stake
 - Node stake
 - Stake on other candidates
