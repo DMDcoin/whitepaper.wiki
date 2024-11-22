@@ -89,6 +89,8 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
 
    + [D.6.2 Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d62-validators)
 
+   + [D.6.3 Node operator share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share)
+
  - [D.7 Governance](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d7-governance)
 
 [E. Technology](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology)
