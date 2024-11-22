@@ -172,6 +172,20 @@ Please note, if a validator node has not been part of the active validator set f
 
 POSDAO whitepaper refers to validators and all dPOS staker on top of him as a mining pool. DMD Diamond prefers the terminology validator candidate because no mining is conducted in the DMD network and the word mining is misleading. 
 
+### D.6.3 Node operator share
+
+In addition to earning rewards by being a validator candidate or a delegated staker on top of a validator, the configurable node operator share is another way to have a fair share of DMD Diamond’s epoch reward.
+
+A configurable node operator share is a reward mechanism where a node owner delegates a share of their node owner rewards to a different node operator address. It’s designed for DMD Diamond coin holders who want to earn rewards by owning a node but don’t have the technical skills to operate it. For example, you might have the minimum 10,000 DMD Diamond coins required to be a validator candidate but lack the technical know-how to operate a blockchain node on a Linux server. A way to maintain node ownership (rather than opting to be a delegated staker on another validator candidate) and still earn node owner rewards (at the end of the epoch) is to delegate node operation to another candidate with the necessary skills, ultimately sharing the node owner rewards with them.
+
+A node owner gets an upfront 20 percent of each epoch reward because they own the node. From this, a percentage is shared with the node operator for their role. The node owner reward (20%) is configurable for each pool, allowing a portion of this share (0.001% - 20% (20% means 100% of the node owner reward)) to be forwarded.
+
+It's noteworthy that node owners hold the keys to the staked DMD Diamond coins. The ability to participate in DAO voting also remains with the node owners. Node operators can only have such abilities when they simultaneously have the capacity to own a node.
+The configurable node operator share mechanism offers an avenue for a node hosting business to any user who wants to offer it. However, a node owner must trust any node operator they wish to use. This is because the node owner would solely bear full responsibility for any misbehavior on the node, which can result in trust score penalties.
+
+A node operator address can be set up during the pool creation step or anytime after the pool creation in the personal profile on [the Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI). It is editable once per epoch. One target address can be active at a time; setting a new one disables the old one.
+
+
 ![Node Selection through POSDAO updated](https://github.com/user-attachments/assets/c45e2cc5-c815-46e0-8072-b374db0936c5)
 
 ## D.7 Governance 
