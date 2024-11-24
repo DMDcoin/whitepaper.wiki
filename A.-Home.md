@@ -66,141 +66,79 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
 [B. Executive Summary](https://github.com/DMDcoin/whitepaper/wiki/B.-Executive-Summary)
 
 [C. Background](https://github.com/DMDcoin/whitepaper/wiki/C.-Background)
-
  - [C.1 Industry Challenges](https://github.com/DMDcoin/whitepaper/wiki/C.-Background#c1-industry-challenges)
-
  - [C.2 The DMD Diamond Blockchain's History](https://github.com/DMDcoin/whitepaper/wiki/C.-Background#c2-the-dmd-diamond-blockchains-history)
 
 [D. The DMD Diamond Blockchain's Solutions](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions)
-
  - [D.1 Mission](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d1-mission)
-
  - [D.2 Features and Benefits](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d2-features-and-benefits)
-
  - [D.3 Interoperability and Migration for DApps](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d3-interoperability-and-migration-for-dapps)
-
  - [D.4 Smart Contract Support](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d4-smart-contract-support)
-
  - [D.5 Secure Consensus](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d5-secure-consensus)
-
  - [D.6 Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d6-network-participants)
-
    + [D.6.1 Coin Holders & Wallets](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d61-coin-holders--wallets)
-
    + [D.6.2 Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d62-validators)
-
    + [D.6.3 Node operator share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share)
-
  - [D.7 Governance](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d7-governance)
 
 [E. Technology](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology)
-
  - [E.1 The Components of DMD Diamond v4 Blockchain](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e1-the-components-of-dmd-diamond-v4-blockchain)
-
  - [E.2 Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao)
-
  - [E.3 Consensus Mechanism](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e3-consensus-mechanism)
-
    + [E.3.1 Lightweight Consensus Mechanism](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e31-lightweight-consensus-mechanism)
-
    + [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol)
-
      + [E.3.2.1 HBBFT Features to Guard Against Attacks](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e321-hbbft-features-to-guard-against-attacks)
-
      + [E.3.2.2 Instant Block Finality](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e322-instant-block-finality)
-
      + [E.3.2.3 Block validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e323-block-validation)
 
 [F. Blockchain Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy)
-
  - [F.1 DMD Diamond Blockchain Coin Features](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f1-dmd-diamond-blockchain-coin-features)
-
  - [F.2 Issuance of Tokens](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f2-issuance-of-tokens)
-
    + [F.2.1 Coins Rollout & Supply](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f21-coins-rollout--supply)
-
  - [F.3 Network Initiation](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f3-network-initiation)
-
  - [F.4 Migration from DMDv3 to DMDv4](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f4-migration-from-dmdv3-to-dmdv4)
-
    + [F.4.1 DMDv3 coins to DMDv4 coins claiming](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f41-dmdv3-coins-to-dmdv4-coins-claiming)
-
    + [F.4.2 Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap)
-
  - [F.5 Solving the Lost Coins Problem (Previously Treasure Digging)](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f5-solving-the-lost-coins-problem-previously-treasure-digging)
-
    + [F.5.1 Coins Recovery Schedule](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f51-coins-recovery-schedule)
-
    + [F.6 Use of Funds](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f6-use-of-funds)
 
 [G. Decentralized Autonomous Organization](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization)
-
  - [G.1 GENERAL INFORMATION](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g1-general-information)
-
    + [G.1.1 System Overview](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g11-system-overview)
-
    + [G.1.2 User Access Levels](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g12-user-access-levels)
-
  - [G.2 GETTING STARTED](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g2-getting-started)
-
    + [G.2.1 Getting Started](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g21-getting-started)
-
    + [G.2.2 DAO Governance Participation](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g22-dao-governance-participation)
-
      + [DAO phases](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#dao-phases)
-
    + [G.2.3 Proposal Submission](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g23-proposal-submission)
-
      + [Proposal types](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#proposal-types)
-
      + [Proposal fee](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#proposal-fee)
-
      + [Dismiss proposal](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#dismiss-proposal)
-
    + [G.2.4 Voting process](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g24-voting-process)
-
      + [Voting results calculation](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#voting-results-calculation)
-
      + [Change decision](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#change-decision)
-
    + [G.2.5 Proposal finalization](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g25-proposal-finalization)
-
    + [G.2.6 Proposal execution](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g26-proposal-execution)
-
    + [G.2.7 Historic proposals](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g27-historic-proposals)
 
 [H. Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI)
-
  - [H.1 GENERAL INFORMATION](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h1-general-information)
-
    + [H.1.1 System Overview](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h11-system-overview)
-
    + [H.1.2 User Access Levels](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h12-user-access-levels)
-
  - [H.2 GETTING STARTED](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h2-getting-started)
-
    + [H.2.1 Accessing the Staking Platform](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h21-accessing-the-staking-platform)
-
    + [H.2.2 Homepage](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h22-homepage)
-
    + [H.2.3 Create a pool](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h23-create-a-pool)
-
    + [H.2.4 Remove a pool](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h24-remove-a-pool)
-
    + [H.2.5 Validator candidate list](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h25-validator-candidate-list)
-
    + [H.2.6 Delegate coins](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h26-delegate-coins)
-
    + [H.2.7 Unstake coins](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h27-unstake-coins)
-
    + [H.2.8 Auto-restake](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h28-auto-restake)
-
    + [H.2.9 Validator candidate detailed page](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h29-validator-candidate-detailed-page)
 
 [I. Claiming v4 Coins User Guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide) 
-
  - [I.1 Important information](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide#i1-important-information)
-
  - [I.2 Claiming steps](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide#i2-claiming-steps)
 
 [J. Roadmap](https://github.com/DMDcoin/whitepaper/wiki/J.-Roadmap)
@@ -210,3 +148,10 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
 [L. Glossary](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)
 
 [M. How to participate in the DMD ecosystem](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem)
+
+[N. Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System)
+ - [N.1 Early Epoch End](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end)
+   + [N.1.1 Node Communication and Smart Contracts](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n11-node-communication-and-smart-contracts)
+   + [N.1.2 Smart Contract Decision-Making](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n12-smart-contract-decision-making)
+   + [N.1.3 Verifying Chain Data](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n13-verifying-chain-data)
+   + [N.1.4 Faulty Nodes and Early Epoch Closure](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n14-faulty-nodes-and-early-epoch-closure)
