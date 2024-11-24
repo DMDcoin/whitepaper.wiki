@@ -71,7 +71,7 @@ The full list of ecosystem parameters with values:
 > [!NOTE]  
 > The maximum and minimum block time parameters will be implemented in future releases.
 
-| **Parameter**                  | Meaning                                                                | **Min possible value** | **Max possible value** | **Steps**                                | **Startvalue (On the DAO launch)** |
+| **Parameter** | Meaning | **Min possible value** | **Max possible value** | **Steps** | **Startvalue (On the DAO launch)** |
 | ------------------------------ | ---------------------------------------------------------------------- | ---------------------- | ---------------------- | ---------------------------------------- | ---------------------------------- |
 | delegateMinStake, DMD          | Minimum stake required for a delegator to participate                  | 50                     | 250                    | 50,100,150,200,250                       | 100                                |
 | minimumGasPrice, Gwei          | The lowest gas price allowed for transactions                          | 0.1                    | 10                     | 0.1,0.2,0.4,0.6,0.8,1,2,4,6,8,10         | 1                                  |
