@@ -5,141 +5,160 @@
 
 #### H.1.1 System Overview
 
-**Diamond UI** is a unified platform for the DMD community’s operations. It gives access to the validators list, epoch and network statistics, DMD news and partners, Decentralized Autonomous Organization decisions, and a personal profile for every network participant. The user has the ability to lock coins in staking mode, receive rewards, unstake the coins and many other operations.
+Diamond UI serves as a platform for the DMD community's operations. It offers access to the validators list, epoch and network statistics, DMD news and partners, Decentralized Autonomous Organization (DAO) decisions, and personal profiles for every network participant. Users can lock coins in staking mode, receive rewards, unstake coins, and perform various other operations.
 
-The dapp is created with the purpose of providing an understandable and transparent way to operate your DMD coins. It is a huge upgrade to the ‘old’ Staking UI with updated features and design.
+This dapp is designed to provide a clear and transparent way to manage your DMD coins, significantly upgrading the ‘old’ Staking UI with enhanced features and an updated design.
 
-The DAO is part of the new Diamond UI, but it is a separate module from the userflow point of view, so you can see the User Guide for the functionality [here](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
+While the DAO is integrated into the new Diamond UI, it functions as a separate module from a user flow perspective. You can find the User Guide for its functionality [here](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
 #### H.1.2 User Access Levels
 
-**User, who doesn’t connect a wallet:** the user who has access to the Staking UI Homepage, which contains network/epoch statistics, the validators list with the detailed page, FAQ.
+_**_User without a connected wallet_**_: This user has access to the Staking UI Homepage, which includes network/epoch statistics, a detailed validators list, and the FAQ section.
 
-**Validator Candidate, who connects a wallet:** the user who meets the conditions required to become a validator candidate inside the DMD ecosystem. The user has access to his profile, where he can manage his stake, and see the score, the voting power, his delegates and validators he staked on top. Moreover, he can set up a node operator share.
+_**Validator Candidate with a connected wallet**_: This user meets the requirements to become a validator candidate within the DMD ecosystem. They have access to their profile, where they can manage their stake, view their score, voting power, delegates, and the validators they've staked on. Additionally, they can set up a node operator share.
 
-**Any DMD token holder, who connects a wallet:** the user who prefers not to run his own validator candidate node or doesn't own enough minimum required DMD amount(10000). The user has the ability to stake on validator candidates and receive rewards. He has his own version of the profile to see the stake on other candidates and the details.
+_**DMD coin holder with a connected wallet:**_ This user, who prefers not to run their own validator candidate node or doesn't own the minimum required DMD amount (10,000), can stake on validator candidates and receive rewards. They have a personalized profile to view their stakes on other candidates and see detailed information.
 
 ### H.2 GETTING STARTED
 
-The DMD network allows any full node with 10,000 DMD to become a validator candidate, and any coin holder with at least 100 DMD can stake their coins on validator candidate nodes. In this way, coin holders can signal the nodes they trust most to be reliable or stable, increasing their chance of being selected to be part of the active validator set more often. The maximum DMD per node is 50,000 DMD, either held by the node or staked by DMD coin holders. Up to 438 nodes are possible, based on the amount of DMD in circulation.
+The DMD network allows any full node with 10,000 DMD to become a validator candidate, and any coin holder with at least 100 DMD can stake their coins on these validator candidate nodes. This mechanism lets coin holders signal which nodes they trust the most for reliability and stability, thereby increasing those nodes' chances of being selected for the active validator set. The maximum amount of DMD per node is capped at 50,000 DMD, either held by the node itself or staked by coin holders. Based on the DMD in circulation, up to 438 nodes can participate.
 
-Validation rotates among the validation candidates, with 25 being picked randomly every 12 hours, called the Epoch. During the Epoch, the validator nodes use the Honey Badger Byzantine Fault Tolerance consensus protocol to validate transactions, and Epoch rewards are distributed equally among nodes. The distribution algorithm is weighted such that every node will get chosen to be in the Validator Set in proportion to the amount of staking on the node.
+Validation duties rotate among the candidate nodes, with 25 nodes selected randomly every 12 hours, known as the Epoch. During each Epoch, these validator nodes use the Honey Badger Byzantine Fault Tolerance consensus protocol to validate transactions, and rewards for the Epoch are distributed equally among the nodes. The distribution algorithm ensures that every node has a chance to be included in the Validator Set in proportion to the amount of staking on the node.
 
-In addition to earning rewards by being a validator candidate or a delegated staker on top of a validator, the configurable node operator share is another way to have a fair share of DMD Diamond’s epoch reward. It is a reward mechanism where a node owner delegates a share of their node owner rewards to a different node operator address. It’s designed for DMD Diamond coin holders who want to earn rewards by owning a node but don’t have the technical skills to operate it. For example, you might have the minimum 10,000 DMD Diamond coins required to be a validator candidate but lack the technical know-how to operate a blockchain node on a Linux server. A way to maintain node ownership (rather than opting to be a delegated staker on another validator candidate) and still earn node owner rewards (at the end of the epoch) is to delegate node operation to another candidate with the necessary skills, ultimately sharing the node owner rewards with them.
+Besides earning rewards as a validator candidate or a delegated staker, there's the configurable node operator share, another method to earn a fair share of DMD Diamond’s epoch reward. This mechanism allows a node owner to delegate a portion of their rewards to a different node operator address. It's tailored for DMD Diamond coin holders who want to earn rewards through node ownership but lack the technical expertise to operate it. For instance, if you have the minimum 10,000 DMD Diamond coins required to be a validator candidate but lack the skills to manage a blockchain node on a Linux server, you can delegate node operation to someone with the necessary skills, thus sharing the node owner rewards with them.
 
 #### H.2.1 Accessing the Staking Platform
 
 _Option 1_
 
-1. Visit the official website of the DMD blockchain staking platform. Link: To be added by dev team once open beta is launched
+1. Visit the official website of the DMD blockchain staking platform. Link: **_To be added by dev team once open beta is launched_**
 2. Click ‘Connect’ to connect your wallet.
-> [!IMPORTANT]  
+
 > Diamond UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets
 
 _Option 2_
 
-The Diamond application is designed as a DApp so you can just download it from a GitHub page and launch it locally from your device inside your browser.
+The Diamond application, designed as a DApp, can be downloaded from GitHub and launched locally in your browser.
 
-In this case, you don’t need to interact with our UI page, but you can directly interact with the blockchain and even replace the API server to your own node or any DMD node that provide API access for interacting with the blockchain.
+This setup allows you to bypass our UI page and interact directly with the blockchain. You can also replace the API server with your own node or any DMD node that provides API access.
 
-Some centralized stored data like Grafana statistics could be empty if the centralized servers are offline, but basic interaction with the DMD network for staking purposes will be possible even if all our websites are offline.
+While some centralized data like Grafana statistics might be unavailable if centralized servers are offline, you can still perform basic interactions with the DMD network for staking purposes even if all our websites are offline.
 
 #### H.2.2 Homepage
 
-Users who haven’t connected wallets have access to the main page of the Staking UI with
+Users with connected wallets have access to Personal Profile:
 
-1. Network and Epoch statistics (the indexes related to the network and epoch state)
-2. DMD news (the section related to the latest news inside the DMD ecosystem) - future planned upgrade
-3. Top 5 validator candidates list (top 5 with the highest total stake)
-4. DMD Ecosystem participants (the partner’s list)
-5. FAQ.
-
-Moreover, they can go to the full validator candidate list with the total stake, voting power, and score visible. The validator candidate detailed page is available as well.
-Once a wallet is connected, the users see their personal profile, where all the important information about their coins is stored with:
-
-1. Username (can be changed through DMD renaming system) - future planned upgrade
-2. Stake (if enough they can create a pool as a validator candidate)
-3. Voting power (for validator candidates; it is calculated as %: amount of coins staked by the validator candidate to the whole amount of coins in staking mode)
-4. Stake on other candidate and the list of the adderesses (in case if the user staked DMD on one or several validators)
-5. Score (for validator candidates; combined score value, based on the results of generating the shared key, the stability of the validator connection and misbehavior reports from other validators)
-6. Delegates list (for validator candidates; the list of accounts, who staked on the validator candidate)
-7. [Node operator share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share) value (if exists)
-8. DAO phase (the DAO period: either Proposal phase or Voting phase)
-9. DMD News (the section related to the latest news inside the DMD ecosystem) - future planned upgrade
-10. Network and Epoch statistics (the indexes related to the network and epoch state)
-11. Top 5 validator candidates (top 5 with the highest total stake)
+* Username: Can be changed through the DMD renaming system (future planned upgrade).
+* Stake: Total stake of the network participant and his pool (if it was created).
+* Create a pool option: For validator candidates if the amount of DMD exceeds 10000.
+* Voting Power: Calculated as the percentage of coins staked by the validator candidate relative to the total coins in staking mode.
+* Stake on Other Candidates: List of addresses where the user has staked DMD on one or several validators.
+* Score: Combined score value based on key generation results, validator connection stability, and misbehavior reports.
+* Delegates List: Accounts that have staked on the validator candidate.
+* Node Operator Share: [Node operator share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share) value, if applicable.
+* DAO Phase: Current DAO period, either Proposal or Voting phase.
+* DMD News: Latest news within the DMD ecosystem (future planned upgrade).
+* Network and Epoch Statistics: Indexes related to the network and epoch state.
+* Top 5 Validator Candidates: List of the top 5 validators with the highest total stake.
 
 #### H.2.3 Create a pool
 
-Any user who wants to be a validator candidate needs to create a pool and stake his coins. To do it, you need to connect your wallet, go to your personal profile and click the ‘Create a pool’ button. 
+To become a validator candidate, follow these steps:
 
-After that, a pop-up appears where you can choose the number of coins you want to lock (minimum 10000 DMD), moreover, you need to provide a public key of the node. 
+1. Connect your wallet.
+2. Go to your personal profile.
+3. Click the ‘Create a pool’ button.
 
-If you want to share the the node owner reward with the node operator, activate the checkbox. Once it is activated, you need to provide the node operator address and reward % you want to pass to the node operator, allowing a portion of you share as a validator (20%) to be forwarded (0.001% - 20% (20% means 100% of the node owner reward)). A node operator address can be set up anytime after the pool creation in the personal profile. It is editable once per epoch. One target address can be active at a time; setting a new one disables the old one.
+Next, a pop-up will appear, allowing you to:
 
-After that click the ‘Create’ button. A wallet pop-up will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the pool creation. After the transaction is completed, the amount appears in the my stake and node stake information, and the voting power is calculated for your stake.
+1. Select the number of coins you want to lock (minimum 10,000 DMD).
+2. Provide the public key of the node.
+
+If you wish to share the node owner reward with the node operator, check the box and enter the node operator address along with the reward percentage (0.001% to 20%).
+
+You can set up the node operator address anytime after pool creation through your personal profile. Note that it can be edited once per epoch, and only one target address can be active at a time. Setting a new address will disable the old one.
+
+Finally, click the ‘Create’ button. A wallet pop-up will prompt you for transaction approval. Click ‘Approve’ to finalize the pool creation. Once the transaction is complete, the staked amount and node information will be updated, and your voting power will be calculated.
 
 #### H.2.4 Remove a pool
 
-It is possible to remove a pool, but the validator candidate must not be a part of active set. A new pool can never be setup with the same address that was used in a previous pool (by removing empty pools we can exclude them for all data collections and history). To perform the pool removal, click on the ‘Remove pool’ button in the personal profile.
+To remove a pool, the validator candidate must not be part of the active set. Once removed, the same address cannot be used for a new pool. To remove a pool, click the ‘Remove pool’ button in your personal profile.
 
-You can’t remove or unstake the part of the pool (less than 10000 DMD minimum required), the full amount of coins must be removed at once.
+It's important to note that you cannot remove or unstake a portion of the pool if it falls below the minimum requirement of 10,000 DMD. The entire amount must be removed at once.
 
 #### H.2.5 Validator candidate list
 
-To see all the available validators, click the Validators tab or the ‘See full list’ button below the Top 5 validator candidates on the Homepage. A list of all validators will be shown.
+To see all available validators, click the Validators tab or the ‘See full list’ button below the Top 5 validator candidates on the Homepage. This will display a list of all validators.
 
-Every validator candidate has Wallet or Username information, status, total stake, voting power, and score mentioned in the list. If you have connected your wallet with at least the minimum amount of coins to be available for staking (100 DMD), ‘Stake’ button appears near the validator candidate, and you can stake on top (the mandatory condition is that the validator candidate must be valid or active, and have less than 50000 DMD). You can stake on active candidates, but your coins will become active in the next Epoch. If you have already staked on the validator candidate, you will see your stake near the validator candidate in the list. In this case, you can either delegate more or unstake your coins.
+Each validator candidate in the list includes:
 
-Filters for the page include
+* Wallet or Username information
+* Status
+* Total stake
+* Voting power
+* Score
 
-- All
-- Active candidates (the candidates who are part of active validators set)
-- Valid candidates (the candidates who can be elected to be active in the next epoch)
-- Invalid candidates (the candidates who is flagged unavailable on the blockchain or has not enough stake)
-- Candidates I've staked on
+If you have connected your wallet and have at least 100 DMD (minimum required for staking), a ‘Stake’ button will appear next to the validator candidate. You can stake on top of valid or active candidates with less than 50,000 DMD. Note that while you can stake on active candidates, your coins will only become active in the next Epoch. If you have already staked on a validator candidate, your stake will be visible next to the candidate in the list, and you will have options to delegate more or unstake your coins.
+
+Filters for the page include:
+
+* All: Display all candidates.
+* Active candidates: Candidates who are part of the active validators set.
+* Valid candidates: Candidates eligible for election in the next epoch.
+* Invalid candidates: Candidates flagged as unavailable on the blockchain or lacking sufficient stake.
+* Candidates I've staked on: Candidates you have staked on.
 
 #### H.2.6 Delegate coins
 
-To delegate tokens to your desired validator, click the ‘Stake’ button near the validator you wish to delegate on the Validator list page. You can also delegate from the Validator detailed page.
+To delegate tokens to your chosen validator, follow these steps:
 
-A form will appear, showing the validator and a field to enter the amount to lock in staking mode. Enter the amount of tokens you wish to lock and click ‘Stake’. Please note, that the minimum required amount for delegation is 100 DMD. A wallet popup will appear, asking for approval for the transaction. Click ‘Approve’ to finalize the lock in staking mode. After the transaction is completed, a popup will indicate that the tokens were successfully locked.
+1. Click the ‘Stake’ button near the desired validator on the Validator list page or from the Validator detailed page.
+2. A form will appear, displaying the validator and a field to enter the amount of tokens to lock in staking mode. Enter the amount (minimum 100 DMD) and click ‘Stake’.
+3. A wallet popup will appear for transaction approval. Click ‘Approve’.
 
-Your tokens are now delegated to the selected validator. You can now see the delegated amount next to the validator in the validator list. If you choose the active validator to stake on top, the coins locked will become active and earn rewards for you in the next Epoch only. The staking pop-up will notify about it.
+Your tokens are now delegated to the selected validator, and you can see the delegated amount next to the validator in the list. If you stake on an active validator, your coins will become active and earn rewards starting from the next Epoch. This information will be indicated in the staking pop-up.
 
-In the next releases, there will be the ability to ‘Redelegate’ the coins from one validator candidate to another. In this case, if you want to move your tokens to a different validator, you can use the ‘Stake’ button. Once you click it, a popup will show up with information about the validators you have already staked coins on and the proposal that you choose the amount you would like to redelegate to the new validator. 
+Upcoming Feature: Redelegation In future releases, you will be able to ‘Redelegate’ tokens from one validator candidate to another. To redelegate, click the ‘Stake’ button, and a popup will show information about your current stakes and allow you to select the amount you wish to redelegate to a new validator. 
 
 #### H.2.7 Unstake coins
 
-If you want to remove your coins from a validator, you can use the ‘Unstake’ button on the Validator list or detailed page. Once you click on it, a pop-up will show up asking you which amount you would like to unstake. The flow is applicable to the validator candidate stake as well, when you want to withdraw rewards, the only limitation is that the minimum required stake amount (10000 DMD) is not available to be touched, you can return coins back only be removing the node. 
-‘Unstake’ button triggers the calculation of DMD you are able to unstake at the moment and the amount, which can be ordered. You need to unstake available coins first to proceed with the order flow. Click on the ‘Unstake’ button and approve the transaction in your wallet. 
-Moreover, you can unstake your coins from active validator in such a way, that the delegator minimum stake must be left in staking mode. It can be further unstaked, once the validator candidate is moved from the active set. 
+To remove your coins from a validator, follow these steps:
 
-Order flow takes place if some of the coins are not available to be unstaked at the moment, as they are part of the stake of the active validator or pending validator, who is preparing to become active in the next epoch (usually the status lasts for 5 minutes maximum). So firstly you need to unstake all available coins, Diamond UI tells you the amount. To order DMD you need to create a separate unstake request by clicking on ‘Unstake’ once again. In this case, as well, the amount to be ordered will be shown on the UI. Your ordered coins will be kept till you claim them as soon as the Epoch ends.
+1. Click the ‘Unstake’ button on the Validator list or detailed page.
+2. A pop-up will appear, asking for the amount you wish to unstake. Note that the minimum required stake amount (10,000 DMD) cannot be partially unstaked; the full amount must be removed by removing the node.
+3. The ‘Unstake’ button will calculate the DMD you can currently unstake and the amount that can be ordered. Unstake available coins first to proceed with the order flow, then approve the transaction in your wallet.
 
-To claim coins, please, click ‘Claim’ button near your stake amount in the validator candidates list. The button appears near your staked coins on the Epoch end and it means, that your ordered coins are ready to be unstaked.
+You can also unstake from an active validator, provided the minimum stake amount remains in staking mode. This minimum can be further unstaked once the validator candidate is no longer part of the active set.
+
+If some coins cannot be unstaked immediately because they are part of an active or pending validator's stake, you will need to follow the order flow:
+
+1. Unstake all available coins first, as indicated by Diamond UI.
+2. Create a separate unstake request for the remaining amount by clicking ‘Unstake’ again. The amount to be ordered will be shown on the UI, and these coins will be kept until you claim them after the Epoch ends.
+
+To claim your coins, click the ‘Claim’ button next to your stake amount in the validator candidates list. This button appears at the end of the Epoch, indicating your ordered coins are ready to be unstaked.
 
 #### H.2.8 Auto-restake
 
-Every Epoch end all claimable rewards are accredited to the staked balance of the validator and his delegates. It means that there is no additional entity for reward storage, but your rewards are added to the stake and can be further unstaked if needed.
+At the end of each Epoch, all claimable rewards are credited directly to the staked balance of the validator and their delegates. This means there is no separate entity for reward storage; instead, your rewards are added to your stake and can be unstaked if needed.
 
 Example:
 
-You have staked 500 DMD on the validator, common reward received is 100 DMD (let’s assume that your reward is 10%). It means that at the next Epoch your stake becomes 510 DMD.
+If you have staked 500 DMD on a validator and receive an epoch reward of 100 DMD (assuming your reward is 10%), your stake will increase to 510 DMD at the next Epoch.
 
 #### H.2.9 Validator candidate detailed page
 
-You can inspect the main information about every validator on the validator detailed page. Here there are
+* Username: If available (planned for future releases).
+* Wallet Address
+* Status:
+  + Active: Part of the active set.
+  + Valid: Not part of the active set, but eligible for election and has announced availability.
+  + Invalid: Flagged as unavailable on the blockchain or does not have enough stake.
+* Total Candidate's Stake
+* Node Stake
+* Stake on Other Candidates
+* Score
+* Voting Power
+* List of Delegates: Includes username/address and the delegated stake.
+* Validator Candidate's Participation during the DAO Phase: Note that historic proposals are not presented on this page, but you can navigate to the DAO historic proposals' storage to find previous voting results.
 
-- Username (if exists) - planned in future releases
-- Wallet
-- Status (Active candidate is part of the active set; Valid - is not part of the active set, but can be elected and announced availability; Invalid - a candidate who is flagged unavailable on the blockchain or has not enough stake)
-- Total candidate’s stake
-- Node stake
-- Stake on other candidates
-- Score
-- Voting power
-- List of delegates with username/address and delegated stake
-- Validator candidate’s participation during the DAO phase. Please note, that historic proposals are not presented on the page, but you can navigate to the DAO historic proposals' storage to find the voting results of the previous voting phases
-
-If you have already staked on the candidate, it is possible to lock more coins in staking mode on the page or unstake your coins.
+If you have already staked on a candidate, you can lock more coins in staking mode or unstake your coins directly from this page.
