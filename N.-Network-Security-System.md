@@ -35,3 +35,57 @@ Early Epoch End Trigger value is directly related to Hbbft Fault Tolerance value
 | 25           | 8                     | 6                       |
 
 
+### N.2 Bonus Score System
+
+#### N.2.1 Overview
+
+The Bonus Score System is designed to incentivize validators to exhibit good behavior and penalize bad behavior within a blockchain network. Each validator has a bonus score that affects their likelihood of being selected for validation duties. The score ranges between a minimum score (MIN_SCORE) and a maximum score (MAX_SCORE), ensuring that no validator’s score falls below or exceeds these thresholds.
+MIN_SCORE: 1
+MAX_SCORE: 1000
+
+The Bonus Score is multiplied by the staking amount to determine the likelihood of being selected as an active validator for the next epoch. This means that a validator with a Bonus Score of 1,000 has a likelihood of inclusion that is 1,000 times higher than that of a validator with a Bonus Score of 1.
+
+#### N.2.2 Bonus Score Points
+Validators start with a default score (at least MIN_SCORE) and their score is adjusted based on various factors described in the following sections.
+
+##### N.2.2.1 Factors Increasing the Bonus Score
+
+1) Standby Bonus
+Description: Validators who were available and ready to participate but were not selected for the current validator set.
+Impact: Their bonus score increases over time while they remain on standby, making them more likely to be selected in future rounds.
+Mechanism: At epoch end, calculates the score increase based on the duration of availability since the last update.
+Factor: 15 points / epoch
+
+##### N.2.2.2 Factors Decreasing the Bonus Score
+
+1) No Standby Penalty
+Description: Validators who are marked as unavailable when they should be on standby.
+Impact: Their bonus score decreases, reducing their chances of being selected.
+Mechanism: At epoch end, decreases the score based on the duration of unavailability since the last update.
+Factor: -15 points / epoch
+
+2) No Key Write Penalty
+Description: Validators who fail to write necessary keys or participate in key generation processes (e.g., missing Part/ACK messages).
+Impact: Immediate and significant reduction in their bonus score.
+Mechanism: Applies a fixed score deduction regardless of time.
+Factor: -100 points
+
+3) Disconnection Penalty
+Description: Validators losing network connectivity.
+Impact: Their bonus score decreases proportionally to the duration of disconnection.
+Mechanism: On re-connection, calculates the score reduction based on the time interval of disconnection.
+Factor: -100 points / epoch
+
+4) Epoch End Unavailability Penalty
+Description: Validators still disconnected at the end of an epoch.
+Impact: Immediate and significant reduction in their bonus score.
+Mechanism: Applies a fixed score deduction regardless of time.
+Factor: -100 points
+
+#### N.2.3 Examples
+We assume a default epoch length of 12 hours.
+
+For a validator starting with 1(MIN_SCORE) bonus score, being available uninterrupted for 33 days will earn 66 * 15 = 990 bonus points for a total score of 991. 
+
+If the validator is unavailable for 6 hours, then reconnects he will lose 100 * 0.5 = 50 points. If the validator missed an epoch end during that time another 100 points are deducted for a total of 150 points.
+
