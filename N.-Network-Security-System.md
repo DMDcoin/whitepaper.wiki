@@ -50,36 +50,56 @@ Validators start with a default score (at least MIN_SCORE) and their score is ad
 
 ##### N.2.2.1 Factors Increasing the Bonus Score
 
-1) Standby Bonus
+_1) Standby Bonus_
+
 Description: Validators who were available and ready to participate but were not selected for the current validator set.
+
 Impact: Their bonus score increases over time while they remain on standby, making them more likely to be selected in future rounds.
+
 Mechanism: At epoch end, calculates the score increase based on the duration of availability since the last update.
+
 Factor: 15 points / epoch
 
 ##### N.2.2.2 Factors Decreasing the Bonus Score
 
-1) No Standby Penalty
+_1) No Standby Penalty_
+
 Description: Validators who are marked as unavailable when they should be on standby.
+
 Impact: Their bonus score decreases, reducing their chances of being selected.
+
 Mechanism: At epoch end, decreases the score based on the duration of unavailability since the last update.
+
 Factor: -15 points / epoch
 
-2) No Key Write Penalty
+_2) No Key Write Penalty_
+
 Description: Validators who fail to write necessary keys or participate in key generation processes (e.g., missing Part/ACK messages).
+
 Impact: Immediate and significant reduction in their bonus score.
+
 Mechanism: Applies a fixed score deduction regardless of time.
+
 Factor: -100 points
 
-3) Disconnection Penalty
+_3) Disconnection Penalty_
+
 Description: Validators losing network connectivity.
+
 Impact: Their bonus score decreases proportionally to the duration of disconnection.
+
 Mechanism: On re-connection, calculates the score reduction based on the time interval of disconnection.
+
 Factor: -100 points / epoch
 
-4) Epoch End Unavailability Penalty
+_4) Epoch End Unavailability Penalty_
+
 Description: Validators still disconnected at the end of an epoch.
+
 Impact: Immediate and significant reduction in their bonus score.
+
 Mechanism: Applies a fixed score deduction regardless of time.
+
 Factor: -100 points
 
 #### N.2.3 Examples
