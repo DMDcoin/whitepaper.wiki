@@ -34,6 +34,13 @@ Early Epoch End Trigger value is directly related to Hbbft Fault Tolerance value
 | 22           | 7                     | 5                       |
 | 25           | 8                     | 6                       |
 
+#### N.1.5 Validator Set Upscaling
+
+Upscaling occurs only when the validator set is below the optimal size of 25 validators. If the network detects a sufficient number of healthy, electable candidates, it will trigger an upscaling event. This involves shortening the current epoch's duration to initiate a new epoch with more validators. Consequently, the validators of the current epoch will receive reduced rewards proportional to the shortened timeframe. For example, if the epoch was initially set for 12 hours and is reduced to 6 hours, the rewards will be halved.
+
+The upscaling only takes place when the active validator set is 16 or fewer.
+
+The goal is to maintain a decentralized network, as a larger validator set provides more "spare" validators. In this context, "spare" refers to the fact that only 2/3 + 1 of the validators are required to produce a block, while the remaining validators act as additional security. The larger the validator set, the greater the number of spare validators, which enhances network resilience and security.
 
 ### N.2 Bonus Score System
 
