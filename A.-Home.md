@@ -155,6 +155,7 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
    + [N.1.2 Smart Contract Decision-Making](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n12-smart-contract-decision-making)
    + [N.1.3 Verifying Chain Data](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n13-verifying-chain-data)
    + [N.1.4 Faulty Nodes and Early Epoch Closure](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n14-faulty-nodes-and-early-epoch-closure)
+   + [N.1.5 Validator Set Upscaling](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n15-validator-set-upscaling)
  - [N.2 Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system)
    + [N.2.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n21-overview)
    + [N.2.2 Bonus Score Points](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n22-bonus-score-points)
