@@ -44,7 +44,13 @@ There are three types of proposals supported by the DMD DAO community: open prop
 
 \- Open proposal
 
-An open proposal invites members of the decentralized autonomous organization to contribute their ideas and expertise toward a common goal. This proposal aims to foster collaboration and innovation within the DAO community by encouraging members to share their thoughts, suggestions, and feedback on various projects and initiatives. Open proposals can include one or several transactions that are executed if the proposal is accepted and executed.
+An open proposal allows members of a decentralized autonomous organization (DAO) to collaborate by sharing their ideas and expertise to achieve a common goal. It fosters community engagement, innovation, and collective decision-making by encouraging members to provide feedback, suggestions, and insights on various projects and initiatives.
+
+To create an open proposal, simply provide a title and a description outlining your idea. Once submitted, the proposal can be further discussed on social media or other communication channels to gather community input.
+
+When validators are ready to make a decision, they can cast their votes. Moreover, you can request funding for one or more Externally Owned Accounts (EOAs) by specifying the payout address and the amount during the open proposal creation process. Once approved and executed, the transaction will be sent, and the funds will be distributed.
+
+The funding for approved proposals comes from the governance pot. You can check the available balance of the pot on the DAO’s main page.
 
 Open proposal fields:
 
@@ -58,7 +64,9 @@ An open proposal requires 33% of total DAO weight participation and 33% of excee
 
 \- Ecosystem parameter change proposal
 
-This proposal type allows members to propose, discuss, and vote on changes to the parameters that govern the DMD ecosystem. The aim is to enable members to suggest modifications to key parameters, such as gas price, proposal fee, minimum block wait time, maximum block wait time (heartbeat), and other elements affecting the ecosystem's functionality.
+This proposal type allows members of the DMD ecosystem to propose, discuss, and vote on adjustments to key parameters that govern the network. It empowers the community to suggest modifications to critical settings such as gas price, proposal fee, block gas limit, and other factors that influence the ecosystem's performance and functionality.
+
+Changes to these parameters can be made within predefined limits by increasing or decreasing the values within the allowed threshold. The current list of configurable parameters is provided in the table below and may be updated in the future as needed.
 
 Ecosystem parameter change fields:
 
@@ -87,7 +95,11 @@ An ecosystem parameters' change proposal requires 33% of total DAO weight partic
 
 \- Contract upgrade proposal
 
-Members can engage in discussions about potential upgrades, share technical expertise, and propose changes to enhance the functionality, security, and efficiency of smart contracts. By submitting proposals and participating in transparent voting processes, members can collectively decide which upgrades should be implemented, ensuring that DMD's smart contracts remain up-to-date and aligned with the evolving needs of the community. Contract upgrade proposals can include one or several transactions that are executed if the proposal is accepted and executed.
+Members can collaborate on potential upgrades by sharing technical insights, discussing improvements, and proposing changes to enhance the functionality, security, and efficiency of smart contracts. Through transparent voting processes, the community can collectively determine which upgrades should be implemented, ensuring that DMD’s smart contracts stay current and aligned with the evolving needs of the ecosystem.
+
+Contract upgrade proposals allow for updates to any contract owned by the DAO. To submit a proposal, you need to specify the target contract and provide the calldata for the upgrade.
+
+_Note: The development team is currently preparing a technical guide to assist with creating and submitting contract upgrade proposals._
 
 Contract upgrade proposal fields:
 
