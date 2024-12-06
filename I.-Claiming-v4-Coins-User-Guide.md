@@ -44,7 +44,7 @@ Inside the message text, you need to paste your address where you want to receiv
 
 ![Image.png](https://lh7-us.googleusercontent.com/TM25r3V4YXarVpDFv0lTrc_2SVPrWbylIfi-iwT_fs_2OHvsUfsnxrmDnvJnJRLUD9h7CekHtvGyV0lUvAUcxVRf0QIXbDeLm2R84z-kPXIqw7kkvIf3z_c6udwxY490Aa3EMPakkSo0eu0MO4x-0tc)
 
-IMPORTANT: We can process all Signatures that start with ‘I’ or ‘H’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address. Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] nn`. After you’ve changed the message, please click ‘Sign message’ once again. You can do it several times till you receive the signature started with ‘I’ or ‘H’.
+IMPORTANT: We can process all Signatures that start with ‘I’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address. Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] nn`. After you’ve changed the message, please click ‘Sign message’ once again. You can do it several times till you receive the signature started with ‘I’.
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
