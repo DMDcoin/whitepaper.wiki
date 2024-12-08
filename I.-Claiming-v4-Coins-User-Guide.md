@@ -51,9 +51,7 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it: http://62.171.133.46:8080/
 
-10. Open the claiming tool. Link: https://beta-claiming.bit.diamonds/
-
-**IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
+10. Open the claiming tool. Link: https://beta-claiming.bit.diamonds/ **IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
 
 11. Enter your v3 wallet address from which you want to claim. Previously, you have already signed a message from the wallet.
 
