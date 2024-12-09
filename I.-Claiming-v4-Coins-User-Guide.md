@@ -6,11 +6,11 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 
 ### I.1 Important information
 
-1. Set up a wallet that can accept DMDv4. Any Ethereum-compatible wallet can accept DMDv4. Minerva Wallet includes DMDv4 as one of its supported coins by default.
+1. Set up a wallet that can accept DMDv4. Any Ethereum-compatible wallet can accept DMDv4.
 2. V3 coins have 1to1 value to V4 coins, so for every 1 DMD from the version 3 you will get 1 DMD from the version 4.
-3. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity
+3. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity.
 4. We recommend copying the v4 address you want to claim to from the wallet manager in order to avoid differences in the address formats and case-sensitive aspect.
-5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins
+5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins.
 6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins. The link to the [Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap).
 7. Claiming UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
 
@@ -32,8 +32,9 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 
 ![Image.png](https://lh7-us.googleusercontent.com/A2sqqPaS41SVwm9xkwI0-Xnwj-1NuZFWN75JEnzSXj61o8DZap0LKsatJMv-bSKa_1c00UCPFEYBZMpIdAKlq1U31j7shi8x1xQawWUgHJyW3sPAHDwtd8f93Mngw5pcFKW7smOzzrS08OIcMAKTuXY)
 
-5. Enter the standard claiming message we’ve created for the purpose. IMPORTANT: The final message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
-Inside the message text, you need to paste your address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
+5. Enter the standard claiming message we’ve created for the purpose. Testnet message: `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address]`
+IMPORTANT: The final mainnet message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
+Inside the message text, you need to paste your v4 address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
 ![Image.png](https://lh7-us.googleusercontent.com/_dX-UkKNcxBxvfq8apWSh8oHV9C6QctNnFao-xCLiGpTFsYjYrNM9CYN0UfLXLNkxU0qWNuMCXEku5Kuya9CP--PK0bkQEBs6CfQ2V0HjGd64tzZ9DOqefsicaAJFuy-hjpq1iK30mOjQsXzWnDk_cQ)
 
@@ -45,7 +46,7 @@ Inside the message text, you need to paste your address where you want to receiv
 
 ![Image.png](https://lh7-us.googleusercontent.com/TM25r3V4YXarVpDFv0lTrc_2SVPrWbylIfi-iwT_fs_2OHvsUfsnxrmDnvJnJRLUD9h7CekHtvGyV0lUvAUcxVRf0QIXbDeLm2R84z-kPXIqw7kkvIf3z_c6udwxY490Aa3EMPakkSo0eu0MO4x-0tc)
 
-IMPORTANT: We can process all Signatures that start with ‘I’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address. Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] nn`. After you’ve changed the message, please click ‘Sign message’ once again. You can do it several times till you receive the signature started with ‘I’.
+IMPORTANT: We can process all Signatures that start with ‘I’. If your signature starts with another letter, please try again with adding a letter or a number at the end of the message. You can also use another v4 address inside the message text (be sure you have access to it). Example: the adjusted message `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 1` or `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address] 123`. After you’ve changed the message, please click ‘Sign message’ once again. You need to do it several times (changing the message text with the postfix) till you receive the signature started with ‘I’.
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
@@ -61,7 +62,7 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 ![Image.png](https://lh7-us.googleusercontent.com/T7D7ltkyBb49zWhjY4e_HSZqSsSx402GCqVI6XVrnyd6gsi-X67yIA-hFqc4tvZecDxzlqOBC6_7e5h4wYAW3QybQR4SxYvxDImh30lgzmd6w1sAcxP-GZLIq05pJe_EdnoiOkrEJ_wVQ1bkXURTts4)
 
-13. Enter your v4 address, which was specified in the message you’ve signed from v3 wallet. Please note, if the address is in incorrect format, you will get the error message like this:
+13. Enter your v4 address, which was specified in the message you’ve signed from v3 wallet (the one with correctly generated signature started with 'I'). Please note, if the address is in incorrect format, you will get the error message like this:
 
 ![Image.png](https://lh7-us.googleusercontent.com/v-3VTSsIN9mS_qOsz8Pu7ll5-Rx3x7HtETqqrvDKYAp31NYaklO008fKhL0BACodL_XpHi64AJuheecloamyYuy-e7CEaTqZcK4L0p0480AyK23WVcwUrtCofgZL3FH2D8Xcc4kpQHSX4nXppGZ_b0A)
 
@@ -69,11 +70,11 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 ![Image.png](https://lh7-us.googleusercontent.com/3b5pZHo2eSiovtpG8WotLbJIhsDci_K9QV4vDWh6GUkFKDvo_SkB-3ssdm4g5AKuW8OPSIIf60Si5laXo1A2ue_Vd1fKoM5cFvJAd8BxVdaigPkOgkPRMAzbTHUXiwlT9EIv0OH9Lirg2QbdE4LziS8)
 
-15. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols. If not - please correct it manually.
+15. Check the message if it is the same as the message from the v3 wallet client you’ve signed. Please be sure that it contains all the symbols and corresponds to the message you have in the opened v3 wallet. If not  - please correct it manually by coping it from the v3 wallet and pasting to claiming tool. You need to copy it, not to add the postfix as additional line, because the hidden symbols matter for the claiming tool.
 
 ![Image.png](https://lh7-us.googleusercontent.com/qJkNcEa3FjHzhDjpy151rIdw_m5lKdOU311G3J-1V72FJ18dSqnFXoZoICHMmpHLUcqZaFjUV8Vk1gAcwJhqqLYbU_qgmvqx7Efv5M_czyCW9Xfl1Hz7Q6fIvle33P7EuHQaQKhzYQckhmFPAU_6RAU)
 
-16. Enter the signature copied from the v3 wallet, which was obtained on the ‘Sign signature’ step, please check the rules from the point 7, so that the signature meets the requirements.
+16. Enter the signature copied from the v3 wallet, which was obtained on the ‘Sign signature’ step, please check the rules from the point 7, so that the signature meets the requirements (starts from 'I', if not - return back to point 7).
 
 ![Image.png](https://lh7-us.googleusercontent.com/Z0JV8-o5wOgxEpoBEJ9eXgWcIMEEsdFGAO9ge4z3CSurx3acFDGAEYm9-7uUnN6qbJdFZhx0UNA0lyfhMXSar4CZ18uTdsspk9YmE_4MjKib_ppG9VDjxOm41iVM9d3S0fAj5U5tToMRF7Om4hCsXYA)
 
