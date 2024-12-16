@@ -228,7 +228,7 @@ Community members can delegate their DMD to validator candidates. This increases
 
 ##### 5. Rewards and Accountability
 
-- Reward Distribution: At the end of each epoch, validators earn rewards for their contributions, check more details about rewards distribution in D.6.2.5 Validator reward.
+- Reward Distribution: At the end of each epoch, validators earn rewards for their contributions, check more details about rewards distribution [here](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward).
 - Monitoring and Reannouncing Availability: Validators must maintain consistent network performance. If flagged as unavailable, they can reannounce their availability by interacting with the network and proving they are up-to-date​.
 
 The DMD election mechanism emphasizes transparency, fairness, and decentralization. By combining stake-based prioritization, random selection, and accountability measures, the system ensures a robust and reliable validator set that upholds the network's integrity.
@@ -248,7 +248,7 @@ To determine if a validator is abandoned, the smart contract verifies if:
 
 ### D.6.2.5 Validator reward
 
-Block rewards for active validators and their delegates are split proportionally according to the number of coins staked for each validator. Additionally, validators receive a guaranteed reward at the end of each Epoch. Twenty percent (20%) of validator rewards go directly to the node owner. This 20% may include the node operator's share if configured. For details, see the description [here](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain%27s-Solutions/_edit#d63-node-operator-share). The remaining 80% of the validator rewards are distributed proportionally to coin ownership, including the node owner’s coins (so the validator gets the rewards twice: upfront 20% + % for his staked coins).
+Block rewards for active validators and their delegates are split proportionally according to the number of coins staked for each validator. Additionally, validators receive a guaranteed reward at the end of each Epoch. Twenty percent (20%) of validator rewards go directly to the node owner. This 20% may include the node operator's share if configured. For details, see the description [here](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share). The remaining 80% of the validator rewards are distributed proportionally to coin ownership, including the node owner’s coins (so the validator gets the rewards twice: upfront 20% + % for his staked coins).
 
 If an Epoch duration is shorter than 12 hours, rewards will be proportionally reduced. However, if an Epoch is longer, the rewards will not be increased. If there are fewer than 25 validators eligible for rewards at the end of an Epoch, the rewards are still calculated in the same way; validators do not earn more in a smaller set.
 
