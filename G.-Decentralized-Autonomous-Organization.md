@@ -95,6 +95,8 @@ The full list of ecosystem parameters with values:
 
 An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation
 
+> If a proposal for the ecosystem parameter is created with a value outside the allowed range (mentioned in the table above), it is classified as a Contract upgrade proposal. This designation accommodates scenarios where specific requirements prevent adherence to the defined range or steps. Such proposals, falling outside the allowed range, require the highest approval threshold of 50% yes votes. Read more in the next section.
+
 \- Contract upgrade proposal
 
 Members can collaborate on potential upgrades by sharing technical insights, discussing improvements, and proposing changes to enhance the functionality, security, and efficiency of smart contracts. Through transparent voting processes, the community can collectively determine which upgrades should be implemented, ensuring that DMD’s smart contracts stay current and aligned with the evolving needs of the ecosystem.
