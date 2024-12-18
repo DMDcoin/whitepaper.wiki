@@ -97,6 +97,7 @@ Each validator candidate in the list includes:
 * Total stake
 * Voting power
 * Score
+* Connectivity report value: Connectivity report value, based on how many other active validators did report bad connectivity towards that node
 
 If you have connected your wallet and have at least 100 DMD (minimum required for staking), a ‘Stake’ button will appear next to the validator candidate. You can stake on top of valid or active candidates with less than 50,000 DMD. Note that while you can stake on active candidates, your coins will only become active in the next Epoch. If you have already staked on a validator candidate, your stake will be visible next to the candidate in the list, and you will have options to delegate more or unstake your coins.
 
