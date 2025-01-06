@@ -167,3 +167,5 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
      + [N.2.2.1 Factors Increasing the Bonus Score](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n221-factors-increasing-the-bonus-score)
      + [N.2.2.2 Factors Decreasing the Bonus Score](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n222-factors-decreasing-the-bonus-score)
    + [N.2.3 Examples](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n23-examples)
+
+[O. How to Create a "Contract Upgrade" Proposal Using the Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI)
