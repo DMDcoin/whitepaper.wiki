@@ -1,4 +1,4 @@
-## 1. Getting Started
+## O.1 Getting Started
 
 1.  **Visit the DAO platform**  
     Go to [this link](https://beta-ui.bit.diamonds/dao) and connect your wallet.
@@ -22,18 +22,18 @@
     -   **Contract Address**: The address of the contract to be upgraded.
     -   **Contract Calldata**: This is the encoded function selector and parameters that specify the upgrade operation.
 
-## 2. Understanding the Contract Calldata
+## O.2 Understanding the Contract Calldata
 
-### 2.1 What is Contract Calldata?
+### O.2.1 What is Contract Calldata?
 
 The **calldata** is a byte-encoded message used to invoke functions in a contract. When upgrading a smart contract, it is crucial to prepare the calldata, which will include:
 
 -   **Function Selector**: Specifies which function in the contract is being called.
 -   **Encoded Parameters**: Specifies the arguments to be passed to the function.
 
-### 2.2 Steps to Prepare Calldata for Contract Upgrade
+### O.2.2 Steps to Prepare Calldata for Contract Upgrade
 
-#### 1. **Identify the Function Selector**
+1. **Identify the Function Selector**
 
 The function selector is the first part of the calldata, derived from the function signature. Here’s how to derive it:
 
@@ -53,7 +53,7 @@ The function selector is the first part of the calldata, derived from the functi
 -   `mint(address to, uint256 amount)` → `0x40c10f19`
 -   `approve(address spender, uint256 amount)` → `0x095ea7b3`
 
-#### 2. **Encode Function Parameters**
+2. **Encode Function Parameters**
 
 After the function selector, encode the parameters as per the Ethereum ABI (Application Binary Interface) specification.
 
@@ -74,7 +74,7 @@ After the function selector, encode the parameters as per the Ethereum ABI (Appl
     -   `bytes`: Length (32 bytes) followed by the data  
         Example: `bytes "0x1234"` → `0x0000000000000000000000000000000000000000000000000000000000000004 + 0x1234`
 
-#### 3. **Construct the Calldata**
+3. **Construct the Calldata**
 
 The calldata is the full message to be sent to the Ethereum network. It consists of:
 
@@ -87,7 +87,7 @@ For `upgrade(address newImplementation)` with `newImplementation = 0x1234567890a
 ```
 0x6f8315bb0000000000000000000000001234567890abcdef1234567890abcdef12345678
 ```
-### 2.3 Tools for Encoding Calldata
+### O.2.3 Tools for Encoding Calldata
 
 You can use several tools to generate calldata for contract upgrades:
 
