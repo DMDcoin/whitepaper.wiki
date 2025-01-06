@@ -169,3 +169,8 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
    + [N.2.3 Examples](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n23-examples)
 
 [O. How to Create a "Contract Upgrade" Proposal Using the Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI)
+ - [O.1 Getting Started](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o1-getting-started)
+ - [O.2 Understanding the Contract Calldata](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o2-understanding-the-contract-calldata)
+   + [O.2.1 What is Contract Calldata?](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o21-what-is-contract-calldata)
+   + [O.2.2 Steps to Prepare Calldata for Contract Upgrade](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o22-steps-to-prepare-calldata-for-contract-upgrade)
+   + [O.2.3 Tools for Encoding Calldata](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o23-tools-for-encoding-calldata)
