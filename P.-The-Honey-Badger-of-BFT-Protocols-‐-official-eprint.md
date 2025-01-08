@@ -1,24 +1,14 @@
 # The Honey Badger of BFT Protocols
 
-Andrew Miller
+Andrew Miller - University of Illinois, Urbana-Champaign
 
-University of Illinois, Urbana-Champaign
+Elaine Shi - Cornell University
 
-Elaine Shi
+Yu Xia - Tsinghua University
 
-Cornell University
+Dawn Song - University of California, Berkeley
 
-Yu Xia
-
-Tsinghua University
-
-Dawn Song
-
-University of California, Berkeley
-
-Kyle Croman
-
-Cornell University
+Kyle Croman - Cornell University
 
 ### **ABSTRACT**
 
@@ -245,7 +235,7 @@ We now briefly explain the RBC and ABA constructions before explaing the Ben-Or 
 - (*Totality*) If any correct node delivers $v$, then all correct nodes deliver $v$
 - (*Validity*) If the sender is correct and inputs $v$, then all correct nodes deliver $v$
 
-While Bracha’s [13] classic reliable broadcast protocol requires $O(N^2|v|)$ bits of total communication in order to broadcast a message of size $|v|$, Cachin and Tessaro [18] observed that erasure coding can reduce this cost to merely $O(N|v|+ λN^2logN)$, even in the worst case. This is a significant improvement for large messages (i.e., when $|v|≫λNlogN$), which, (looking back to Section 4.3) guides our choice of batch size. The use of erasure coding here induces at most a small constant factor of overhead, equal to $N/N−2f<3$.
+While Bracha’s [13] classic reliable broadcast protocol requires $O(N^2|v|)$ bits of total communication in order to broadcast a message of size $|v|$, Cachin and Tessaro [18] observed that erasure coding can reduce this cost to merely $O(N|v|+ λN^2logN)$, even in the worst case. This is a significant improvement for large messages (i.e., when $|v|≫λNlogN$), which, (looking back to Section 4.3) guides our choice of batch size. The use of erasure coding here induces at most a small constant factor of overhead, equal to $\frac{N}{N - 2f} < 3\$.
 
 If the sender is correct, the total running time is three (asynchronous) rounds; and in any case, at most two rounds elapse between when the first correct node outputs a value and the last outputs a value. The reliable broadcast algorithm shown in Figure 2.
 
@@ -265,7 +255,7 @@ We instantiate this primitive with a protocol from Moustefaoui et al. [42], whic
 
 **Agreeing on a subset of proposed values.** Putting the above pieces together, we use a protocol from Ben-Or et al. [9] to agree on a set of values containing the entire proposals of at least $N−f$ nodes.
 
-At a high level, this protocol proceeds in two main phases. In the first phase, each node $P_i$ uses Reliable Broadcast to disseminate its proposed value to the other nodes. In the second stage, $N$ concurrent instances of binary Byzantine agreement are used to agree on a bit vector { $b_j$ }_{j∈[1..N]}, where $b_j= 1$ indicates that $P_j$’s proposed value is included in the final set.
+At a high level, this protocol proceeds in two main phases. In the first phase, each node $P_i$ uses Reliable Broadcast to disseminate its proposed value to the other nodes. In the second stage, $N$ concurrent instances of binary Byzantine agreement are used to agree on a bit vector $\{b_j\}_{j \in [1..N]}$, where $b_j= 1$ indicates that $P_j$’s proposed value is included in the final set.
 
 Actually the simple description above conceals a subtle challenge, for which Ben-Or provide a clever solution.
 
@@ -297,7 +287,7 @@ Finally, we prove (in the Appendix) that the adversary cannot significantly dela
 
 THEOREM 4. (Censorship Resilience). Suppose an adversary passes a transaction $tx$ as input to $N−f$ correct nodes. Let $T$ be the size of the “backlog”, i.e. the difference between the total number of transactions previously input to any correct node and the number of transactions that have been committed. Then $tx$ is commited within $O(T/B+λ)$ epochs except with negligible probability.
 
-(*5) The actual bound is $(1−e^{−1/3})B > B/4$, but we use the looser bound $B/4$ for readability.
+> (*5) The actual bound is $(1−e^{−1/3})B > B/4$, but we use the looser bound $B/4$ for readability.
 
 ### 5. IMPLEMENTATION AND EVALUATION
 
@@ -323,7 +313,7 @@ Our theoretical model assumes nodes have unbounded buffers. In practice, more re
 
 We first analyze the bandwidth costs of our system. In all experiments, we assume a constant transaction size of $m_T$ = 250 bytes each, which would admit an ECDSA signature, two public keys, as well as an application payload (i.e., approximately the size of a typical Bitcoin transaction). Our experiments use the parameter $N=4f$, (*8) and each party proposes a batch of $B/N$ transactions. To model the worst case scenario, nodes begin with identical queues of size $B$. We record the running time as the time from the beginning of the experiment to when the $(N−f)$-th node outputs a value.
 
-**Bandwidth and breakdown findings.** The overall bandwidth consumed by each node consists of a fixed additive overhead as well as a transaction dependent overhead. For all parameter values we considered, the additive overhead is dominated by an $O(λN^2)$ term resulting from the threshold cryptography in the ABA phases and the decryption phase that follows. The ABA phase involves each node transmitting $4N^2$ signature shares in expectation. Only the RBC phase incurs a transaction-dependent overhead, equal to the erasure coding expansion factor $r=N/(N−2f)$. The RBC phase also contributes $N^2logN$ hashes to the overhead because of Merkle tree branches included in the ECHO messages. The total communication cost (per node) is estimated as:
+**Bandwidth and breakdown findings.** The overall bandwidth consumed by each node consists of a fixed additive overhead as well as a transaction dependent overhead. For all parameter values we considered, the additive overhead is dominated by an $O(λN^2)$ term resulting from the threshold cryptography in the ABA phases and the decryption phase that follows. The ABA phase involves each node transmitting $4N^2$ signature shares in expectation. Only the RBC phase incurs a transaction-dependent overhead, equal to the erasure coding expansion factor $r = \frac{N}{N - 2f}$. The RBC phase also contributes $N^2logN$ hashes to the overhead because of Merkle tree branches included in the ECHO messages. The total communication cost (per node) is estimated as:
 
 $$m_{all} = r(Bm_T + Nm_E) + N^2 \left( (1 + \log N)m_H + m_D + 4m_S \right)$$
 
