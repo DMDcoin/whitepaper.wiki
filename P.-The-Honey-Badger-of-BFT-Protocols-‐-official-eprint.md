@@ -1,4 +1,5 @@
 # The Honey Badger of BFT Protocols
+_[Link to the initial document](https://eprint.iacr.org/2016/199.pdf)_
 
 Andrew Miller - University of Illinois, Urbana-Champaign
 
