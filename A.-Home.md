@@ -167,6 +167,10 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
      + [N.2.2.1 Factors Increasing the Bonus Score](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n221-factors-increasing-the-bonus-score)
      + [N.2.2.2 Factors Decreasing the Bonus Score](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n222-factors-decreasing-the-bonus-score)
    + [N.2.3 Examples](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n23-examples)
+ - [N.3 Key Generation Process for DMD Validators](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-key-generation-process-for-dmd-validators)
+   + [N.3.1 Election of Pending Validators](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n31-election-of-pending-validators)
+   + [N.3.2 Threshold Key Generation](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n32-threshold-key-generation)
+   + [N.3.3 Optimization and Efficiency](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n33-optimization-and-efficiency)
 
 [O. How to Create a "Contract Upgrade" Proposal Using the Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI)
  - [O.1 Getting Started](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o1-getting-started)
