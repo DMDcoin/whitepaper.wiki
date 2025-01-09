@@ -116,3 +116,29 @@ For a validator starting with 1(MIN_SCORE) bonus score, being available uninterr
 
 If the validator is unavailable for 6 hours, then reconnects he will lose 100 * 0.5 = 50 points. If the validator missed an epoch end during that time another 100 points are deducted for a total of 150 points.
 
+### N.3 Key Generation Process for DMD Validators
+
+The DMD network follows a structured process to elect and prepare new validator sets for each epoch. This process is crucial for ensuring the security and functionality of the blockchain.
+
+#### N.3.1 Election of Pending Validators
+
+Approximately 5 minutes before the start of a new epoch, the network begins electing a new validator set. These validators enter a "pending" state and must complete specific tasks to transition to the "active" state. One critical task is generating a threshold encryption key that the active validator set will use to collectively create blocks.
+
+#### N.3.2 Threshold Key Generation 
+
+To generate the threshold encryption key, each pending validator must send keygen **PARTs** and **ACKs** transactions. These transactions are essential for the collaborative creation of the encryption key. The process proceeds as follows:
+
+1. **Submission of Keygen PARTs:** Each pending validator submits their keygen PARTs transaction within a specified timeframe.  
+2. **Handling Missing Transactions:** If any pending validators fail to submit their keygen PARTs within the timeframe, they lose score and are removed from the pending set. Replacement validators are then elected to take their place and must begin the key generation process anew.  
+3. **Acknowledgment with Keygen ACKs:** Once all keygen PARTs are submitted, each validator must also submit **keygen ACKs** to confirm their participation. If all ACKs are submitted within the designated timeframe, the threshold encryption key is successfully generated, and the pending set becomes the new active validator set.  
+4. **Consequences of Failure on ACKs Submission Phase:** If a validator fails to submit keygen ACKs on time, they are removed from the pending set, lose score, and are replaced by newly elected validators. The current contract implementation treats both missed **keygen PARTs** and missed **keygen ACKs** in the same manner. Any missing transactions (PARTs or ACKs) lead to the removal of previous submissions, and the round counter is incremented. Validators who successfully submit their PARTs and ACKs will remain in the pending set.  
+   **Corner Case**: If all pending validators fail to submit their transactions and no replacements are available, the pending set will remain unchanged.
+
+#### N.3.3 Optimization and Efficiency
+
+The design of the key generation process discourages multiple rounds of key generation:
+
+* **Score Penalty:** Validators who fail to complete their responsibilities during key generation rounds lose score and also marked as unavailable, incentivizing them to perform their duties efficiently.  
+* **Database Impact:** Keygen transactions are large and consume significant space in the blockchain database. Since these transactions are only relevant for 12 hours, minimizing keygen rounds helps maintain the database's long-term efficiency and reduces unnecessary data accumulation.
+
+This system ensures that the validator set is reliable, well-prepared, and operates with minimal disruption to the network.
