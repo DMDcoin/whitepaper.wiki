@@ -29,7 +29,7 @@ _**DMD token holder with a connected wallet:**_ This user prefers not to run the
 2. Engage in discussions and debates within the DAO community to share your opinions and perspectives on proposed changes or decisions.
 3. Keep track of the voting process and outcomes to stay informed about the direction of the DAO and any changes being implemented.
 
-##### DAO phases
+##### G.2.2.1 DAO phases
 
 There are two main voting phases in the DMD DAO: the proposal phase and the voting phase. Each phase lasts 14 days, with the voting phase starting immediately after the proposal phase concludes. 
 
@@ -40,7 +40,7 @@ During the proposal phase, DMD holders can create proposals that are shared with
 1. Submit proposals to the DAO community if you have ideas or suggestions for improvements, changes, or new initiatives. The 'Create Proposal' functionality is available to every DMD participant during the Proposal phase. The creator of a proposal is responsible for paying the creation fee and network fee when a new voting is initiated. If your proposal is accepted by the community, the proposal fee paid at the time of creation is refunded to you during the Finalization step.
 2. Follow the guidelines and requirements for submitting proposals, including providing relevant information and details to support your proposal.
 
-##### Proposal types
+##### G.2.3.1 Proposal types
 
 There are three types of proposals supported by the DMD DAO community: open proposals, ecosystem parameter change proposals, and contract upgrade proposals.
 
@@ -115,11 +115,11 @@ Contract upgrade proposal fields:
 
 A contract upgrade proposal requires 50% of total DAO weight participation and 50% of yes votes exceeding no votes. For more details, refer to section Voting results calculation
 
-##### Proposal fee
+##### G.2.3.2 Proposal fee
 
 The proposal fee is fixed at 20 DMD for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
 
-##### Dismiss proposal
+##### G.2.3.3 Dismiss proposal
 
 A proposal can be dismissed by its creator during the proposal phase; however, both the creation (proposal) fee and the network fee will be forfeited.
 
@@ -129,7 +129,7 @@ The voting begins immediately after the Proposal phase ends, marking the start o
 
 There are two voting options: to vote for or against a decision. It is possible to change your vote during the Voting phase.
 
-##### Voting results calculation
+##### G.2.4.1 Voting results calculation
 
 Voting results are based on two main indexes:
 
@@ -188,7 +188,7 @@ Negative answers: 10000 DMD (1% from the whole participation)
 
 Result: the majority agrees with the decision, but the participation is low, the difference between Yes and No answers is out of the defined range so the proposal is not accepted.
 
-##### Change decision
+##### G.2.4.2 Change decision
 
 Every validator candidate can change their vote on a proposal they previously participated in if discussions about the topic bring new ideas or facts. The decision can only be changed to the opposite vote, not dismissed. Delegates should monitor their validator's voting behavior and switch to a validator who maintains consistent opinions. Validators are encouraged to make early decisions and stick with them to attract delegates seeking predictable voting results. Delegates are encouraged to stake their funds on active validators who align with their preferences.
 
