@@ -59,7 +59,7 @@ Open proposal fields:
 * Title: A name for the proposal, which is passed to the blockchain along with the description and discussion link.
 * Description: Detailed information about the proposal.
 * Optional Discussion Link: An external link to the community topic outside the DAO platform.
-* Optional Payout Address: A destination address for the amount to be sent upon proposal execution.
+* Optional Payout Address: A destination address for the amount to be sent upon proposal execution (please use a native address not a contract address).
 * Optional Amount in DMD: The amount sent to the payout address (mandatory if the address is provided).
 
 An open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. For more details, see section G.2.4 Voting results calculation
