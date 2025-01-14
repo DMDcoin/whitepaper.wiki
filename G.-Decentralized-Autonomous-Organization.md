@@ -46,13 +46,9 @@ There are three types of proposals supported by the DMD DAO community: open prop
 
 \- Open proposal
 
-An open proposal allows members of a decentralized autonomous organization (DAO) to collaborate by sharing their ideas and expertise to achieve a common goal. It fosters community engagement, innovation, and collective decision-making by encouraging members to provide feedback, suggestions, and insights on various projects and initiatives.
+An open proposal enables members of a decentralized autonomous organization (DAO) to collaboratively share their ideas and expertise to achieve a common goal. By encouraging feedback, suggestions, and insights on various projects and initiatives, it fosters community engagement, innovation, and collective decision-making. Open proposals can be utilized when funding is requested to an EOA address, allowing the community to financially support new initiatives.
 
-To create an open proposal, simply provide a title and a description outlining your idea. Once submitted, the proposal can be further discussed on social media or other communication channels to gather community input.
-
-When validators are ready to make a decision, they can cast their votes. Moreover, you can request funding for one or more Externally Owned Accounts (EOAs) by specifying the payout address and the amount during the open proposal creation process. Once approved and executed, the transaction will be sent, and the funds will be distributed.
-
-The funding for approved proposals comes from the governance pot. You can check the available balance of the pot on the DAO’s main page.
+To create an open proposal, simply provide a title and a description outlining your idea. Once submitted, the proposal can be further discussed on social media or other communication channels to gather community input. Moreover, you can request funding for one or more Externally Owned Accounts (EOAs) by specifying the payout address and the amount during the open proposal creation process. Once approved and executed, the transaction will be sent, and the funds will be distributed. The funding for approved proposals comes from the governance pot. You can check the available balance of the pot on the DAO’s main page.
 
 Open proposal fields:
 
@@ -68,7 +64,7 @@ An open proposal requires 33% of total DAO weight participation and 33% of excee
 
 This proposal type allows members of the DMD ecosystem to propose, discuss, and vote on adjustments to key parameters that govern the network. It empowers the community to suggest modifications to critical settings such as gas price, proposal fee, block gas limit, and other factors that influence the ecosystem's performance and functionality.
 
-Changes to these parameters can be made within predefined limits by increasing or decreasing the values within the allowed threshold. The current list of configurable parameters is provided in the table below and may be updated in the future as needed.
+Changes to these parameters can be made within predefined limits by increasing or decreasing the values within the allowed threshold. The current list of configurable parameters is provided in the table below and may be updated in the future as needed by creating a Contract upgrade proposal.
 
 Ecosystem parameter change fields:
 
@@ -95,7 +91,7 @@ The full list of ecosystem parameters with values:
 
 An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation
 
-> If a proposal for the ecosystem parameter is created with a value outside the allowed range (mentioned in the table above), it is classified as a Contract upgrade proposal. This designation accommodates scenarios where specific requirements prevent adherence to the defined range or steps. Such proposals, falling outside the allowed range, require the highest approval threshold of 50% yes votes. Read more in the next section.
+> If a proposal for the ecosystem parameter change is created with a value outside the specified range (as mentioned in the table above), it is classified as a Contract upgrade proposal. However, in the current implementation, such a proposal will fail during execution due to invalid parameters. The only valid way to handle values outside the allowed range is to first upgrade the contract to support the new range, followed by creating a proposal for it. You can read more about this process in the next section.
 
 \- Contract upgrade proposal
 
