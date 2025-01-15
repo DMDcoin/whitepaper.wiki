@@ -91,7 +91,7 @@ The full list of ecosystem parameters with values:
 
 An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation
 
-> If a proposal for the ecosystem parameter change is created with a value outside the specified range (as mentioned in the table above), it is classified as a Contract upgrade proposal. However, in the current implementation, such a proposal will fail during execution due to invalid parameters. The only valid way to handle values outside the allowed range is to first upgrade the contract to support the new range, followed by creating a proposal for it. You can read more about this process in the next section.
+> From the user interface, restrictions prevent the creation of Ecosystem Parameter Change proposals with values that fall outside the predefined range. If someone circumvents the UI and directly submits a proposal on the contract with out-of-range parameters, it will be classified as a Contract Upgrade type (which requires a higher participation percentage and a higher exceeding yes percentage). Upon community acceptance and execution, the new value will be implemented and/or the range of values will be updated.
 
 \- Contract upgrade proposal
 
