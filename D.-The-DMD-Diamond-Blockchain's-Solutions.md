@@ -212,6 +212,7 @@ Validators are selected at the start of each 12-hour epoch. The selection proces
 - Stake Amount: Candidates with higher stakes are prioritized, as larger stakes indicate a greater commitment to the network.
 - Randomization: To maintain decentralization, a random element is introduced, preventing the same high-stake nodes from always being selected.
 - Pool Size Limitation: A single validator's pool (its stake and delegations combined) cannot exceed 50,000 DMD, ensuring a level playing field for smaller participants​.
+- Validator Score: A candidate's score level (visible on their profile in the [Diamond-UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI)) also influences their selection as an active validator. The score level depends on maintaining a consistently running node (without connectivity issues reported by other validators, which could lead to score loss). Read more about other factors [here](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
 
 ##### 3. Becoming an Active Validator
 
