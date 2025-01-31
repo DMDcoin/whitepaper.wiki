@@ -85,7 +85,7 @@ The full list of ecosystem parameters with values:
 | blockGasLimit, mGas                | Maximum gas allowed per block                                             | 100                    | 1000                   | 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000    | 300                               |
 | minBlockTime, minutes              | Minimum time it takes to add a new block to the chain                     | 1                      | 5                      | 1, 2, 3, 4, 5                                   | 3                                 |
 | maxBlockTime, minutes              | Maximum time it takes to add a new block to the chain                     | 60                     | 1800                   | 60, 300, 600, 1200, 1800                        | 600                               |
-| proposalFee, DMD                   | Fee required to create a governance proposal                              | 10                     | 90                     | 10, 20, 30, 40, 50, 60, 70, 80, 90                  | 20                                |
+| proposalFee, DMD                   | Fee required to create a governance proposal                              | 10                     | 90                     | 10, 20, 30, 40, 50, 60, 70, 80, 90                  | 50                                |
 | governancePotShareNominator, %     | The portion of the governance pot allocated to rewards                    | 10                     | 20                     | 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20             | 10                                |
 | reportDisallowPeriod, minutes      | Timeframe during which a node announces maintenance to avoid penalties    | 3                      | 30                     | 3, 6, 9, 12, 15, 18, 21, 24, 27, 30                   | 15                                |
 
@@ -113,7 +113,7 @@ A contract upgrade proposal requires 50% of total DAO weight participation and 5
 
 ##### G.2.3.2 Proposal fee
 
-The proposal fee is fixed at 20 DMD for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
+The start proposal fee is fixed at 50 DMD for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
 
 ##### G.2.3.3 Dismiss proposal
 
