@@ -99,7 +99,8 @@ Members can collaborate on potential upgrades by sharing technical insights, dis
 
 Contract upgrade proposals allow for updates to any contract owned by the DAO. To submit a proposal, you need to specify the target contract and provide the calldata for the upgrade.
 
-> The technical guide explaining how to create the proposal type can be found [here](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI)
+> The technical guide explaining how to create the proposal type can be found [here](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI).
+WARNING: Do NOT vote "Yes" for Contract Upgrade proposals created with the "create2" opcode. Please check the proposal details carefully to ensure that no vulnerabilities to the DMD smart contracts are introduced.
 
 Contract upgrade proposal fields:
 
