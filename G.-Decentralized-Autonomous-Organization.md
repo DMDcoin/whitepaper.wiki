@@ -4,7 +4,7 @@
 
 #### G.1.1 System Overview
 
-**DMD Decentralized Autonomous Organization** facilitates decentralized decision-making, ownership, and governance within the DMD ecosystem. The platform introduces a new tool that supports a voting-based decision-making process and promotes transparency in operations. The DAO aspect of this project signifies decentralized governance, where all ecosystem participants can propose platform changes, such as new features, partnerships, or adjustments in tokenomics. Following the proposals, validator candidates cast their votes based on their percentage of the total DAO weight, which includes the amount staked in addition to their own stake. This setup allows any DMD token holder to take part in the voting process by staking on validator candidates, who then make decisions on behalf of all those who staked with them. This process ensures that decisions are made collectively by the community rather than being controlled by a central authority.
+**DMD Decentralized Autonomous Organization** facilitates decentralized decision-making, ownership, and governance within the DMD ecosystem. The platform introduces a new tool that supports a voting-based decision-making process and promotes transparency in operations. The DAO aspect of this project signifies decentralized governance, where all ecosystem participants can propose platform changes, such as new features, partnerships, or adjustments in tokenomics. Following the proposals, validator candidates cast their votes based on their percentage of the total DAO weight, which includes the amount staked in addition to their own stake. This setup allows any DMD coin holder to take part in the voting process by staking on validator candidates, who then make decisions on behalf of all those who staked with them. This process ensures that decisions are made collectively by the community rather than being controlled by a central authority.
 
 #### G.1.2 User Access Levels
 
@@ -12,7 +12,7 @@ _**User without a connected wallet:**_ This user has access to the DMD DAO propo
 
 _**Validator Candidate with a connected wallet:**_ This user meets the criteria to become a validator candidate within the DMD ecosystem and takes a central role in DAO voting. Validator candidates can create proposals and vote on any active proposals, including their own, during the voting phase. It’s important to note that all validators, including inactive ones, can participate in voting.
 
-_**DMD token holder with a connected wallet:**_ This user prefers not to run their own validator candidate node or does not own the minimum required 10,000 DMD. They can still participate through delegated staking, provided they possess at least 100 DMD. These users can stake on one or several validator candidates, granting them the authority to vote on their behalf. Consequently, DMD token holders indirectly influence voting results, as their staked DMD contributes to the validator candidate's total DAO weight percentage. They can reallocate their delegated stake to another validator who aligns with their preferences. Additionally, any DMD token holder can create a proposal if they agree to pay the creation fee.
+_**DMD coin holder with a connected wallet:**_ This user prefers not to run their own validator candidate node or does not own the minimum required 10,000 DMD. They can still participate through delegated staking, provided they possess at least 100 DMD. These users can stake on one or several validator candidates, granting them the authority to vote on their behalf. Consequently, DMD coin holders indirectly influence voting results, as their staked DMD contributes to the validator candidate's total DAO weight percentage. They can reallocate their delegated stake to another validator who aligns with their preferences. Additionally, any DMD coin holder can create a proposal if they agree to pay the creation fee.
 
 ### G.2 GETTING STARTED
 
@@ -25,7 +25,7 @@ _**DMD token holder with a connected wallet:**_ This user prefers not to run the
 
 #### G.2.2 DAO Governance Participation
 
-1. Access the governance section of the platform to review and vote on proposals submitted by the community. While every DMD holder can create a proposal, only validator candidates can directly participate in the voting process. Other DMD token holders can influence the outcome by staking on validator candidates whom they believe will make the right decisions.
+1. Access the governance section of the platform to review and vote on proposals submitted by the community. While every DMD holder can create a proposal, only validator candidates can directly participate in the voting process. Other DMD coin holders can influence the outcome by staking on validator candidates whom they believe will make the right decisions.
 2. Engage in discussions and debates within the DAO community to share your opinions and perspectives on proposed changes or decisions.
 3. Keep track of the voting process and outcomes to stay informed about the direction of the DAO and any changes being implemented.
 
@@ -151,7 +151,7 @@ _Example of voting results calculation:_
 
 1. OPEN PROPOSAL
 
-Participation: 700000 DMD (let’s consider 1 million tokens to be 100%) = 70% (33% required is required for Open proposal type)
+Participation: 700000 DMD (let’s consider 1 million coins to be 100%) = 70% (33% required is required for Open proposal type)
 
 Positive answers: 600000 DMD (60% from the total staked coins)
 
@@ -163,7 +163,7 @@ Result: the majority of the community agrees with the decision, the participatio
 
 2. OPEN PROPOSAL
 
-Participation: 600000 DMD (let’s consider 1 million tokens to be 100%) = 60% (33% required is required for Open proposal type)
+Participation: 600000 DMD (let’s consider 1 million coins to be 100%) = 60% (33% required is required for Open proposal type)
 
 Positive answers: 350000 DMD (35% from the total staked coins)
 
@@ -175,7 +175,7 @@ Result: the majority of the community agrees with the decision, the participatio
 
 3. OPEN PROPOSAL
 
-Participation: 100000 DMD (let’s consider 1 million tokens to be 100%) = 10% (33% required is required for Open proposal type)
+Participation: 100000 DMD (let’s consider 1 million coins to be 100%) = 10% (33% required is required for Open proposal type)
 
 Positive answers: 90000 DMD (9% from the total staked coins)
 
