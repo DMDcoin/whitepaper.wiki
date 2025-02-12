@@ -89,7 +89,7 @@ The full list of ecosystem parameters with values:
 | governancePotShareNominator, %     | The portion of the governance pot allocated to rewards                    | 10                     | 20                     | 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20             | 10                                |
 | reportDisallowPeriod, minutes      | Timeframe during which a node announces maintenance to avoid penalties    | 3                      | 30                     | 3, 6, 9, 12, 15, 18, 21, 24, 27, 30                   | 15                                |
 
-An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation
+An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation. Each parameter from the list can be changed only once a month. If there are multiple proposals to change the same parameter, all with enough "yes" votes and participation during the DAO phase, the community will decide which proposal will be finalized and executed.
 
 > From the user interface, restrictions prevent the creation of Ecosystem Parameter Change proposals with values that fall outside the predefined range. If someone circumvents the UI and directly submits a proposal on the contract with out-of-range parameters, it will be classified as a Contract Upgrade type (which requires a higher participation percentage and a higher exceeding yes percentage). Upon community acceptance and execution, the new value will be implemented and/or the range of values will be updated.
 
