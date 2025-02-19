@@ -180,3 +180,16 @@ As we move closer to the DMDv4 mainnet launch by the end of the year, you should
    + [O.2.3 Tools for Encoding Calldata](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI#o23-tools-for-encoding-calldata)
 
 [P. The Honey Badger of BFT Protocols ‐ official eprint](https://github.com/DMDcoin/whitepaper/wiki/P.-The-Honey-Badger-of-BFT-Protocols-%E2%80%90-official-eprint)
+
+[Q. How to create and vote on the proposals in DMD DAO](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO)
+ - [Q.1 Guide to Creating Proposals in DMD Diamond DAO](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q1-guide-to-creating-proposals-in-dmd-diamond-dao)
+   + [Q.1.1 Introduction](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q11-introduction)
+   + [Q.1.2 Proposal types](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q12-proposal-types)
+   + [Q.1.3 Additional Notes](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q13-additional-notes)
+ - [Q.2 How to Vote on Proposals in Diamond DAO](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q2-how-to-vote-on-proposals-in-diamond-dao)
+   + [Q.2.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q21-overview)
+   + [Q.2.2 How to Vote](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q22-how-to-vote)
+   + [Q.2.3 Delegator Participation](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q23-delegator-participation)
+   + [Q.2.4 Finalizing and Executing Proposals](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q24-finalizing-and-executing-proposals)
+   + [Q.2.5 Voting Timeframes](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q25-voting-timeframes)
+   + [Q.2.6 Conclusion](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q26-conclusion)
