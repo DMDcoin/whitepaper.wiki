@@ -6,6 +6,8 @@
 
 **DMD Decentralized Autonomous Organization** facilitates decentralized decision-making, ownership, and governance within the DMD ecosystem. The platform introduces a new tool that supports a voting-based decision-making process and promotes transparency in operations. The DAO aspect of this project signifies decentralized governance, where all ecosystem participants can propose platform changes, such as new features, partnerships, or adjustments in tokenomics. Following the proposals, validator candidates cast their votes based on their percentage of the total DAO weight, which includes the amount staked in addition to their own stake. This setup allows any DMD coin holder to take part in the voting process by staking on validator candidates, who then make decisions on behalf of all those who staked with them. This process ensures that decisions are made collectively by the community rather than being controlled by a central authority.
 
+User guide how to create and vote on the proposals with the steps can be found [here](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO).
+
 #### G.1.2 User Access Levels
 
 _**User without a connected wallet:**_ This user has access to the DMD DAO proposal list, DAO voting results, and historical proposals. However, they are unable to create proposals or vote in the decision-making process.
