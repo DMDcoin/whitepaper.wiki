@@ -56,7 +56,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 
 ### How to participate in the ecosystem?
 ***
-As we move closer to the DMDv4 mainnet launch by the end of the year, you should get acquainted with the operations coming with the next version of the DMD diamond blockchain. Please, follow [the link](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem) to explore the opportunities. 
+As we move closer to the DMDv4 mainnet launch, you should get acquainted with the operations coming with the next version of the DMD diamond blockchain. Please, follow [the link](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem) to explore the opportunities. 
 
 ### Wiki table of contents
 ***
