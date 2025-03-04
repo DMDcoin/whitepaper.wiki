@@ -8,16 +8,29 @@
 6. [How to participate in the ecosystem?](#How-to-participate-in-the-ecosystem?)
 7. [Wiki table of contents](#Wiki-table-of-contents)
 
-### What is DMD Diamond?
+### DMD Diamond – A True Decentralized Layer 1 Since 2013 💎
 
 ***
 
-Have you ever seen a blockchain project that can already boast of its long history? A project that existed before the creation of Ethereum, Binance, NFT and other recent developments…
+DMD Diamond is a fair-launched, truly decentralized Layer 1 blockchain, built by a dedicated community — without a company, premine, or ICO. Established in 2013, it has continuously evolved to prioritize security, efficiency, and decentralization.
 
-We, DMD Diamond, are that project.
-Fully decentralized and 100% community-driven, we are a hidden gem in the blockchain technology market thanks to an independent blockchain with full-stack integration of application, networking, governance, and consensus layers.
+**Coming in 2025: The Next Evolution of DMD Diamond 🚀**
 
-We are behind the innovative DMD Diamond v4 solution, the first blockchain to implement cooperative consensus with a low carbon footprint, fast transaction times, and low fees. 
+DMD Diamond is relaunching as a fully EVM-compatible Layer 1, designed to empower developers and projects with cutting-edge blockchain technology.
+
+**Key Features:**
+
+✔ EVM Compatibility – Seamlessly deploy Ethereum-based smart contracts
+
+✔ Fast & Low-Cost Transactions – Optimized for speed and efficiency
+
+✔ Instant Finality – No waiting, no rollbacks
+
+✔ Fully Decentralized & DAO-Governed – A blockchain owned by its community
+
+✔ Enhanced Security & Censorship Resistance – Built for the future
+
+✔ Improved Randomness & Front-Running Prevention – Fairer for all users
 
 ### Our values
 ***
