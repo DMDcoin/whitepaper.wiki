@@ -115,8 +115,8 @@ This is the strongest type, which requires technical knowledge; it is tested on 
 ## **Q.1.3 Additional Notes**
 
 * Proposal Dismissal: The proposer can cancel their proposal during the Proposal Phase, but the proposal fee remains in the governance pot.  
-* Voting Process for Open and Ecosystem parameters change proposals: 33% participation and 33% exceeding "Yes" votes to pass.  
-* Voting Process for Contract Upgrade proposals: 50% participation and 50% exceeding "Yes" votes to pass.  
+* Voting Process for Open and Ecosystem parameters change proposals: 1/3 of all coins participation and 1/3 exceeding "Yes" votes to pass.  
+* Voting Process for Contract Upgrade proposals: 1/2 of all coins participation and 1/2 exceeding "Yes" votes to pass.  
 * Finalization and Execution: Approved proposals must be finalized and executed.
 
 For more details, refer to [the Diamond DAO GitHub documentation](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
@@ -155,11 +155,11 @@ Voting results are based on two main indexes:
 
 Each proposal type has specific thresholds for these two parameters:
 
-| Proposal Type | Required Exceeding Yes Answers % | Required Participation % |
+| Proposal Type | Required Exceeding Yes Answers | Required Participation |
 | ----- | ----- | ----- |
-| Open Proposal | 33% | 33% |
-| Ecosystem Parameters' Change | 33% | 33% |
-| Contract Upgrade | 50% | 50% |
+| Open Proposal | 1/3 of all DMD possesion | 1/3 of all DMD possesion |
+| Ecosystem Parameters' Change | 1/3 of all DMD possesion | 1/3 of all DMD possesion |
+| Contract Upgrade | 1/2 of all DMD possesion | 1/2 of all DMD possesion |
 
 A proposal is accepted if both conditions are met by the end of the voting phase. If not, the proposal is declined by the community.
 
@@ -169,26 +169,26 @@ Example: Total DMD supply \= 1,000,000 DMD
 
 **Accepted Proposal**
 
-* **Participation:** 700,000 DMD (70% of total supply, exceeding the 33% requirement)  
+* **Participation:** 700,000 DMD (70% of total supply, exceeding the 1/3 requirement)  
 * **Positive Answers:** 600,000 DMD (60% of total staked coins)  
 * **Negative Answers:** 100,000 DMD (10% of total staked coins)  
-* **Exceeding Yes Answers:** 60% \- 10% \= 50% (above the 33% threshold)  
+* **Exceeding Yes Answers:** 60% \- 10% \= 50% (above the 1/3 threshold)  
 * **Result:** Proposal is accepted.
 
 **Rejected Proposal (Low Exceeding Yes Answers)**
 
-* **Participation:** 600,000 DMD (60% of total supply, exceeding the 33% requirement)  
+* **Participation:** 600,000 DMD (60% of total supply, exceeding the 1/3 requirement)  
 * **Positive Answers:** 350,000 DMD (35% of total staked coins)  
 * **Negative Answers:** 250,000 DMD (25% of total staked coins)  
-* **Exceeding Yes Answers:** 35% \- 25% \= 10% (below the 33% threshold)  
+* **Exceeding Yes Answers:** 35% \- 25% \= 10% (below the 1/3 threshold)  
 * **Result:** Proposal is not accepted.
 
 **Rejected Proposal (Low Participation)**
 
-* **Participation:** 100,000 DMD (10% of total supply, below the 33% requirement)  
+* **Participation:** 100,000 DMD (10% of total supply, below the 1/3 requirement)  
 * **Positive Answers:** 90,000 DMD (9% of total staked coins)  
 * **Negative Answers:** 10,000 DMD (1% of total staked coins)  
-* **Exceeding Yes Answers:** 9% \- 1% \= 8% (below the 33% threshold)  
+* **Exceeding Yes Answers:** 9% \- 1% \= 8% (below the 1/3 threshold)  
 * **Result:** Proposal is not accepted.
 
 ## **Q.2.2 How to Vote**
