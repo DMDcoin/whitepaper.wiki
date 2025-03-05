@@ -33,7 +33,7 @@ _**DMD coin holder with a connected wallet:**_ This user prefers not to run thei
 
 ##### G.2.2.1 DAO phases
 
-There are two main voting phases in the DMD DAO: the proposal phase and the voting phase. Each phase lasts 14 days, with the voting phase starting immediately after the proposal phase concludes. 
+There are two main voting phases in the DMD DAO: the proposal phase and the voting phase. Each phase lasts 14 days (mainnet) or 12 hours (for beta testing), with the voting phase starting immediately after the proposal phase concludes. 
 
 During the proposal phase, DMD holders can create proposals that are shared within the community. These proposals remain in the Active proposals list until the DAO phase ends. During the voting phase, the creation of new proposals is not allowed. However, every validator candidate can vote on the proposals from the Active list, except for the dismissed ones. Once the voting phase ends, a new proposal phase begins.
 
@@ -60,7 +60,7 @@ Open proposal fields:
 * Optional Payout Address: A destination address for the amount to be sent upon proposal execution (please use a native address not a contract address).
 * Optional Amount in DMD: The amount sent to the payout address (mandatory if the address is provided).
 
-An open proposal requires 33% of total DAO weight participation and 33% of exceeding yes votes. For more details, see section G.2.4 Voting results calculation
+An open proposal requires 1/3 of total DAO weight participation and 1/3 of exceeding yes votes. For more details, see section G.2.4 Voting results calculation
 
 \- Ecosystem parameter change proposal
 
@@ -91,7 +91,7 @@ The full list of ecosystem parameters with values:
 | governancePotShareNominator, %     | The portion of the governance pot allocated to rewards                    | 10                     | 20                     | 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20             | 10                                |
 | reportDisallowPeriod, minutes      | Timeframe during which a node announces maintenance to avoid penalties    | 3                      | 30                     | 3, 6, 9, 12, 15, 18, 21, 24, 27, 30                   | 15                                |
 
-An ecosystem parameters' change proposal requires 33% of total DAO weight participation and 33% of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation. Each parameter from the list can be changed only once a month. If there are multiple proposals to change the same parameter, all with enough "yes" votes and participation during the DAO phase, the community will decide which proposal will be finalized and executed.
+An ecosystem parameters' change proposal requires 1/3 of total DAO weight participation and 1/3 of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation. Each parameter from the list can be changed only once a month. If there are multiple proposals to change the same parameter, all with enough "yes" votes and participation during the DAO phase, the community will decide which proposal will be finalized and executed.
 
 > From the user interface, restrictions prevent the creation of Ecosystem Parameter Change proposals with values that fall outside the predefined range. If someone circumvents the UI and directly submits a proposal on the contract with out-of-range parameters, it will be classified as a Contract Upgrade type (which requires a higher participation percentage and a higher exceeding yes percentage). Upon community acceptance and execution, the new value will be implemented and/or the range of values will be updated.
 
@@ -112,11 +112,11 @@ Contract upgrade proposal fields:
 * Target Address: The contract address to be upgraded.
 * Calldata: The encoded function selector and arguments used to tell the target contract which function to execute and with what parameters.
 
-A contract upgrade proposal requires 50% of total DAO weight participation and 50% of yes votes exceeding no votes. For more details, refer to section Voting results calculation
+A contract upgrade proposal requires 1/2 of total DAO weight participation and 1/2 of yes votes exceeding no votes. For more details, refer to section Voting results calculation.
 
 ##### G.2.3.2 Proposal fee
 
-The start proposal fee is fixed at 50 DMD for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
+The start proposal fee is fixed at 50 DMD (mainnet) for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
 
 ##### G.2.3.3 Dismiss proposal
 
@@ -137,15 +137,15 @@ Voting results are based on two main indexes:
 
 Each validator candidate has their own Voting Power (%), which depends on the weight of their stake within the entire DAO DMD possession. For each decision, it is possible to calculate the % of the total DAO weight that answered 'yes' and the % that answered 'no'. The difference between these percentages is the ‘Exceeding Yes Answers’. Each proposal type has a minimum required Exceeding Yes Answers value that must be reached for the proposal to be accepted:
 
-* Open Proposal - 33%
-* Ecosystem Parameters' Change - 33%
-* Contract Upgrade - 50%
+* Open Proposal - 1/3 of total DMD possesion
+* Ecosystem Parameters' Change - 1/3 of total DMD possesion
+* Contract Upgrade - 1/2 of total DMD possesion
 
 Participation % represents the mandatory % of participants required for each proposal to be accepted. This is based on the Voting Weight (%) of each validator candidate and varies by proposal type:
 
-* Open Proposal - 33%
-* Ecosystem Parameters' Change - 33%
-* Contract Upgrade - 50%
+* Open Proposal - 1/3 of total DMD possesion
+* Ecosystem Parameters' Change - 1/3 of total DMD possesion
+* Contract Upgrade - 1/2 of total DMD possesion
 
 If both conditions are met by the end of the Voting phase, the decision is considered accepted and moves to finalization and execution (see sections G.2.5 Finalization and G.2.6 Execution). If not, the decision is not accepted by the community but still needs to be finalized.
 
@@ -153,37 +153,37 @@ _Example of voting results calculation:_
 
 1. OPEN PROPOSAL
 
-Participation: 700000 DMD (let’s consider 1 million coins to be 100%) = 70% (33% required is required for Open proposal type)
+Participation: 700000 DMD (let’s consider 1 million coins to be 100%) = 70% (1/3 required for Open proposal type)
 
 Positive answers: 600000 DMD (60% from the total staked coins)
 
 Negative answers: 100000 DMD (10% from the total staked coins)
 
-60%-10% = 50% exceeding Yes (33% required for Open proposal type)
+60%-10% = 50% exceeding Yes (1/3 required for Open proposal type)
 
 Result: the majority of the community agrees with the decision, the participation is rather high, the difference between Yes and No answers is inside the defined range so the proposal is accepted.
 
 2. OPEN PROPOSAL
 
-Participation: 600000 DMD (let’s consider 1 million coins to be 100%) = 60% (33% required is required for Open proposal type)
+Participation: 600000 DMD (let’s consider 1 million coins to be 100%) = 60% (1/3 required for Open proposal type)
 
 Positive answers: 350000 DMD (35% from the total staked coins)
 
 Negative answers: 250000 DMD (25% from the total staked coins)
 
-35%-25% = 10% exceeding Yes (33% required for Open proposal type)
+35%-25% = 10% exceeding Yes (1/3 required for Open proposal type)
 
 Result: the majority of the community agrees with the decision, the participation is high, the difference between Yes and No answers is out of the defined range so the proposal is not accepted.
 
 3. OPEN PROPOSAL
 
-Participation: 100000 DMD (let’s consider 1 million coins to be 100%) = 10% (33% required is required for Open proposal type)
+Participation: 100000 DMD (let’s consider 1 million coins to be 100%) = 10% (1/3 required for Open proposal type)
 
 Positive answers: 90000 DMD (9% from the total staked coins)
 
 Negative answers: 10000 DMD (1% from the whole participation)
 
-9%-1% = 8% exceeding Yes (33% required for Open proposal type)
+9%-1% = 8% exceeding Yes (1/3 required for Open proposal type)
 
 Result: the majority agrees with the decision, but the participation is low, the difference between Yes and No answers is out of the defined range so the proposal is not accepted.
 
