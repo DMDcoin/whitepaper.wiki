@@ -6,8 +6,8 @@ To create a proposal in the DMD Diamond DAO governance system, you must first co
 
 DMD Diamond DAO operates in two phases:
 
-1. **Proposal Phase** (12 hours) – DMD Diamond holders create proposals.  
-2. **Voting Phase** (12 hours) – Validator Candidates vote on proposals. Please note that DMD Diamond coin holders indirectly influence voting results, as their staked DMD contributes to the validator candidate's total DAO weight percentage. They can allocate their delegated stake to the validator candidate who aligns with their preferences.
+1. **Proposal Phase** (12 hours for beta and 14 days for mainnet) – DMD Diamond holders create proposals.  
+2. **Voting Phase** (12 hours for beta and 14 days for mainnet) – Validator Candidates vote on proposals. Please note that DMD Diamond coin holders indirectly influence voting results, as their staked DMD contributes to the validator candidate's total DAO weight percentage. They can allocate their delegated stake to the validator candidate who aligns with their preferences.
 
 Each proposal type has specific requirements.
 
@@ -244,14 +244,14 @@ Each proposal includes:
 * Implements the approved changes.  
 * Some proposals (e.g., contract upgrades) must be executed by the original proposer.  
 * Open and ecosystem parameter change proposals can be executed by anyone.  
-* Occur during the new DAO phase following the phase in which the proposal was created and finalized (so there are 28 days to do it after the previous DAO phase ends)  
+* Occur during the new DAO phase following the phase in which the proposal was created and finalized (so there are 24 hours (beta) and 28 days  (mainnet) to do it after the previous DAO phase ends)  
 * New proposals can be created and voted on even if there are unexecuted proposals from the previous DAO phase  
 * It can be done from the Historic proposals list (see ‘Execute’ button near the proposal in the list)
 
 ## **Q.2.5 Voting Timeframes**
 
-* **Voting phase duration:** 12 hours  
-* **Execution period:** 28 days post-approval  
+* **Voting phase duration:** 12 hours for beta and 14 days for mainnet  
+* **Execution period:** 24 hours and 28 days post-approval accordingly  
 * Unexecuted proposals expire after this period, but do not block new proposals.
 
 ## **Q.2.6 Conclusion**
