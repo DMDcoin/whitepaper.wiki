@@ -24,7 +24,7 @@ DMD Diamond is relaunching as a fully EVM-compatible Layer 1, designed to empowe
 
 ✔ Fast & Low-Cost Transactions – Optimized for speed and efficiency
 
-✔ Instant Finality – No waiting, no rollbacks
+✔ Dynamic Blocktime & Instant Finality – No waiting, no rollbacks
 
 ✔ Fully Decentralized & DAO-Governed – A blockchain owned by its community
 
