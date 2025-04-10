@@ -50,7 +50,7 @@ There are three types of proposals supported by the DMD DAO community: open prop
 
 An open proposal enables members of a decentralized autonomous organization (DAO) to collaboratively share their ideas and expertise to achieve a common goal. By encouraging feedback, suggestions, and insights on various projects and initiatives, it fosters community engagement, innovation, and collective decision-making. Open proposals can be utilized when funding is requested to an EOA address, allowing the community to financially support new initiatives.
 
-To create an open proposal, simply provide a title and a description outlining your idea. Once submitted, the proposal can be further discussed on social media or other communication channels to gather community input. Moreover, you can request funding for one or more Externally Owned Accounts (EOAs) by specifying the payout address and the amount during the open proposal creation process. Once approved and executed, the transaction will be sent, and the funds will be distributed. The funding for approved proposals comes from the governance pot. You can check the available balance of the pot on the DAO’s main page.
+To create an open proposal, simply provide a title and a description outlining your idea. Once submitted, the proposal can be further discussed on social media or other communication channels to gather community input. Moreover, you can request funding for one or more Externally Owned Accounts (EOAs) by specifying the payout address and the amount during the open proposal creation process. Once approved and executed, the transaction will be sent, and the funds will be distributed. An Open Proposal is subject to the balance of the Low Majority Contract. You can request funds up to the amount available in that balance. If your request stays within this limit, the standard Open Proposal rules apply. If the requested amount exceeds the Low Majority balance, the funding must come from the Governance Pot, which requires a higher participation and approval threshold. The Low Majority Contract can be topped up by creating a "Fulfill Open Proposal Balance" proposal. This is treated as a subtype of the Contract Upgrade proposal, and it follows the same approval rules as any other contract upgrade. 
 
 Open proposal fields:
 
@@ -60,7 +60,7 @@ Open proposal fields:
 * Optional Payout Address: A destination address for the amount to be sent upon proposal execution (please use a native address not a contract address).
 * Optional Amount in DMD: The amount sent to the payout address (mandatory if the address is provided).
 
-An open proposal requires 1/3 of total DAO weight participation and 1/3 of exceeding yes votes. For more details, see section G.2.4 Voting results calculation
+An open proposal requires 1/3 of total DAO weight participation and 1/3 of exceeding yes votes. If requested funds exceed the Low Majority Contract balace, 1/2 of total DAO weight participation and 1/2 of exceeding yes votes are required. For more details, see section G.2.4 Voting results calculation
 
 \- Ecosystem parameter change proposal
 
@@ -99,7 +99,7 @@ An ecosystem parameters' change proposal requires 1/3 of total DAO weight partic
 
 Members can collaborate on potential upgrades by sharing technical insights, discussing improvements, and proposing changes to enhance the functionality, security, and efficiency of smart contracts. Through transparent voting processes, the community can collectively determine which upgrades should be implemented, ensuring that DMD’s smart contracts stay current and aligned with the evolving needs of the ecosystem.
 
-Contract upgrade proposals allow for updates to any contract owned by the DAO. To submit a proposal, you need to specify the target contract and provide the calldata for the upgrade.
+Contract upgrade proposals allow for updates to any contract owned by the DAO. To submit a proposal, you need to specify the target contract and provide the calldata for the upgrade. The "Fulfill Open Proposal Balance" proposal is a subtype of the Contract Upgrade proposal. Its purpose is to top up the Low Majority Contract to make funding for Open proposals. It follows the same approval rules as any standard contract upgrade. 
 
 > The technical guide explaining how to create the proposal type can be found [here](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI).
 WARNING: Do NOT vote "Yes" for Contract Upgrade proposals created with the "create2" opcode. Please check the proposal details carefully to ensure that no vulnerabilities to the DMD smart contracts are introduced.
@@ -137,13 +137,13 @@ Voting results are based on two main indexes:
 
 Each validator candidate has their own Voting Power (%), which depends on the weight of their stake within the entire DAO DMD possession. For each decision, it is possible to calculate the % of the total DAO weight that answered 'yes' and the % that answered 'no'. The difference between these percentages is the ‘Exceeding Yes Answers’. Each proposal type has a minimum required Exceeding Yes Answers value that must be reached for the proposal to be accepted:
 
-* Open Proposal - 1/3 of total DMD possesion
+* Open Proposal - 1/3 of total DMD possesion (funding from Low Majority contract balance); 1/2 of total DMD possesion (funding from Governance pot)
 * Ecosystem Parameters' Change - 1/3 of total DMD possesion
 * Contract Upgrade - 1/2 of total DMD possesion
 
 Participation % represents the mandatory % of participants required for each proposal to be accepted. This is based on the Voting Weight (%) of each validator candidate and varies by proposal type:
 
-* Open Proposal - 1/3 of total DMD possesion
+* Open Proposal - 1/3 of total DMD possesion (funding from Low Majority contract balance); 1/2 of total DMD possesion (funding from Governance pot)
 * Ecosystem Parameters' Change - 1/3 of total DMD possesion
 * Contract Upgrade - 1/2 of total DMD possesion
 
