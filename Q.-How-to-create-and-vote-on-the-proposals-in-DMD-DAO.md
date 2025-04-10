@@ -56,7 +56,7 @@ An open proposal with payout requests funds for a specific purpose.
    * Example title: *"Fund User A for the help with Website Development"*  
    * Provide detailed reasoning and supporting information.  
 4. **Specify Payout Details**  
-   * **Payout Address:** Enter the recipient’s externally owned account (EOA) address. The funding for approved proposals comes from the governance pot. You can check the available balance of the pot on the DAO’s main page.  
+   * **Payout Address:** Enter the recipient’s externally owned account (EOA) address. An Open Proposal is subject to the balance of the Low Majority Contract. You can request funds up to the amount available in that balance. If your request stays within this limit, the standard Open Proposal rules apply. If the requested amount exceeds the Low Majority balance, the funding must come from the Governance Pot, which requires a higher participation and approval threshold.  
    * **Amount:** Specify the amount of DMD requested.  
    * (Optional) Add multiple payout addresses.  
 5. **Pay Proposal Fee**  
@@ -112,10 +112,28 @@ Initiatives to update or replace existing smart contracts within the platform. C
 The technical guide explaining how to create the proposal type can be found [here](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI).   
 This is the strongest type, which requires technical knowledge; it is tested on beta by the dev team only.
 
+### **5\. Fulfill Open Proposal Balance proposal**
+
+**Purpose**
+
+The proposal is a subtype of the Contract Upgrade proposal. Its purpose is to top up the Low Majority Contract to make funding for Open proposals. It follows the same approval rules as any standard contract upgrade. 
+
+**Steps to Create**
+
+1. **Click "Create Proposal"**  
+2. **Choose "Fulfill Open Proposal Balance"** from the dropdown  
+3. **Specify Top up Amount**   
+   * Choose DMD amount to be moved from Governance pot to Low Majority contract.  
+5. **Pay Proposal Fee**  
+   * The proposal fee is 50 DMD on the Mainnet (10 DMD on Beta) for all proposal types. 
+6. **Submit Proposal**
+
+If approved, the requested amount is sent to the Low Majority Contract balance upon execution. If the proposal is accepted and executed, the proposer gets their proposal fee refunded. If rejected, the fee remains in the governance pot.
+
 ## **Q.1.3 Additional Notes**
 
 * Proposal Dismissal: The proposer can cancel their proposal during the Proposal Phase, but the proposal fee remains in the governance pot.  
-* Voting Process for Open and Ecosystem parameters change proposals: 1/3 of all coins participation and 1/3 exceeding "Yes" votes to pass.  
+* Voting Process for Open (funding from Low Majority Contract only) and Ecosystem parameters change proposals: 1/3 of all coins participation and 1/3 exceeding "Yes" votes to pass.  
 * Voting Process for Contract Upgrade proposals: 1/2 of all coins participation and 1/2 exceeding "Yes" votes to pass.  
 * Finalization and Execution: Approved proposals must be finalized and executed.
 
@@ -157,9 +175,9 @@ Each proposal type has specific thresholds for these two parameters:
 
 | Proposal Type | Required Exceeding Yes Answers | Required Participation |
 | ----- | ----- | ----- |
-| Open Proposal | 1/3 of all DMD possesion | 1/3 of all DMD possesion |
+| Open Proposal (funding from Low Majority contract only) | 1/3 of all DMD possesion | 1/3 of all DMD possesion |
 | Ecosystem Parameters' Change | 1/3 of all DMD possesion | 1/3 of all DMD possesion |
-| Contract Upgrade | 1/2 of all DMD possesion | 1/2 of all DMD possesion |
+| Contract Upgrade; Open proposal (funding from Governance pot) | 1/2 of all DMD possesion | 1/2 of all DMD possesion |
 
 A proposal is accepted if both conditions are met by the end of the voting phase. If not, the proposal is declined by the community.
 
