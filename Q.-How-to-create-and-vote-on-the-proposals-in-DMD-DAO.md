@@ -112,7 +112,7 @@ Initiatives to update or replace existing smart contracts within the platform. C
 The technical guide explaining how to create the proposal type can be found [here](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI).   
 This is the strongest type, which requires technical knowledge; it is tested on beta by the dev team only.
 
-### **5\. Fulfill Open Proposal Balance proposal**
+### **5\. Low Majority Fill proposal**
 
 **Purpose**
 
@@ -121,7 +121,7 @@ The proposal is a subtype of the Contract Upgrade proposal. Its purpose is to to
 **Steps to Create**
 
 1. **Click "Create Proposal"**  
-2. **Choose "Fulfill Open Proposal Balance"** from the dropdown  
+2. **Choose "Low Majority Fill"** from the dropdown  
 3. **Specify Top up Amount**   
    * Choose DMD amount to be moved from Governance pot to Low Majority contract.  
 5. **Pay Proposal Fee**  
