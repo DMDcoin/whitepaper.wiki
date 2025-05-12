@@ -1,21 +1,116 @@
-The DMD Naming System introduces human-readable, blockchain-secured usernames as NFTs (ERC-721 tokens) on the DMD Diamond ecosystem. These names function as on-chain identities for users, allowing them to claim, manage, and link names across apps, DNS subdomains, and community features—all with full ownership transparency.
+The **DMD Naming System** brings decentralized identity and human-readable addressing to the **DMD Diamond blockchain**. It allows users to register **unique usernames as NFTs (ERC-721)**, which can serve as wallet aliases, chat handles, and DNS subdomains.
 
-## 🔑 Key Features
-* **Unique Names as NFTs:** Each username is minted as a non-fungible token and tied to a user’s wallet.
+---
 
-* **Flexible Activation System:** Users may own multiple names, but only one active name at a time. The first activation is free; subsequent changes incur small DMD fees.
+### **🔑 Key Features**
 
-* **Dead Man Switch Expiry:** Names must be renewed at least once every 5 years via a simple transaction, or they become claimable by others.
+* **Usernames as NFTs:**  
+   Each registered name is a non-fungible token (ERC-721 standard), ensuring uniqueness and verifiable on-chain ownership.
 
-* **DNS Integration:** Usernames can be linked to DNS subdomains (e.g. yourname.dmd.domains). DNS operations are managed by a non-profit association, with optional 3rd-party add-ons (e.g., web/email hosting).
+* **Single Active Name per Wallet:**  
+   Users can own multiple names but only one can be set as “active.” The active name is publicly associated with the user’s address across apps like DMD Chat or DNS.
 
-* **Username History:** Transparent on-chain logs show name creation, ownership, and linking history.
+* **Activation Fee Model:**
 
-* **Trading Enabled:** Names can be traded via NFT marketplaces or directly transferred between wallets.
+  * First activation: **Free** (gas fees only)
+  * 1st change: **0.3 DMD**
+  * 2nd change: **0.6 DMD**
+  * 3rd and all subsequent: **1 DMD**
+  * Fees are **soft-burned** into a community-controlled Reinsert pot.
 
-* **Moderation & UI Control:** The system supports DAO-based moderation for blacklisting names and UI-level filtering via configuration files.
+* **Renewal via Dead Man Switch:**  
+   Names are valid for **5 years** from last wallet interaction. A simple “keep-alive” transaction resets the timer. If expired, the name becomes publicly claimable.
 
-* **Smart Contracts:** Govern the creation, activation, expiration, and trading logic while ensuring full decentralization and auditability.
+* **Search, Mint, and Trade:**
+
+  * Built-in availability check and validation in the UI
+  * Names are minted as NFTs using smart contracts
+  * Tradeable through NFT marketplaces or direct transfers
+  * No need to unlink before trading
+
+* **Fully Transparent History:**  
+   The system records:
+
+  * Creator wallet address
+  * Creation block and timestamp
+  * Ownership transfers
+  * Activation/deactivation history
+
+---
+
+### **🌐 DNS Integration**
+
+* **Subdomain Linking:**  
+   Every name can be linked to a subdomain (e.g., `username.dmd.domains`), making the system DNS-compatible.
+
+* **Managed by a Non-Profit:**  
+   The `.dmd.domains` zone is maintained by a non-profit association that supports the DMD ecosystem.
+
+* **Free DNS Records Supported:**
+
+  * **A Record:** Point to an IP address for hosting content
+  * **MX Record:** Forward email to a designated mail server
+  * Changes are triggered via on-chain data, synced by the DNS server.
+
+* **Paid Add-ons (via third parties):**  
+   Optional services like web hosting, inboxes, and storage will be handled by separate for-profit providers.
+
+---
+
+### **🔒 Moderation and UI Filtering**
+
+* **DAO-Governed Blacklisting:**  
+   Users can submit proposals to blacklist names via a community vote.
+
+* **Server-Based UI Filtering:**  
+   Server-hosted versions of the Diamond UI use a centralized config file (`hidden_names.json`) to hide names that are legally restricted.  
+   Locally run UI instances allow the user to manage their own hidden name preferences.
+
+---
+
+### **🧱 Smart Contract Stack**
+
+* **ERC-721 Compliant NFT Contract:**
+
+  * Minting, burning, ownership transfers
+  * Metadata (name string, timestamps, creator)
+
+* **Name Activation Logic:**  
+   Tracks active name per address and handles fee escalation
+
+* **Dead Man Switch:**  
+   Tracks last activity timestamp and enforces expiration windows
+
+* **DNS Link Contract:**  
+   Stores DNS data (e.g., A/MX record hashes) to be polled by the DNS server
+
+* **Moderation Contract:**  
+   Maintains a registry of blacklisted names (for UI to consume)
+
+---
+
+### **📦 Technical Constraints & Rules**
+
+* **Username Format:**
+
+  * Length: 2 to 63 characters
+  * Allowed: `a-z`, `0-9`, hyphens (`-`, not at start/end), periods (`.`)
+  * Disallowed: uppercase letters, special characters, consecutive symbols
+  * Case-insensitive (stored as lowercase)
+
+* **Name Lifecycle:**
+
+  * Created via smart contract
+  * Linked and activated
+  * Renewed periodically to remain valid
+  * Automatically reclaims if wallet inactive for 5 years
+
+---
+
+### **🔗 Integration with Diamond UI**
+
+* All name management is performed via the **Diamond UI**, which integrates directly with the smart contracts.
+* Users can register names, link them, attach them to DNS records, activate/deactivate, and manage their metadata—all in a Web3-native UX.
 
 ## 🛠 Use Cases Include:
 1. 🔍 Search & Validate Name Availability
@@ -37,24 +132,3 @@ The DMD Naming System introduces human-readable, blockchain-secured usernames as
 1. 👁️ UI-Level Name Hiding (Legal or Local Preference)
 
 See the development documentation [DMD naming system - Use Cases.docx](https://github.com/user-attachments/files/20160811/DMD.naming.system.-.Use.Cases.docx)
-
-## ⚙️ Technical Details
-**1. Name Requirements:**
-
-* 2–63 characters
-* Lowercase a-z, 0-9, hyphens (-) and periods (.)
-* No uppercase, special symbols, or repeated punctuation
-
-**2. Fee System:**
-
-* 1 DMD creation fee (soft-burned)
-* Activation fees: Free → 0.3 → 0.6 → 1 DMD
-
-**3. DNS Management:**
-
-* Operated by a non-profit DMD association
-* Supports free records like A and MX
-* Add-on services (webspace, email) offered via for-profit partners
-
-## 🔗 Integration with Diamond UI
-The system is accessible via the Diamond UI, with user-friendly forms for name registration, renewal, linking, and history lookup. Moderation and DNS config tools are also included.
