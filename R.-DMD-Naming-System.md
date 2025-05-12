@@ -112,7 +112,9 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 * All name management is performed via the **Diamond UI**, which integrates directly with the smart contracts.
 * Users can register names, link them, attach them to DNS records, activate/deactivate, and manage their metadata—all in a Web3-native UX.
 
-## 🛠 Use Cases Include:
+---
+
+### 🛠 Use Cases
 1. 🔍 Search & Validate Name Availability
 
 1. 🆕 Register & Mint Username NFTs
