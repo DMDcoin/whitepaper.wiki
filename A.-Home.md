@@ -206,3 +206,5 @@ As we move closer to the DMDv4 mainnet launch, you should get acquainted with th
    + [Q.2.4 Finalizing and Executing Proposals](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q24-finalizing-and-executing-proposals)
    + [Q.2.5 Voting Timeframes](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q25-voting-timeframes)
    + [Q.2.6 Conclusion](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q26-conclusion)
+
+[R. DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System)
