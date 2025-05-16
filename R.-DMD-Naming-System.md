@@ -244,7 +244,7 @@ The user wants to set a specific username as their active name.
 - If the user does **not own** the selected name, the request is denied.  
 - If the user **lacks the required DMD** for the activation fee, the transaction fails.
 
-#### Activation Fee Structure
+**Activation Fee Structure**
 
 | **Activation Event**     | **Fee (DMD)**     | **Reasoning**                                         |
 |--------------------------|------------------|--------------------------------------------------------|
