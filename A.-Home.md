@@ -208,3 +208,5 @@ As we move closer to the DMDv4 mainnet launch, you should get acquainted with th
    + [Q.2.6 Conclusion](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO#q26-conclusion)
 
 [R. DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System)
+ - [R.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r1-overview)
+ - [R.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r2-use-cases)
