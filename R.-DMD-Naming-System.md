@@ -10,7 +10,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
    Each registered name is a non-fungible token (ERC-721 standard), ensuring uniqueness and verifiable on-chain ownership.
 
 * **Single Active Name per Wallet:**  
-   Users can own multiple names but only one can be set as “active.” The active name is publicly associated with the user’s address across apps like DMD Chat or DNS.
+   Users can own multiple names but only one can be set as “active.” The active name is publicly associated with the user’s address.
 
 * **Activation Fee Model:**
 
@@ -27,7 +27,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
   * Built-in availability check and validation in the UI
   * Names are minted as NFTs using smart contracts
-  * Tradeable through NFT marketplaces or direct transfers
+  * Tradeable through NFT marketplace or direct transfer
   * No need to unlink before trading
 
 * **Fully Transparent History:**  
@@ -99,13 +99,6 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
   * Allowed: `a-z`, `0-9`, hyphens (`-`, not at start/end), periods (`.`)
   * Disallowed: uppercase letters, special characters, consecutive symbols
   * Case-insensitive (stored as lowercase)
-
-* **Name Lifecycle:**
-
-  * Created via smart contract
-  * Linked and activated
-  * Renewed periodically to remain valid
-  * Automatically reclaims if wallet inactive for 5 years
 
 ---
 
@@ -254,7 +247,7 @@ The user wants to set a specific username as their active name.
 | 3rd & Subsequent Changes | 1.0 DMD          | Sets a fixed cost to maintain long-term stability.      |
 
 **Soft Burn Mechanism:**  
-All activation fees are **soft-burned** into the **Reinsert Pot**, a community-governed pool that may be redistributed through DAO initiatives.
+All activation fees are **soft-burned** into the **Reinsert Pot**, that may be redistributed through DAO initiatives in future.
 
 ***
 
@@ -302,7 +295,7 @@ A user wants to view the ownership history of a specific username.
 
 **Flow**  
 1. The user searches for the name in the system.  
-2. The smart contract or UI reads historical records, including:
+2. UI reads historical records, including:
    - The wallet address that **created** the name.  
    - The **timestamp** and **block number** of creation.  
    - Historical **ownership transfers** and **linking events**, showing when the name was linked to specific wallets.
@@ -362,7 +355,7 @@ TO BE ADDED
 A username is reported for violating community guidelines.
 
 **Precondition**  
-- A **voting proposal** is created and governance rules (e.g., quorum, voting period) are followed.
+- A **voting proposal** is created and governance rules are followed.
 
 **Flow**  
 1. A user submits a moderation request by creating a **DAO proposal** to review the reported username.  
