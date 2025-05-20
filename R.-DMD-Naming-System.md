@@ -1,4 +1,4 @@
-## **Overview**
+## **R.1 Overview**
 
 The **DMD Naming System** brings decentralized identity and human-readable addressing to the **DMD Diamond blockchain**. It allows users to register **unique usernames as NFTs (ERC-721)**, which can serve as wallet aliases, chat handles, and DNS subdomains.
 
@@ -109,7 +109,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-## **Use Cases**
+## **R.2 Use Cases**
 
 ### Use Case 1: Search for available Username
 
