@@ -1,6 +1,6 @@
 ## **R.1 Overview**
 
-The **DMD Naming System** brings decentralized identity and human-readable addressing to the **DMD Diamond blockchain**. It allows users to register **unique usernames as NFTs (ERC-721)**, which can serve as wallet aliases, chat handles, and DNS subdomains.
+The **DMD Naming System** brings decentralized identity and human-readable addressing to the **DMD Diamond blockchain**. It allows users to register **unique usernames as NFTs (ERC-721)** per wellet address, which can serve as aliases, chat handles, and DNS subdomains.
 
 ---
 
@@ -9,8 +9,8 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 * **Usernames as NFTs:**  
    Each registered name is a non-fungible token (ERC-721 standard), ensuring uniqueness and verifiable on-chain ownership.
 
-* **Single Active Name per Wallet:**  
-   Users can own multiple names but only one can be set as “active.” The active name is publicly associated with the user’s address.
+* **Single Active Name per Address:**  
+   Users can own multiple addresses and each address can have several names. But only one name per address can be set as “active.” The active name is publicly associated with the address.
 
 * **Activation Fee Model:**
 
@@ -21,7 +21,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
   * Fees are **soft-burned** into a community-controlled Reinsert pot.
 
 * **Renewal via Dead Man Switch:**  
-   Names are valid for **5 years** from last wallet interaction. A simple “keep-alive” transaction resets the timer. If expired, the name becomes publicly claimable.
+   Names remain valid for 5 years from the last interaction by the owning address. To retain ownership, the address must initiate a simple “keep-alive” transaction before the 5-year period ends. If no action is taken within that time, the name becomes publicly claimable.
 
 * **Search, Mint, and Trade:**
 
@@ -114,11 +114,11 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 ### Use Case 1: Search for available Username
 
 **Actors**  
-- **User**: A person who wants to register a username.  
+- **User**: A person who owns an address and wants to register a username.  
 - **DMD Naming System**: The blockchain-based system that checks username availability.
 
 **Trigger**  
-The user wants to find out if a specific username is available for registration.
+The user who owns an address wants to find out if a specific username is available for registration.
 
 **Preconditions**  
 - The user has access to the Diamond UI.  
@@ -189,22 +189,22 @@ The user wants to find out if a specific username is available for registration.
 - **Smart Contract**
 
 **Trigger**  
-The user wants to register a new unique name.
+The user who owns an address wants to register a new unique name.
 
 **Precondition**  
 - The name must be available and meet the length/format requirements.  
-- The user must have at least **1 DMD** in their wallet.
+- The user must have at least **1 DMD** in their wallet for the address.
 
 **Flow**  
 1. The user inputs the desired username and initiates the registration process.  
 2. The smart contract checks if the name is available and meets formatting rules.  
 3. If valid, the user confirms the transaction and pays the **1 DMD** creation fee.  
 4. The smart contract **soft-burns** the fee into the **Reinsert pot**.  
-5. The smart contract mints the name as an **ERC-721 NFT** and assigns it to the user's wallet.  
-6. If this is the user's **first username**, it is automatically set as their **active name**.
+5. The smart contract mints the name as an **ERC-721 NFT** and assigns it to the user's address.  
+6. If this is the address's **first username**, it is automatically set as their **active name**.
 
 **Alternative Flow**  
-- If the user already owns other usernames, the newly minted name is **not auto-activated** and can be activated later manually.
+- If the address already owns other usernames, the newly minted name is **not auto-activated** and can be activated later manually.
 
 **Exception Flow**  
 - If the name is already taken, the registration is rejected.  
@@ -219,22 +219,22 @@ The user wants to register a new unique name.
 - **Smart Contract**
 
 **Trigger**  
-The user wants to set a specific username as their active name.
+The user who owns the address wants to set a specific username as their active name.
 
 **Precondition**  
-- The user must own the selected name.
+- The user must own the selected name associated with the address.
 
 **Flow**  
 1. The user selects a name from their owned usernames and initiates activation.  
-2. The smart contract checks that the user is the owner and calculates the applicable activation fee.  
+2. The smart contract checks that the address is the owner and calculates the applicable activation fee.  
 3. The user confirms the transaction and pays the fee (if required).  
-4. The smart contract updates the active name in the system.
+4. The smart contract updates the active name in the system to be linked to the address as active.
 
 **Alternative Flow**  
-- If it’s the user’s **first activation**, no fee is required (only gas costs apply).
+- If it’s the address’s **first activation**, no fee is required (only gas costs apply).
 
 **Exception Flow**  
-- If the user does **not own** the selected name, the request is denied.  
+- If the address does **not own** the selected name, the request is denied.  
 - If the user **lacks the required DMD** for the activation fee, the transaction fails.
 
 **Activation Fee Structure**
@@ -259,7 +259,7 @@ All activation fees are **soft-burned** into the **Reinsert Pot**, that may be r
 - **Diamond UI**
 
 **Trigger**  
-The user wants to keep their username active by resetting the dead man switch timer.
+The user who owns the address wants to keep their username active by resetting the dead man switch timer.
 
 **Precondition**  
 - The username is still within the active **5-year period** since the last interaction.  
@@ -267,17 +267,17 @@ The user wants to keep their username active by resetting the dead man switch ti
 
 **Flow**  
 1. The **Diamond UI** automatically detects when a name enters its **final year** of the 5-year activity window.  
-2. The user receives a **reminder notification** to maintain ownership.  
+2. The user receives a **reminder notification** to maintain ownership for the address.  
 3. The user clicks **"Renew"** in the UI, triggering an on-chain interaction.  
-4. The smart contract **resets the dead man switch counter**, granting a fresh 5-year window.  
-5. The username remains active and fully owned by the user, **preventing expiration** or public reclaim.
+4. The smart contract **resets the dead man switch counter**, granting a fresh 5-year window for the address.  
+5. The username remains active and fully owned by the address, **preventing expiration** or public reclaim.
 
 **Alternative Flow**  
 - If the user **ignores reminders**, the countdown continues, and the name will expire if no renewal occurs.
 
 **Exception Flow**  
 - If the 5-year period has passed without interaction, the **dead man switch expires** and the name becomes **claimable by anyone**.  
-- The user must **re-register** the name through the normal creation process if it's still available.  
+- The user who owns the address must **re-register** the name through the normal creation process if it's still available.  
 - If the **renewal transaction fails** (e.g., due to insufficient gas), the counter is not reset and the user is prompted to try again.
 
 ***
@@ -320,19 +320,19 @@ A user wants to view the ownership history of a specific username.
 - **Smart Contract**
 
 **Trigger**  
-A user wants to sell their username to another user.
+A user who owns the address wants to sell their username to another user.
 
 **Precondition**  
-- The username must be **owned by the seller**.
+- The username must be **owned by the seller address**.
 
 **Flow**  
 1. The seller lists the username NFT on a supported **NFT marketplace**.  
 2. A buyer purchases the username, triggering the **smart contract** to transfer ownership.  
-3. The buyer receives the NFT and may choose to **activate the username** through the DMD Naming System UI.
+3. The buyer receives the NFT and may choose to **activate the username** through the DMD Naming System UI and link it as active for the address.
 
 **Alternative Flow**  
 - Instead of using a marketplace, the seller may **directly transfer** the username NFT to the buyer via a standard wallet transaction.  
-- The buyer then owns the name and can activate it when desired.
+- The buyer address then owns the name and can activate it when desired.
 
 **Exception Flow**  
 - If the **buyer lacks sufficient funds**, the marketplace transaction fails.  
