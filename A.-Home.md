@@ -210,3 +210,7 @@ As we move closer to the DMDv4 mainnet launch, you should get acquainted with th
 [R. DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System)
  - [R.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r1-overview)
  - [R.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r2-use-cases)
+
+[S. DMD Chatrooms](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms)
+ - [S.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s1-overview)
+ - [S.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s2-use-cases)
