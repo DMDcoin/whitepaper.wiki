@@ -4,7 +4,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **🔑 Key Features**
+### **Key Features**
 
 * **Usernames as NFTs:**  
    Each registered name is a non-fungible token (ERC-721 standard), ensuring uniqueness and verifiable on-chain ownership.
@@ -40,7 +40,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **🌐 DNS Integration**
+### **DNS Integration**
 
 * **Subdomain Linking:**  
    Every name can be linked to a subdomain (e.g., `username.dmd.domains`), making the system DNS-compatible.
@@ -59,7 +59,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **🔒 Moderation and UI Filtering**
+### **Moderation and UI Filtering**
 
 * **DAO-Governed Blacklisting:**  
    Users can submit proposals to blacklist names via a community vote.
@@ -70,7 +70,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **🧱 Smart Contract Stack**
+### **Smart Contract Stack**
 
 * **ERC-721 Compliant NFT Contract:**
 
@@ -91,7 +91,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **📦 Technical Constraints & Rules**
+### **Technical Constraints & Rules**
 
 * **Username Format:**
 
@@ -102,7 +102,7 @@ The **DMD Naming System** brings decentralized identity and human-readable addre
 
 ---
 
-### **🔗 Integration with Diamond UI**
+### **Integration with Diamond UI**
 
 * All name management is performed via the **Diamond UI**, which integrates directly with the smart contracts.
 * Users can register names, link them, attach them to DNS records, activate/deactivate, and manage their metadata—all in a Web3-native UX.
