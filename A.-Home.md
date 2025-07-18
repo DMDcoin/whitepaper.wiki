@@ -111,7 +111,7 @@ As we move closer to the DMDv4 mainnet launch, you should get acquainted with th
 
 [F. Blockchain Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy)
  - [F.1 DMD Diamond Blockchain Coin Features](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f1-dmd-diamond-blockchain-coin-features)
- - [F.2 Issuance of Tokens](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f2-issuance-of-tokens)
+ - [F.2 Issuance of Coins](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f2-issuance-of-coins)
    + [F.2.1 Coins Rollout & Supply](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f21-coins-rollout--supply)
  - [F.3 Network Initiation](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f3-network-initiation)
  - [F.4 Migration from DMDv3 to DMDv4](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f4-migration-from-dmdv3-to-dmdv4)
