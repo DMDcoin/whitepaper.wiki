@@ -14,11 +14,11 @@
 
 ● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain.
 
-In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD tokens from Block explorer as of June 2024, showing the highly distributed nature of the token holdings, with less than half of the tokens being held by the top 100 people in the network.
+In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD coins from Block explorer as of June 2024, showing the highly distributed nature of the coins holdings, with less than half of the coins being held by the top 100 people in the network.
 
-## F.2 Issuance of Tokens
+## F.2 Issuance of Coins
 
-Token issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond Whitepaper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
+Coins issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond Whitepaper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
 
 ### F.2.1 Coins Rollout & Supply
 
@@ -78,7 +78,7 @@ The block rewards that are allocated from the Delta and Reinsert pools are relat
 
 ● If the DMDv3 holder does not claim their coins in 5 years, all coins are recovered, and they lose their rights to claim DMDv4. This could happen intentionally if they decide to stay with DMDv3 or if they are simply inactive.
 
-● If a validator candidate is inactive for 10 years, the staked tokens for the validator nodes are recovered into the pools. Also, any delegated staked tokens for that inactive validator are returned to the pool.
+● If a validator candidate is inactive for 10 years, the staked coins for the validator nodes are recovered into the pools. Also, any delegated staked coins for that inactive validator are returned to the pool.
 
 These mechanisms are sustainable over the long term to remove the problem of missing coins, and also to continuously fund the DAO and the Reinsert pool.
 
