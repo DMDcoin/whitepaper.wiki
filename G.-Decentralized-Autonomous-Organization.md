@@ -116,7 +116,10 @@ A contract upgrade proposal requires 1/2 of total DAO weight participation and 1
 
 ##### G.2.3.2 Proposal fee
 
-The start proposal fee is fixed at 50 DMD (mainnet) for all proposal types. This fee can be adjusted by submitting an ecosystem parameter change proposal.
+The initial proposal fee is 50 DMD (on mainnet) for all proposal types. This amount can be changed by submitting an Ecosystem Parameter Change proposal.
+
+* If the proposal is approved, the fee is refunded to the proposer.
+* If the proposal is rejected, the fee is transferred to the Reinsert Pot.
 
 ##### G.2.3.3 Dismiss proposal
 
