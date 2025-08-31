@@ -90,6 +90,7 @@ The full list of ecosystem parameters with values:
 | proposalFee, DMD                   | Fee required to create a governance proposal                              | 10                     | 90                     | 10, 20, 30, 40, 50, 60, 70, 80, 90                  | 50                                |
 | governancePotShareNominator, %     | The portion of the governance pot allocated to rewards                    | 10                     | 20                     | 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20             | 10                                |
 | reportDisallowPeriod, minutes      | Timeframe during which a node announces maintenance to avoid penalties    | 3                      | 30                     | 3, 6, 9, 12, 15, 18, 21, 24, 27, 30                   | 15                                |
+| scoreGainPerEpoch, points      | Fixed number of points added to a candidate's score for each Epoch they meet the eligibility criteria.    | 10                      | 50                     | 10, 15, 20, 25, 30, 35, 40, 45, 50                   | 20                                |
 
 An ecosystem parameters' change proposal requires 1/3 of total DAO weight participation and 1/3 of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation. Each parameter from the list can be changed only once a month. If there are multiple proposals to change the same parameter, all with enough "yes" votes and participation during the DAO phase, the community will decide which proposal will be finalized and executed.
 
