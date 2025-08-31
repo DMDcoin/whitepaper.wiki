@@ -78,6 +78,7 @@ This proposal type changes predefined governance parameters within Diamond DAO.
   * Block gas limit  
   * Governance pot share  
   * Report disallowed period
+  * Score gain per Epoch (for valid candidate)
 
 The list will be updated with the new parameters once the community has the necessity in them.
 
@@ -132,7 +133,7 @@ If approved, the requested amount is sent to the Low Majority Contract balance u
 
 ## **Q.1.3 Additional Notes**
 
-* Proposal Dismissal: The proposer can cancel their proposal during the Proposal Phase, but the proposal fee remains in the governance pot.  
+* Proposal Dismissal: The proposer can cancel their proposal during the Proposal Phase, but the proposal fee remains in the Governance pot.  
 * Voting Process for Open (funding from Low Majority Contract only) and Ecosystem parameters change proposals: 1/3 of all coins participation and 1/3 exceeding "Yes" votes to pass.  
 * Voting Process for Contract Upgrade proposals: 1/2 of all coins participation and 1/2 exceeding "Yes" votes to pass.  
 * Finalization and Execution: Approved proposals must be finalized and executed.
