@@ -63,7 +63,7 @@ Description: Validators who were available and ready to participate but were not
 
 Impact: Their bonus score increases over time while they remain on standby, making them more likely to be selected in future rounds.
 
-Contract Reference: ScoringFactor.StandByBonus
+Contract Reference: `ScoringFactor.StandByBonus`
 
 Mechanism: At epoch end, calculates the score increase based on the duration of availability since the last update.
 
@@ -77,7 +77,7 @@ Description: Validators who are marked as unavailable when they should be on sta
 
 Impact: Their bonus score decreases, reducing their chances of being selected.
 
-Contract Reference: ScoringFactor.NoStandByPenalty
+Contract Reference: `ScoringFactor.NoStandByPenalty`
 
 Mechanism: At epoch end, decreases the score based on the duration of unavailability since the last update.
 
@@ -91,7 +91,7 @@ Impact: Immediate and significant reduction in their bonus score.
 
 Mechanism: Applies a fixed score deduction regardless of time.
 
-Contract Reference: ScoringFactor.NoKeyWritePenalty
+Contract Reference: `ScoringFactor.NoKeyWritePenalty`
 
 Factor: -100 points
 
@@ -103,7 +103,7 @@ Impact: Their bonus score decreases proportionally to the duration of disconnect
 
 Mechanism: On re-connection, calculates the score reduction based on the time interval of disconnection.
 
-Contract Reference: ScoringFactor.BadPerformancePenalty
+Contract Reference: `ScoringFactor.BadPerformancePenalty`
 
 Factor: -100 points / epoch
 
@@ -115,7 +115,7 @@ Impact: Immediate and significant reduction in their bonus score.
 
 Mechanism: Applies a fixed score deduction regardless of time.
 
-Contract Reference: ScoringFactor.BadPerformancePenalty
+Contract Reference: `ScoringFactor.BadPerformancePenalty`
 
 Factor: -100 points
 
