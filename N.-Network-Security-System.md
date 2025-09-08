@@ -67,7 +67,7 @@ Contract Reference: `ScoringFactor.StandByBonus`
 
 Mechanism: At epoch end, calculates the score increase based on the duration of availability since the last update.
 
-Factor: 15 points / epoch
+Factor: 20 points / epoch ([DAO votable parameter](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization#g231-proposal-types))
 
 ##### N.2.2.2 Factors Decreasing the Bonus Score
 
@@ -95,7 +95,7 @@ Contract Reference: `ScoringFactor.NoKeyWritePenalty`
 
 Factor: -100 points
 
-_3) Disconnection Penalty_
+_3.a) Temporary Disconnection Penalty_
 
 Description: Validators losing network connectivity.
 
@@ -107,7 +107,7 @@ Contract Reference: `ScoringFactor.BadPerformancePenalty`
 
 Factor: -100 points / epoch
 
-_4) Epoch End Unavailability Penalty_
+_3.b) Epoch End Unavailability Penalty_
 
 Description: Validators still disconnected at the end of an epoch.
 
