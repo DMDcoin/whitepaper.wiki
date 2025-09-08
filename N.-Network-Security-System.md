@@ -105,7 +105,7 @@ Mechanism: On re-connection, calculates the score reduction based on the time in
 
 Contract Reference: `ScoringFactor.BadPerformancePenalty`
 
-Factor: -100 points / epoch
+Factor: maximum -100 points / epoch (depends on the disconnection duration)
 
 _3.b) Epoch End Unavailability Penalty_
 
