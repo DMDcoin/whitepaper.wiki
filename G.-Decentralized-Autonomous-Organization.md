@@ -20,7 +20,7 @@ _**DMD coin holder with a connected wallet:**_ This user prefers not to run thei
 
 #### G.2.1 Getting Started
 
-1. Visit the DAO platform to connect your wallet. Link: https://beta-ui.bit.diamonds/dao
+1. Visit the DAO platform to connect your wallet. Link: https://testnet-ui.bit.diamonds/#/dao
 > Diamond UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
 
 2. Learn about the voting mechanisms and decision-making processes of the DAO.
