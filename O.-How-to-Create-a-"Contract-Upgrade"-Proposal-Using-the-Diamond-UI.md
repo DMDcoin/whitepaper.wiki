@@ -1,10 +1,10 @@
 ## O.1 Getting Started
 
 1.  **Visit the DAO platform**  
-    Go to [this link](https://beta-ui.bit.diamonds/dao) and connect your wallet.
+    Go to [this link](https://testnet-ui.bit.diamonds/#/dao) and connect your wallet.
     
 2.  **Create a Proposal**  
-    Click on **‘Create Proposal’**, which will redirect you to [this page](https://beta-ui.bit.diamonds/dao/create).  
+    Click on **‘Create Proposal’**, which will redirect you to [this page](https://testnet-ui.bit.diamonds/dao/create).  
     _Note: If there are any unfinalized proposals from previous phases, they must be finalized before creating a new one. Anyone can finalize proposals._
     
 3.  **Select Proposal Type**  
