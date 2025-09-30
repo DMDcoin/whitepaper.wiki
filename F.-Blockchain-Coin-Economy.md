@@ -44,17 +44,23 @@ Registration to join the new network can take place during the initial Epoch, wi
 
 [Link to the guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide)
 
-When you transition to DMDv4, you will also be able to stake DMD on validator nodes for the purpose of earning coins for validation, as well as for voting on proposals in the [DAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) that will govern the DMD chain. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which your DMDv4 coins need to be claimed in order not to return to the pool of coins.
+When you transition to DMDv4, you will also be able to stake DMD on validator nodes for the purpose of earning coins for validation, as well as for voting on proposals in the [DAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) that will govern the DMD chain. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins.
 
 ### F.4.2 Claiming roadmap
 
-● **Claiming DMDv4 balance within 3 months of release** entitles coin holders to the full amount of coins, with 1 DMDv4 coin for every 1 DMDv3 coin owned by the coin holder. The release of DMDv4 is at least 3 months after the release of this Whitepaper. The rollout will include a trusted phase at the start to ensure that the first validators on the network are known.
+You can voluntarily claim DMDv4 coins airdrop for DMDv4 coins in a 1:1 with your DMDv3 snapshot coin balance. However, timing is important not to reduce the amount of airdrops you could claim for v4 coins, even though you still have access to all your DMDv3 coins. You can choose to hold your DMDv3 coins and not take part in DMDv4 coin's airdrop claiming.
 
-● **Between 3-6 months of release**, DMDv3 coin holders can claim 75% of the coins. The other 25% are returned to the coin pool as described in Solving the Lost Coins Problem section.
+Below is the official claiming roadmap to note:
 
-● **Between the 6th month and 5 years**, DMDv3 coin holders can claim 50% of the coins they originally held.
+* 0–3 months: Your whole 100% DMDv3 snapshot coin balances are claimable on DMDv4 coin airdrop for v4 coins. 
 
-● **After 5 years**, all leftover coins are redirected to the governance and reinsert pot and the claiming period ends.
+* 3–6 months: 75% of your DMDv3 snapshot coin balances are claimable on v4 airdrop for v4 coins. 
+
+* 6 months–5 years: 50% of your DMDv3 snapshot coin balances are claimable on v4 airdrop for v4 coins. 
+
+* After 5 years: No DMDv4 airdrops can be claimed for v4 coins using your DMDv3 snapshot coin balances. 
+
+Kindly note: Despite your claimable airdrops for v4 coins only reduced with time if claimed lately, you always have your full balance of your DMDv3 coins with you!
 
 ## F.5 Solving the Lost Coins Problem (Previously Treasure Digging)
 
