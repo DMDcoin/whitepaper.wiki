@@ -32,7 +32,8 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 
 ![Image.png](https://lh7-us.googleusercontent.com/A2sqqPaS41SVwm9xkwI0-Xnwj-1NuZFWN75JEnzSXj61o8DZap0LKsatJMv-bSKa_1c00UCPFEYBZMpIdAKlq1U31j7shi8x1xQawWUgHJyW3sPAHDwtd8f93Mngw5pcFKW7smOzzrS08OIcMAKTuXY)
 
-5. Enter the standard claiming message we’ve created for the purpose. Testnet message: `I want to claim my DMD Diamond V4 coins for the Testnet to the following address: [your v4 address]`
+5. Enter the standard claiming message we’ve created for the purpose. 
+`Testnet message: Claim funds on DMDv4 Test Network according to the Whitepaper to the following address: [your v4 address]`
 IMPORTANT: The final mainnet message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
 Inside the message text, you need to paste your v4 address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
