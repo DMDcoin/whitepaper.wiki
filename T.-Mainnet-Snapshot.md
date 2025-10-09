@@ -1,5 +1,5 @@
 ## [Snapshot block](https://chainz.cryptoid.info/dmd/block.dws?a0bdb9d1787b5625bd4b2392787f44129a9f65fce5ad17485a718b8c0f8f28a3.htm)
-
+06/10/2025
 | address | value |
 | --- | --- |
 | dZ2n5pMvviVjps7kJ4CYMniakSeDLjz4su | 172030.86998105 |
