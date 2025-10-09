@@ -214,3 +214,5 @@ As we move closer to the DMDv4 mainnet launch, you should get acquainted with th
 [S. DMD Chatrooms](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms)
  - [S.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s1-overview)
  - [S.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s2-use-cases)
+
+[T. Mainnet Snapshot](https://github.com/DMDcoin/whitepaper/wiki/T.-Mainnet-Snapshot)
