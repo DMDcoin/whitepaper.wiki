@@ -90,4 +90,4 @@ These mechanisms are sustainable over the long term to remove the problem of mis
 
 ## F.6 Use of Funds
 
-During the coin rollout, 10% of coins are used to fund the development. In addition, the DAO is funded by 50% of the unclaimed coins in the transition from v3 to v4. The DAO funds will be used to promote the DMD project, as voted on by the community members. Funds can be used for chain upgrade developments, marketing, or any other activity that the coin holders choose to fund based on proposals to the Governance DAO.
+During the coin rollout, 10% of epoch rewards go to the DAO government pot before leftover of epoch reward is split between active validators. In addition, the DAO is funded by 50% of the unclaimed coins in the transition from v3 to v4. The DAO funds will be used to promote the DMD project, as voted on by the community members. Funds can be used for chain upgrade developments, marketing, or any other activity that the coin holders choose to fund based on proposals to the Governance DAO.
