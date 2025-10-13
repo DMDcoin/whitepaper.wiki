@@ -31,7 +31,7 @@ Besides earning rewards as a validator candidate or a delegated staker, there's 
 
 _Option 1_
 
-1. Visit the official website of the DMD blockchain staking platform. Link: https://testnet-ui.bit.diamonds/
+1. Visit the official website of the DMD blockchain staking platform. Testnet URL: https://testnet-ui.bit.diamonds/ Mainnet URL: https://ui.bit.diamonds/
 2. Click ‘Connect’ to connect your wallet.
 
 > Diamond UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
