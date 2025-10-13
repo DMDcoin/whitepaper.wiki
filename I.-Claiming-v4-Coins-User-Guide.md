@@ -1,8 +1,6 @@
-Before the launch of DMD v4 mainnet, a snapshot block for DMD v3 will be created. The announcement of the block will happen at least 2 weeks in advance. The snapshot will happen around 1 week before launch of mainnet. During this time, all exchanges supporting DMD v4 will halt deposits and withdrawals.
+To make the claiming process easier, users should consolidate their DMD v3 coins into fewer addresses. Each address must be claimed separately, so if you hold funds across 10 addresses, you’ll need to claim them 10 times. Manual claiming can only be done for coins held in the DMDv3 wallet, where you have access to the linked private keys.
 
-To make the claiming process easier, users should consolidate their DMD v3 coins into fewer addresses. Each address must be claimed separately, so if you hold funds across 10 addresses, you’ll need to claim them 10 times. Manual claiming can only be done for coins held in a DMDv3 wallet, where you have access to the linked private keys.
-
-Coins held on exchanges can only be claimed by the exchange itself. Users should verify whether their exchange supports the v3 to v4 process and whether they will distribute v4 coins based on the user’s v3 exchange balance. Additionally, after the snapshot block, exchanges may choose to continue supporting DMD v3, but the development team will no longer provide support for v3. Any events occurring after the snapshot block will not impact DMD distribution or claimability on v4.
+Coins held on exchanges can only be claimed by the exchange itself. Additionally, after the snapshot block, exchanges may choose to continue supporting DMD v3, but the development team will no longer provide support for v3. Any events occurring after the snapshot block will not impact DMD distribution or claimability on v4.
 
 ### I.1 Important information
 
@@ -12,7 +10,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 4. We recommend copying the v4 address you want to claim to from the wallet management tool in order to avoid differences in the address formats and case-sensitive aspect.
 5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins.
 6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins. The link to the [Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap).
-7. Claiming UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
+7. Claiming UI supports Metamask native wallet, Walletconnect v2, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
 
 ### I.2 Claiming steps
 
@@ -34,6 +32,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Users should
 
 5. Enter the standard claiming message we’ve created for the purpose. 
 `Testnet message: Claim funds on DMDv4 Test Network according to the Whitepaper to the following address: [your v4 address]`
+`Mainnet message: TO BE ADDED`
 IMPORTANT: The final mainnet message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
 Inside the message text, you need to paste your v4 address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
@@ -51,9 +50,10 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
-9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/
+9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/ and for the Mainnet: http://173.249.48.139:8083/
 
-10. Open the claiming tool. Link: https://testnet-claiming.bit.diamonds/ **IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
+10. Open the claiming tool. Testnet URL: https://testnet-claiming.bit.diamonds/ Mainnet URL: TO BE ADDED
+**IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
 
 11. Enter your v3 wallet address from which you want to claim. Previously, you have already signed a message from the wallet.
 
