@@ -50,7 +50,7 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
-9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/ and for the Mainnet: http://173.249.48.139:8083/
+9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/ and for the Mainnet: https://faucet.bit.diamonds/
 
 10. Open the claiming tool. Testnet URL: https://testnet-claiming.bit.diamonds/ Mainnet URL: TO BE ADDED
 **IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
