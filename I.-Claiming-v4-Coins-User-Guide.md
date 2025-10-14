@@ -32,7 +32,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Additionally
 
 5. Enter the standard claiming message we’ve created for the purpose. 
 `Testnet message: Claim funds on DMDv4 Test Network according to the Whitepaper to the following address: [your v4 address]`
-`Mainnet message: TO BE ADDED`
+`Mainnet message: I accept the DMDv4 Whitepaper terms and claim my airdrop to: [your v4 address]`
 IMPORTANT: The final mainnet message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
 Inside the message text, you need to paste your v4 address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
@@ -52,7 +52,7 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/ and for the Mainnet: https://faucet.bit.diamonds/
 
-10. Open the claiming tool. Testnet URL: https://testnet-claiming.bit.diamonds/ Mainnet URL: TO BE ADDED
+10. Open the claiming tool. Testnet URL: https://testnet-claiming.bit.diamonds/ Mainnet URL: https://claiming.bit.diamonds/
 **IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
 
 11. Enter your v3 wallet address from which you want to claim. Previously, you have already signed a message from the wallet.
