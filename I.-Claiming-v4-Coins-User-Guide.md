@@ -33,7 +33,7 @@ Coins held on exchanges can only be claimed by the exchange itself. Additionally
 5. Enter the standard claiming message we’ve created for the purpose. 
 `Testnet message: Claim funds on DMDv4 Test Network according to the Whitepaper to the following address: [your v4 address]`
 `Mainnet message: I accept the DMDv4 Whitepaper terms and claim my airdrop to: [your v4 address]`
-IMPORTANT: The final mainnet message to be used for claiming DMD will be announced by the dev team. Please do not try to claim before the announcement. The message on the screenshot is an example only.
+
 Inside the message text, you need to paste your v4 address where you want to receive the coins. Don’t forget to copy it from your wallet management system.
 
 ![Image.png](https://lh7-us.googleusercontent.com/_dX-UkKNcxBxvfq8apWSh8oHV9C6QctNnFao-xCLiGpTFsYjYrNM9CYN0UfLXLNkxU0qWNuMCXEku5Kuya9CP--PK0bkQEBs6CfQ2V0HjGd64tzZ9DOqefsicaAJFuy-hjpq1iK30mOjQsXzWnDk_cQ)
