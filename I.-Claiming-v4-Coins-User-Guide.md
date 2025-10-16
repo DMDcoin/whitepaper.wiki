@@ -1,6 +1,3 @@
-To make the claiming process easier, users should consolidate their DMD v3 coins into fewer addresses. Each address must be claimed separately, so if you hold funds across 10 addresses, you’ll need to claim them 10 times. Manual claiming can only be done for coins held in the DMDv3 wallet, where you have access to the linked private keys.
-
-Coins held on exchanges can only be claimed by the exchange itself. Additionally, after the snapshot block, exchanges may choose to continue supporting DMD v3, but the development team will no longer provide support for v3. Any events occurring after the snapshot block will not impact DMD distribution or claimability on v4.
 
 ### I.1 Important information
 
