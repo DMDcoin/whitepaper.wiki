@@ -67,10 +67,6 @@ Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://dis
 
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
 
-### How to participate in the ecosystem?
-***
-As we move closer to the DMDv4 mainnet launch, you should get acquainted with the operations coming with the next version of the DMD diamond blockchain. Please, follow [the link](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem) to explore the opportunities. 
-
 ### Wiki table of contents
 ***
 
