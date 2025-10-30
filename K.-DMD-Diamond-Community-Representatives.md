@@ -60,7 +60,7 @@ With a strong background in decentralized application development and protocol-l
 
 Salman is a versatile Web3 developer skilled across the entire stack — from designing and deploying smart contracts to building robust backends and intuitive frontends. He plays a key role in creating seamless user experiences while bridging DMD’s blockchain infrastructure with its web applications.
 
-### **Braineeq — Content & Community**
+### **Abdurahman ADESINA (Braineeq) — Content & Community**
 
 A long-time contributor with many years in blockchain content creation and community management, Braineeq ensures that DMD’s message reaches a global audience through education, engagement, and storytelling.
 
