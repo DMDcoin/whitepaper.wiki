@@ -8,7 +8,8 @@
 5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins.
 6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins. The link to the [Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap).
 7. Claiming UI supports Metamask native wallet, Walletconnect v2, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
-8. Adding the Network to a Web3 Wallet:
+8. The v4 address needs to be provided in the EIP-55 address format (Mixed-case checksum address encoding). You can identify if you find mixed cases (abcdef,ABCDEF) in the address format. You can look up the address in https://explorer.bit.diamonds/, it will always show you the correct address format.
+9. Adding the Network to a Web3 Wallet:
 Use a wallet such as MetaMask or the Brave Browser to connect to the DMD Diamond v4 Network. Any key management system compatible with the Ethereum address format can be used, provided it supports custom network configuration and WalletConnect for interacting with dApps.
 Network Configuration:
 
