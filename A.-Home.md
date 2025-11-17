@@ -59,6 +59,40 @@ DMD coin is one of the oldest in the blockchain space. In addition, it has impor
 - Our coin is five times more scarce than Bitcoin, with a limited supply of only 4.38 million coins.
 - Additionally, DMD is one of a very small number of coins that have survived from its inception in 2013 to the present day and are still actively supported and traded
 
+<!-- ─────────────────────────────────────────────────────────────────
+     Detailed MiCA Notice — collapsible details block
+     ───────────────────────────────────────────────────────────────── -->
+
+<h4 id="mica-scope-statement">Regulatory Scope (MiCA) — Notice</h4>
+
+> Informational only. Not legal advice.  
+> This repository and its materials concern a **crypto-asset (the native coin of the DMD network)**. They do **not** constitute a public offer of crypto-assets in any EU Member State and do **not** include a request for admission to trading on an EU trading platform.
+
+<details>
+<summary><strong>Click to expand details</strong></summary>
+
+#### Scope Statements
+- **No EU Public Offer.** The project does not conduct a public offer of the coin in the EU and does not invite EU persons to subscribe, buy, or otherwise acquire the coin.
+- **No EU Admission Request.** No person acting on behalf of the project has made or will make a request to admit the coin to trading on an EU trading platform.
+- **Classification.** The coin is an **“other crypto-asset”** under Regulation (EU) 2023/1114 (MiCA) — it is **not** an Asset-Referenced Token (ART) and **not** an E-Money Token (EMT).
+- **CASP Status.** The project team/association does **not** provide crypto-asset services (e.g., exchange, custody, execution) in the EU.
+
+#### Risk Warnings
+- The coin/crypto-asset **may lose value** in part or in full.  
+- The coin **may not always be transferable** or **liquid**.  
+- The coin is **not covered** by EU investor-compensation or deposit-guarantee schemes.
+
+#### If an EU Platform Lists the Coin on Its Own
+If an EU trading platform lists the coin on its own initiative (without any request from the project), obligations regarding whitepaper/transparency rest with the **platform operator**. The project may supply public technical information on a non-reliance basis.
+
+#### Contact for Regulatory Inquiries
+- **Responsible party (communications):** [DMD Diamond Association]  
+- **Email:** contact@bit.diamonds  
+- **Website:** https://bit.diamonds/
+
+<sub>Last updated: Nov 17, 2025</sub>
+</details>
+
 ### Community
 ***
 Our community is the hidden gem behind us. Ready to become a part of us and dive into the world of DMD Diamond?
