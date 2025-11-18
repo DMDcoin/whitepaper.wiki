@@ -79,3 +79,7 @@ Contributed to the development and technical operations in the early stages of D
 ### **Danbi**
 
 Contributed to the development and technical operations in the early stages of DMD Diamond (mainly v2). He helped foster engagement and adoption during the foundational years.
+
+### **shveicar**
+
+Former Russian community “ambassador” and V3-wallet-support-guru.
