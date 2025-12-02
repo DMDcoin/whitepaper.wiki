@@ -59,6 +59,46 @@ DMD coin is one of the oldest in the blockchain space. In addition, it has impor
 - Our coin is five times more scarce than Bitcoin, with a limited supply of only 4.38 million coins.
 - Additionally, DMD is one of a very small number of coins that have survived from its inception in 2013 to the present day and are still actively supported and traded
 
+<details>
+<summary><strong>Compliance Memorandum: MiCA Applicability Assessment</strong></summary>
+
+**Subject:** Assessment of MiCA Regulation (EU) 2023/1114 Applicability to the DMD Project and DMD Diamond Association  
+**Date:** November 26, 2025
+
+#### I. Conclusion: Exclusion from MiCA Scope
+Based on the nature of the underlying protocol and the limited function of the DMD Diamond Association, the DMD project and its related activities do not fall within the scope of the Markets in Crypto-Assets (MiCA) Regulation for the following principal reasons:
+
+- **Decentralised Provenance & Distribution:** Core operations and distribution are conducted in a fully decentralised manner on-chain, negating the existence of an identifiable issuer or offeror of crypto-assets.  
+- **Historical Continuity:** Balances used in v4 derive from a strict **1:1 airdrop** representing balances generated via decentralised mechanisms in v1, v2, and v3.  
+- **No Allocation:** No extra coins were generated, minted, or allocated during the v4 launch; the supply strictly mirrors the historically decentralised distribution.  
+- **Immediate DAO Handover:** At chain launch, all core logic and administrative controls were irrevocably transferred to **DAO** ownership, removing developer influence over the network.  
+- **Non-CASP Status:** The DMD Diamond Association does not perform activities qualifying it as a **Crypto-Asset Service Provider (CASP)** under MiCA.
+
+#### II. The Fully Decentralised Protocol Exemption
+The DMD project is designed to operate without intermediary control or direction from a centralised entity, aligning with the exemption criteria for **fully decentralised protocols** (see MiCA Recital (22)).
+
+- **On-Chain Operation:** Distribution and core protocol operations run exclusively on-chain and are executed by immutable smart contracts.  
+- **Restricted Team Access (“1 DMD” limit):** To demonstrate the absence of central control, only **1 DMD** was retained by the team to seed a faucet for initial gas to enable user claims. All other coins are outside the team’s control, managed strictly by whitepaper-defined rules and DAO-owned smart-contract code.  
+- **Absence of Counterparty:** No legal entity acts as a counterparty to any user, including with respect to any EU public offer or request for EU admission to trading.  
+- **Decentralised Service Provision:** The protocol provides services in a fully decentralised manner, independent of any central governance or administrative body.
+
+#### III. Status of the DMD Diamond Association
+The **DMD Diamond Association** is a separate non-profit whose function is strictly limited to non-regulated support activities. It explicitly avoids engaging in activities that would classify it as an issuer, offeror, or CASP under MiCA.
+
+- **Administrative Role:** Serves only as a communications and coordination body and the primary contact for regulatory inquiries. This role is administrative and does not constitute a regulated service under MiCA.  
+- **Exclusion from Regulated Activities:** The Association does not operate crypto-asset sales, custody, exchange, advice, or other specified CASP activities. The protocol is decentralised, and the Association has no role in coin issuance.
+
+#### IV. Commitment to Non-Reliance and Regulatory Compliance
+When an EU trading platform or third party requests information about the protocol for its own compliance obligations (e.g., listing requirements), the Association will:
+
+- Provide only **public technical facts** (e.g., protocol specifications, supply schedule, governance mechanics).  
+- Explicitly confirm that any information provided is **non-reliance** and does not substitute the third party’s own obligations.
+
+*This memorandum is informational in nature and does not constitute legal advice. The DMD Diamond Association maintains a commitment to operate outside the scope of MiCA by ensuring all regulated activities remain solely on the fully decentralised protocol.*
+
+</details>
+
+
 ### Community
 ***
 Our community is the hidden gem behind us. Ready to become a part of us and dive into the world of DMD Diamond?
