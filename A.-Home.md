@@ -107,6 +107,14 @@ Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://dis
 
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
 
+### Security & Audit Review
+***
+- **Auditor:** Softstack — independent core smart-contract audit for the **DMD v4 EVM base layer**.  
+- **Scope:** staking/consensus modules (e.g., `StakingHbbft`, `ValidatorSetHbbft`, `BlockRewardHbbft`, `ConnectivityTrackerHbbft`), **DAO/governance** (`DiamondDao`), and **claim/migration** contracts for legacy v3.  
+- **Outcome:** Findings identified, **addressed and re-checked** by Softstack. See the case study for full methodology and remediation notes.  
+- **Read more:** Softstack case study → https://softstack.io/case-study/softstack-audited-dmd-diamonds/
+- **Full audit report** can be found [here](https://github.com/user-attachments/files/24031605/Softstack_DMD_Core_Smart_Contract_Audit_211125.pdf).
+
 ### Wiki table of contents
 ***
 
