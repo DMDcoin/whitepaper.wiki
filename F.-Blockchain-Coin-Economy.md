@@ -60,6 +60,17 @@ Below is the official claiming roadmap to note:
 
 * After 5 years: No DMDv4 airdrops can be claimed for v4 coins using your DMDv3 snapshot coin balances. 
 
+The dilution of claimable coins does not happen automatically, but it is permissionless.
+This means everyone can do the dilute transaction, once enough time passed, by sending a transaction with the function selector to the network.
+
+dilute1:  0x5b33bef3 (after 3 months)
+dilute2:  0x9365fe0b (after 6 months
+dilute3:  0x4e2ac9bf (after 5 years)
+
+The known addresses of the claiming contract:
+- Mainnet: 0xf3bf614C0EA1D14D998BcDb49Ad1F8f57332Bb42
+- Testnet: 0xCB9605E908679e7596cd67632CaffC980b5Bf895
+
 Kindly note: Despite your claimable airdrops for v4 coins only reduced with time if claimed lately, you always have your full balance of your DMDv3 coins with you!
 
 ## F.5 Solving the Lost Coins Problem (Previously Treasure Digging)
