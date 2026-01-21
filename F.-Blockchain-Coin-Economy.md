@@ -63,9 +63,9 @@ Below is the official claiming roadmap to note:
 The dilution of claimable coins does not happen automatically, but it is permissionless.
 This means everyone can do the dilute transaction, once enough time passed, by sending a transaction with the function selector to the network.
 
-dilute1:  0x5b33bef3 (after 3 months)
-dilute2:  0x9365fe0b (after 6 months
-dilute3:  0x4e2ac9bf (after 5 years)
+- dilute1:  0x5b33bef3 (after 3 months)
+- dilute2:  0x9365fe0b (after 6 months
+- dilute3:  0x4e2ac9bf (after 5 years)
 
 The known addresses of the claiming contract:
 - Mainnet: 0xf3bf614C0EA1D14D998BcDb49Ad1F8f57332Bb42
