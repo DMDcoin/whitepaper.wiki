@@ -61,7 +61,7 @@ Below is the official claiming roadmap to note:
 * After 5 years: No DMDv4 airdrops can be claimed for v4 coins using your DMDv3 snapshot coin balances. 
 
 The dilution of claimable coins does not happen automatically, but it is permissionless.
-This means everyone can do the dilute transaction, once enough time passed, by sending a transaction with the function selector to the network.
+This means everyone can do the dilute transaction, once enough time passed, by sending a transaction with the function selector to the network (Hex Data Field).
 
 - dilute1:  0x5b33bef3 (after 3 months)
 - dilute2:  0x9365fe0b (after 6 months
