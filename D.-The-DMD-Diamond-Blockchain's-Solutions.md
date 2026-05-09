@@ -17,38 +17,41 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 ![Leaderless block authority  EN](https://github.com/user-attachments/assets/771b0dc4-c3f5-4ea7-91d5-d75bc6cc8b62)
 
+
 **To sum it up, the list of DMD Diamond v4 features includes the following important**
 **capabilities:**
 
-1. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
+1. **Layer 1 MEV and frontrunning prevention**: Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node *contributions* to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as **random transaction shuffling**. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
 
-2. Smart contract capabilities with Turing-complete programming language.
+2. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [[genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
 
-3. Instant finality of all transactions using the [Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
+3. Smart contract capabilities with Turing-complete programming language.
 
-4. Fast throughput: predictions and testing demonstrate a minimum of 400 TPS.
+4. Instant finality of all transactions using the [[Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
 
-5. Rotating validation nodes, and maximum validation node staking allows for a randomized distribution of power among validators for 12 hours (Epoch), no concentration of power, and fair rotating.
+5. Fast throughput: predictions and testing demonstrate a minimum of 400 TPS.
 
-6. Censorship-resistant, utilizing threshold encryption. Single nodes cannot act maliciously against particular transactions because they cannot see the contents of the transaction until it is validated.
+6. Rotating validation nodes, and maximum validation node staking allows for a randomized distribution of power among validators for 12 hours (Epoch), no concentration of power, and fair rotating.
 
-7. DMD staking happens with a limited set of [validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
+7. Censorship-resistant, utilizing threshold encryption. Single nodes cannot act maliciously against particular transactions because they cannot see the final block contents until it is cooperatively validated.
 
-8. Interoperability and full compatibility with other blockchains: Code written for Ethereum EVM will run on the DMD v4 blockchain enabling easy migration between chains.
+8. DMD staking happens with a limited set of [[validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
 
-9. Fork-proof, with 2/3 majority required, and no opportunity for a dispute of the chain.
+9. Interoperability and full compatibility with other blockchains: Code written for Ethereum EVM will run on the DMD v4 blockchain enabling easy migration between chains.
 
-10. No orphan blocks resulted from simultaneously created competing blocks are possible on the chain, because of its cooperative protocol with fractional transactions contributed by active validators threshold encrypted to the block.
+10. Fork-proof, with 2/3 majority required, and no opportunity for a dispute of the chain.
 
-11. On-chain governance support.
+11. No orphan blocks resulted from simultaneously created competing blocks are possible on the chain, because of its cooperative protocol with fractional transactions contributed by active validators threshold encrypted to the block.
 
-12. Random number generation capabilities built-in.
+12. On-chain governance support.
 
-13. No wasted network capacity. If there are no transactions, no empty blocks are created as with other blockchains. DMD may include a very small heartbeat block if for periods of time of more than 10 minutes there are no transactions.
+13. Random number generation capabilities built-in.
 
-14. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
+14. No wasted network capacity. If there are no transactions, no empty blocks are created as with other blockchains. DMD may include a very small heartbeat block if for periods of time of more than 10 minutes there are no transactions.
 
-15. Sustainable long-term coin and ecosystem maintenance and issuance.
+15. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [[POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
+
+16. Sustainable long-term coin and ecosystem maintenance and issuance.
 
 ![Leaderless block authority final](https://github.com/user-attachments/assets/c838712a-61dd-4308-a05d-7e5dc50fe0b6)
 
