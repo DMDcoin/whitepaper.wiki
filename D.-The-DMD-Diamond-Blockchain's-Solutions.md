@@ -1,13 +1,10 @@
 ## D.1 **Mission**
 
-
 The fourth iteration of DMD Diamond is a cornerstone of a store-of-value monetary system that is not government-issued or controlled. Our mission is to enable people to achieve financial freedom and independence, by creating a platform that provides a safe, affordable, and rewarding smart contract powered blockchain economy.
 
 Our vision is to contribute to the blockchain ecology through the development of Open Source protocols, utilities, and services, forwarding the interoperability of blockchains, thus increasing the viability of the entire cryptoverse.
 
-
 ## D.2 **Features and Benefits** 
-
 
 To address the industry challenges, the DMD Diamond team presents version 4 of its blockchain. DMDv4 is the first [cooperative consensus](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) blockchain with a [delegated PoS-powered](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) validator election which allows for high speed and performance, absolute censorship resistance and fork resistance, instant finality of transactions, and other advantages that a competitive consensus cannot deliver.
 
@@ -17,17 +14,16 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 ![Leaderless block authority  EN](https://github.com/user-attachments/assets/771b0dc4-c3f5-4ea7-91d5-d75bc6cc8b62)
 
-
 **To sum it up, the list of DMD Diamond v4 features includes the following important**
 **capabilities:**
 
 1. **Layer 1 MEV and frontrunning prevention**: Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node *contributions* to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as **random transaction shuffling**. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
 
-2. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [[genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
+2. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
 
 3. Smart contract capabilities with Turing-complete programming language.
 
-4. Instant finality of all transactions using the [[Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
+4. Instant finality of all transactions using the [Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
 
 5. Fast throughput: predictions and testing demonstrate a minimum of 400 TPS.
 
@@ -35,7 +31,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 7. Censorship-resistant, utilizing threshold encryption. Single nodes cannot act maliciously against particular transactions because they cannot see the final block contents until it is cooperatively validated.
 
-8. DMD staking happens with a limited set of [[validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
+8. DMD staking happens with a limited set of [validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
 
 9. Interoperability and full compatibility with other blockchains: Code written for Ethereum EVM will run on the DMD v4 blockchain enabling easy migration between chains.
 
@@ -49,7 +45,7 @@ Diamond is also designed so that it can be a participant in future blockchain-ba
 
 14. No wasted network capacity. If there are no transactions, no empty blocks are created as with other blockchains. DMD may include a very small heartbeat block if for periods of time of more than 10 minutes there are no transactions.
 
-15. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [[POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
+15. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
 
 16. Sustainable long-term coin and ecosystem maintenance and issuance.
 
