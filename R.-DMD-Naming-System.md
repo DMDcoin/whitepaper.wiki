@@ -46,7 +46,7 @@ The Minting Fee represents the economic cost of creating a username NFT.
 Initial default value:
 
 ```text
-7 DMD
+5 DMD
 ```
 
 The system aims to maintain a ~$10 equivalent price for registering a name.
@@ -56,7 +56,7 @@ Because the token price fluctuates, the minting fee is governed through DAO ecos
 DAO governance can modify the fee using the following steps:
 
 ```text
-open question
+0.078125 0.15625 0.3125 0.625 1.25 2.5 5 10 20 40
 ```
 
 If the price deviates significantly from the target, the community may submit a proposal to adjust the parameter.
