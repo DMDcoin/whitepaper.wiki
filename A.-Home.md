@@ -257,7 +257,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 
 [R. DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System)
  - [R.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r1-overview)
- - [R.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r2-key-features)
+ - [R.2 Key Features](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r2-key-features)
 
 [S. DMD Chatrooms](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms)
  - [S.1 Overview](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s1-overview)
