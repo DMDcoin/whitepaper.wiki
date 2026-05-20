@@ -92,6 +92,14 @@ The full list of ecosystem parameters with values:
 | reportDisallowPeriod, minutes      | Timeframe during which a node announces maintenance to avoid penalties    | 3                      | 30                     | 3, 6, 9, 12, 15, 18, 21, 24, 27, 30                   | 15                                |
 | scoreGainPerEpoch, points      | Fixed number of points added to a candidate's score for each Epoch they meet the eligibility criteria.    | 10                      | 50                     | 10, 15, 20, 25, 30, 35, 40, 45, 50                   | 20                                |
 
+> New ladder steps for the minimumGasPrice ecosystem parameter
+> ([Issue in progress](https://github.com/DMDcoin/diamond-contracts-dao/issues/75)):
+> * 15 gwei
+> * 20 gwei
+> * 30 gwei
+> * 40 gwei
+> * 50 gwei - set as active right now 
+
 An ecosystem parameters' change proposal requires 1/3 of total DAO weight participation and 1/3 of yes votes exceeding no votes. For more details, refer to section G.2.4 Voting results calculation. Each parameter from the list can be changed only once a month. If there are multiple proposals to change the same parameter, all with enough "yes" votes and participation during the DAO phase, the community will decide which proposal will be finalized and executed.
 
 > From the user interface, restrictions prevent the creation of Ecosystem Parameter Change proposals with values that fall outside the predefined range. If someone circumvents the UI and directly submits a proposal on the contract with out-of-range parameters, it will be classified as a Contract Upgrade type (which requires a higher participation percentage and a higher exceeding yes percentage). Upon community acceptance and execution, the new value will be implemented and/or the range of values will be updated.
