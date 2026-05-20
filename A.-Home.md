@@ -20,7 +20,8 @@ After several years of active development, the DMD Diamond blockchain launched i
 
 **Most important Key Feature:**
 
-✔ Layer 1 MEV and frontrunning prevention: Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node contributions to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as random transaction shuffling. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
+✔ Layer 1 MEV and frontrunning prevention
+Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node contributions to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as random transaction shuffling. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
 
 **Additional Key Features:**
 
