@@ -235,16 +235,14 @@ The DMD election mechanism emphasizes transparency, fairness, and decentralizati
 
 ### D.6.2.4 Abandoned validator handling
 
-If a validator node has not been part of the active validator set for the past 10 years, it is classified as abandoned. In this state, the coins associated with the validator - including both the validator's own stake and delegated funds - are transferred to [the Reinsert pot](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). Once a pool is marked as abandoned, staking and withdrawals are not available.
+If a validator node has not been part of the active validator set for the past 10 years, it is classified as abandoned. In this state, the coins associated with the validator - including both the validator's own stake and delegated funds - are transferred [50% to the Governance Pot and 50% to the Reinsert Pot](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). Once a pool is marked as abandoned, staking and withdrawals are not available.
 
 The Diamond UI provides:
 
 1. A button to trigger the transfer of funds to the reinsert pot.
 2. A special status indicator for validators that have already been marked as abandoned.
 
-To determine if a validator is abandoned, the smart contract verifies if:
-
-1. 10 years have passed since the last recorded availability.
+To determine if a validator is abandoned, the smart contract verifies if 10 years have passed since the last recorded availability.
 
 ### D.6.2.5 Validator reward
 
