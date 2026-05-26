@@ -13,8 +13,6 @@ While the DAO is integrated into the new Diamond UI, it functions as a separate 
 
 #### H.1.2 User Access Levels
 
-_**_User without a connected wallet_**_: This user has access to the Staking UI Homepage, which includes network/epoch statistics, a detailed validators list, and the FAQ section.
-
 _**Validator Candidate with a connected wallet**_: This user meets the requirements to become a validator candidate within the DMD ecosystem. They have access to their profile, where they can manage their stake, view their score, voting power, delegates, and the validators they've staked on. Additionally, they can set up a node operator share.
 
 _**DMD coin holder with a connected wallet:**_ This user, who prefers not to run their own validator candidate node or doesn't own the minimum required DMD amount (10,000), can stake on validator candidates and receive rewards. They have a personalized profile to view their stakes on other candidates and see detailed information.
@@ -34,7 +32,7 @@ _Option 1_
 1. Visit the official website of the DMD blockchain staking platform. Testnet URL: https://testnet-ui.bit.diamonds/ Mainnet URL: https://ui.bit.diamonds/
 2. Click ‘Connect’ to connect your wallet.
 
-> Diamond UI supports Metamask native wallet, Walletconnect, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
+> Diamond UI supports Metamask native wallet, Walletconnect, Brave, Coinbase wallets and others. The full list of the wallets tested together with the Diamond UI is presented at the bottom of the page. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
 
 _Option 2_
 
@@ -98,6 +96,8 @@ Each validator candidate in the list includes:
 * Voting power
 * Score
 * Connectivity report (CR): Value, based on how many other active validators did report bad connectivity towards that node
+* Miner address
+* Public key
 
 If you have connected your wallet and have at least 100 DMD (minimum required for staking), a ‘Stake’ button will appear next to the validator candidate. You can stake on top of valid or active candidates with less than 50,000 DMD. Note that while you can stake on active candidates, your coins will only become active in the next Epoch. If you have already staked on a validator candidate, your stake will be visible next to the candidate in the list, and you will have options to delegate more or unstake your coins.
 
@@ -154,12 +154,37 @@ If you have staked 500 DMD on a validator and receive an epoch reward of 100 DMD
   + Active: Part of the active set.
   + Valid: Not part of the active set, but eligible for election and has announced availability.
   + Invalid: Flagged as unavailable on the blockchain or does not have enough stake.
-* Total Candidate's Stake
-* Node Stake
-* Stake on Other Candidates
-* Score
+* Total Candidate's Stake 
+* Node Stake + history
+* Stake on Other Candidates + History
+* Score + History
 * Voting Power
 * List of Delegates: Includes username/address and the delegated stake.
 * Validator Candidate's Participation during the DAO Phase: Note that historic proposals are not presented on this page, but you can navigate to the DAO historic proposals' storage to find previous voting results.
 
 If you have already staked on a candidate, you can lock more coins in staking mode or unstake your coins directly from this page.
+
+### H.3 DMD Key Management Tools Compatibility with Diamond UI
+> Community members experience
+
+| Participant | Wallet / Key Management Tool | Access Method | OS / Device | Experience Summary | Issues / Limitations | Notes / Takeaways |
+| --- | --- | --- | --- | --- | --- | --- |
+| helmut_bit.diamonds | Brave Wallet | Brave browser | Windows 11 | Works well for DMD Diamond | No direct issue reported with Brave Wallet on this setup | Uses this as main desktop setup |
+| helmut_bit.diamonds | MetaMask app | Mobile app | Android | Works for smaller-value address | Prefers not to keep access to large addresses on mobile; UI works better on bigger screens |  |
+| helmut_bit.diamonds | MetaMask | Apple devices | Apple devices | Different behavior observed compared to other platforms | No specific technical issue detailed, but consistency differs | Indicates platform-specific differences |
+| helmut_bit.diamonds | MetaMask | Edge browser | Windows | Previously problematic | At one MetaMask update, sending was blocked due to a cross-chain support check, even for DMD-to-DMD transactions; GitHub issue was opened | This issue pushed user to switch to Brave |
+| Saint Danbo | MetaMask | Firefox extension | Various OS | Partially works | UI sometimes requires account switching in MetaMask to refresh properly; MetaMask becomes unresponsive in less than a day, suspected memory leaks; requires Firefox restart | Uses separate browser profile for security/isolation; only runs MetaMask when necessary |
+| Pokeytex | MetaMask | Chrome extension | Not specified | Positive experience | No issues reported so far | Has not tested sending coins to an exchange |
+| Amin | MetaMask | Built-in browser inside MetaMask | iPhone, latest iOS | Everything works as expected | No issues reported | Strong positive mobile experience in this setup |
+| Amin | MetaMask | Chrome browser connected to MetaMask | iPhone | Mostly works | Small visual bugs | Functional, but not as smooth visually |
+| Trimegistus | MetaMask | Brave and Edge browsers | Windows 11; sometimes Windows 10 and Linux | Mostly good experience | One or two failed deposit/withdraw attempts, possibly caused by the external platform rather than MetaMask/DMD | Cross-platform usage appears stable overall |
+| shveicar | MetaMask plugin | Supremium portable browser | Windows 7 | No recent problems noticed | No issues reported with this setup | Uses older OS by choice; notes newer browsers like Firefox/Brave are not compatible with Windows 7 now |
+| KrisDMD | WalletConnect + SafePal wallet | Chrome browser | macOS | Good experience | No issues with validator experience |  |
+| KrisDMD | Rabby Wallet | Chrome extension | Windows 11 laptop | Custom network was added without issues; staking and unstaking are working | No issues reported | Positive test result; Rabby appears compatible for core staking flows; very user-friendly and comfortable to use |
+| KrisDMD | Coinbase Wallet | Chrome extension | Windows 11 laptop | Custom network was added without issues; staking and unstaking are working | No issues | Nothing special, it is just working |
+| KrisDMD | OKX Wallet | Chrome extension | Windows 11 laptop | Custom network was added without issues | At the staking stage, the transaction could not be confirmed because the confirmation button was grayed out and not clickable | Looks like a MetaMask clone, but staking could not be completed |
+| KrisDMD | Enkrypt Wallet | Chrome extension | Windows 11 laptop | Custom network was added without issues; wallet felt intuitive and comfortable; staking and unstaking are working | No issues | Comfortable and user-friendly wallet that worked without issues |
+| KrisDMD | TokenPocket | Chrome extension | Windows 11 laptop | Custom network was added without issues; wallet was moderately intuitive, but staking could not be completed | Diamond UI returned a transaction receipt error with invalid params / expected 0x-prefixed hex string | Usable wallet overall, but staking failed due to a transaction-related error |
+| KrisDMD | Zerion | Chrome extension | Windows 11 laptop | Custom network was added without issues after enabling Testnet Mode; staking and unstaking worked, but sending tDMD back to MetaMask failed | Sending tDMD back to MetaMask failed due to invalid params / unknown `chainId` field | Comfortable and user-friendly overall, but not recommended for the DMD ecosystem at the moment |
+| KrisDMD | OneKey | Chrome extension | Windows 11 laptop | Custom network was added without issues and tDMD was received successfully, but staking could not be completed | Staking failed with JSON RPC execution exception | Wallet felt intuitive and generally easy to use, but staking was not successful |
+| KrisDMD | Trust Wallet | Chrome extension | Windows 11 laptop | Custom network was added without issues; receiving, staking, unstaking, and sending tDMD worked successfully | No issues reported | Intuitive wallet with all required functionality working correctly |
