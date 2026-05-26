@@ -204,6 +204,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
    + [H.2.7 Unstake coins](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h27-unstake-coins)
    + [H.2.8 Auto-restake](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h28-auto-restake)
    + [H.2.9 Validator candidate detailed page](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h29-validator-candidate-detailed-page)
+ - [H.3 DMD Key Management Tools Compatibility with Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h3-dmd-key-management-tools-compatibility-with-diamond-ui)
 
 [I. Claiming v4 Coins User Guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide) 
  - [I.1 Important information](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide#i1-important-information)
