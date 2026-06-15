@@ -18,6 +18,10 @@ DMD Diamond is a fair-launched, truly decentralized Layer 1 blockchain, built by
 
 After several years of active development, the DMD Diamond blockchain launched its v4 mainnet on October 13th, 2025. This is a defining achievement that marks the beginning of a new era for DMD Diamond's ecosystem. With the DMDv4 mainnet launch, the DMD Diamond blockchain is the world's first layer-1, EVM-compliant blockchain to successfully implement the HBBFT algorithm, supplemented with POSDAO validator election mechanics. 
 
+[DMD Diamond v4 Lightpaper for Developers](https://github.com/user-attachments/files/28951145/DMD_Diamond_v4_Lightpaper_Developers.pdf)
+
+[DMD Diamond v4 Lightpaper](https://github.com/user-attachments/files/28951144/DMD_Diamond_v4_Lightpaper.full.pdf)
+
 **Most important Key Feature:**
 
 ✔ Layer 1 MEV and frontrunning prevention
