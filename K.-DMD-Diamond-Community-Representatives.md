@@ -23,36 +23,24 @@ Actively involved in the DMD Diamond Association, Lukas contributes to organizat
 
 ## **Team Members**
 
-### **Thomas Haller — Lead Developer**
+### **Artsiom Vasilevich — Lead Developer**
 
-Thomas is the core developer behind the DMD Diamond blockchain, leading the node software, infrastructure, smart contracts and protocol implementation.
+[LinkedIn](https://www.linkedin.com/in/avasilevich/)
+[Github](https://github.com/axel-muller)
 
-With extensive experience in software engineering and blockchain systems, he ensures the reliability, performance, and security of DMD’s network. Thomas plays a central role in maintaining and evolving the consensus logic, validator infrastructure, and the overall technical architecture that powers the DMD ecosystem.
+Artsiom is the Lead Developer of DMD Diamond, bringing strong experience in smart contract architecture, protocol design, and decentralised applications. He leads the development of DMD’s on-chain systems, focusing on secure, scalable, and reliable blockchain infrastructure.
 
-### **David Forstenlechner — HBBFT Protocol Expert**
+### **Thomas Haller — Product Developer**
 
-David brings over 15 years of software development experience and contributes to the continuous optimization of DMD’s consensus and protocol research.
+[GitHub](https://github.com/SurfingNerd)
 
-### **Leila Salieva — Communications & Outreach**
-
-[LinkedIn](https://www.linkedin.com/in/leylas/)
-
-Leila supports community engagement and external communications, ensuring that DMD’s initiatives are clearly conveyed to both newcomers and long-term supporters.
+Thomas was the initial lead developer of the DMD Diamond blockchain and helped shape its technical foundation. He now supports product development in a smaller role, contributing his experience across node software, infrastructure, and protocol implementation.
 
 ### **Krystsina Naletska  — Operations, Coordination & Technical Analysis**
 
 [LinkedIn](https://www.linkedin.com/in/krystsina-naletska/)
 
-Krystsina oversees organizational processes, documentation, and requirements engineering, ensuring that development and business goals remain aligned.
-
-With a strong technical background in software ecosystems and system analysis, she bridges communication between developers, designers, and stakeholders — supporting technical documentation, feature validation, and process optimization to ensure high-quality delivery across the DMD Diamond ecosystem.
-
-### **Axel Müller — Smart Contract & Blockchain Developer**
-
-[Github](https://github.com/axel-muller)
-
-Axel is an experienced smart contract developer with deep expertise in blockchain architecture and protocol design. His contributions focus on designing, auditing, and optimizing smart contracts for security, efficiency, and scalability.  
-With a strong background in decentralized application development and protocol-level engineering, Axel plays a key role in advancing DMD Diamond’s on-chain logic and ecosystem tooling.
+Krystsina oversees requirements engineering, documentation, and organisational processes across the DMD ecosystem. She coordinates communication between stakeholders, designers, and developers to align business objectives with technical delivery and foster high-quality user experiences.
 
 ### **Salman Shahzada — Full-Stack Web3 Developer**
 
@@ -63,6 +51,16 @@ Salman is a versatile Web3 developer skilled across the entire stack — from de
 ### **Abdurahman ADESINA (Braineeq) — Content & Community**
 
 A long-time contributor with many years in blockchain content creation and community management, Braineeq ensures that DMD’s message reaches a global audience through education, engagement, and storytelling.
+
+### **David Forstenlechner — HBBFT Protocol Expert**
+
+David brings over 15 years of software development experience and contributes to the continuous optimization of DMD’s consensus and protocol research.
+
+### **Leila Salieva — Communications & Outreach**
+
+[LinkedIn](https://www.linkedin.com/in/leylas/)
+
+Leila supports community engagement and external communications, ensuring that DMD’s initiatives are clearly conveyed to both newcomers and long-term supporters.
 
 ---
 
@@ -80,6 +78,6 @@ Contributed to the development and technical operations in the early stages of D
 
 Contributed to the development and technical operations in the early stages of DMD Diamond (mainly v2). He helped foster engagement and adoption during the foundational years.
 
-### **shveicar**
+### **Shveicar**
 
 Former Russian community “ambassador” and V3-wallet-support-guru.
