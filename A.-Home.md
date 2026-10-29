@@ -1,11 +1,11 @@
 ## Welcome to the DMD Diamond Blockchain Version-4 (DMD v4.0) Whitepaper Wiki!
 
-1. [What is DMD Diamond?](#What-is-DMD-Diamond?)
+1. [What is DMD Diamond?](#dmd-diamond--a-true-decentralized-layer-1-since-2013-)
 2. [Our values](#Our-values)
 3. [Early steps of project development](#Early-steps-of-project-development)
 4. [DMD coin](#DMD-coin)
 5. [Community](#Community)
-6. [How to participate in the ecosystem?](#How-to-participate-in-the-ecosystem?)
+6. [Security & Audit Review](#security--audit-review)
 7. [Wiki table of contents](#Wiki-table-of-contents)
 
 ### DMD Diamond – A True Decentralized Layer 1 Since 2013 💎
@@ -22,13 +22,13 @@ After several years of active development, the DMD Diamond blockchain launched i
 
 [DMD Diamond v4 Lightpaper](https://github.com/user-attachments/files/28951144/DMD_Diamond_v4_Lightpaper.full.pdf)
 
-**Most important Key Feature:**
+**Core Feature:**
 
 ✔ Layer 1 MEV and frontrunning prevention
 
 Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node contributions to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as random transaction shuffling. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
 
-**Additional Key Features:**
+**Other Key Features:**
 
 ✔ EVM Compatibility – Seamlessly deploy Ethereum-based smart contracts
 
@@ -40,12 +40,10 @@ Utilizing cooperative HBBFT-driven block creation, this stands as the network's 
 
 ✔ Enhanced Security & Censorship Resistance – Built for the future
 
-✔ Improved Randomness & Front-Running Prevention – Fairer for all users
-
 ### Our values
 ***
 
-As a true blockchain purist, DMD Diamond's core values ​include complete decentralization. DMD Diamond is a community-driven project with no corporations behind us.
+Decentralization is a core principle of DMD Diamond. The project is driven by its community, with no corporation controlling the network.
 
 We aim to contribute to the blockchain industry by creating open-source protocols, utilities, and services. By ensuring blockchain interoperability, we aim to increase the viability of the entire crypto universe.
 
@@ -53,7 +51,7 @@ Our ultimate goal is to empower all users with financial freedom and independenc
 
 ### Early steps of project development
 ***
-DMD Diamond appeared back in 2013, when one of the first booms of coins, the main ones on Bitcoin forks, happened.
+DMD Diamond launched in 2013, during an early wave of cryptocurrency projects, many of which were based on forks of Bitcoin.
 
 However, a few months after the project was launched, the original creator of DMD disappeared. The community was unhappy with the sudden departure of the developer, who left unresolved problems.
 
@@ -116,6 +114,8 @@ Our community is the hidden gem behind us. Ready to become a part of us and dive
 Join our community on [Telegram](https://t.me/DMDcoin) and [Discord](https://discord.com/channels/1267133854154756178/1267151457346392065).
 
 Are you a third-party company seeking a sustainable blockchain solution with industry-leading features for hosting your project? Look no further! Our Whitepaper provides a detailed overview of our blockchain’s capabilities, and we eagerly anticipate seeing your project thrive on our platform.
+
+[**Explore ways to participate in the DMD ecosystem →**](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem)
 
 ### Security & Audit Review
 ***
