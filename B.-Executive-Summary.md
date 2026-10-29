@@ -1,37 +1,9 @@
-### "Combining the Best of Bitcoin, Ethereum, and Beyond to Ensure the Long-term Viability of the DMD Diamond Blockchain"
+DMD Diamond is an independent, community-governed Layer 1 blockchain for decentralized applications. Launched in 2013 without an ICO or premine, the project has evolved through successive generations of its protocol while preserving its community-driven approach. Its v4 mainnet, launched on October 13, 2025, combines Ethereum Virtual Machine (EVM) compatibility, cooperative consensus, and on-chain governance in a network designed for long-term operation.
 
-Being one of the oldest projects on the cryptocurrency market, the DMD Diamond blockchain has
-undergone several significant changes in its architecture as a response to the constantly
-changing and evolving technology and market conditions. This document describes the
-the latest upgrade of the DMD Diamond v4 blockchain, designed to solve the greatest industry
-challenges through combining the best of Ethereum, Bitcoin, and other worlds.
+Protocol-level front-running prevention is a defining feature of DMD Diamond. The network combines HoneyBadgerBFT (HBBFT) consensus with POSDAO, a stake-based mechanism that rotates the active validator set. Rather than granting one block proposer control over transaction ordering, validators construct blocks cooperatively. Transactions are visible in the mempool. Validators’ contributions to a block are threshold-encrypted before being shared and decrypted only after the required consensus threshold is reached. After decryption, built-in randomness determines the final transaction order through random transaction shuffling. Validators independently construct the same block under shared protocol rules and collectively sign it, preventing an individual validator from unilaterally manipulating the agreed transaction order. This architecture targets ordering-based MEV and front-running at the base layer, alongside instant block finality and block production that adapts to network demand.
 
-DMD Diamond v4 is an independent blockchain with full-stack integration of application,
-networking, governance, and consensus layers for building, deploying, and running
-general-purpose and interoperable decentralized applications in a fast and low-cost manner.
-By utilizing a mix of Honey Badger Byzantine Fault Tolerance consensus algorithm (HBBFT)
-and the delegated Proof-of-Stake based validator election (POSDAO) protocols, DMD
-Diamond v4 has become the first blockchain to implement cooperative consensus with a low
-carbon footprint, fast transaction times (approx. 400 tx/s (transactions per second)) and low
-fees.
+For developers, DMD Diamond provides an EVM-compatible environment for deploying Solidity smart contracts and building applications with familiar Ethereum tools. Its architecture supports use cases such as decentralized finance, digital assets, and on-chain governance. EVM compatibility facilitates the adaptation and deployment of applications from other EVM networks; transfers of assets or messages between blockchains require separate cross-chain integrations.
 
-The DMD coin — one of the oldest cryptocurrencies on the market — maintains its original
-fixed-issuance coin emission model and remains five times more scarce than Bitcoin with a
-finite supply of just 4.38 million coins. DMD is one of a very small number of coins, including
-Bitcoin, Litecoin, and Peercoin, that have survived from the inception (2013) to now and that
-are still actively supported and traded.
+The network’s native coin, DMD, has a maximum supply of 4,380,000 coins and is used for transaction fees, staking, and governance participation. Validator and delegator rewards are funded from the Delta Pot and Reinsert Pot rather than by minting coins beyond this limit. Transaction fees flow into the Reinsert Pot, while unclaimed migration allocations and abandoned validator stakes are redistributed under defined protocol rules. These mechanisms support continued network incentives within a fixed maximum supply. A DAO-configurable share of epoch rewards also funds the Governance Pot to support ecosystem development.
 
-DMDv4 is also the first blockchain that implements sustainable endless coin rewards for
-consensus nodes and dPOS stakers while maintaining a coin maximum by utilizing a new
-mechanism that reinserts unclaimed and abandoned coins into circulation after several
-years. This mechanism is designed for the long-term limitless growth of the networks and
-prevents a possible imbalance within scarce-supply coin ecosystems.
-
-Moving with the industry's progress, the DMD Diamond team has implemented changes
-that allow interoperability between DMD and other blockchains, using an addressing
-structure and smart contract engine that provides interoperability and cross-chain movement of
-values and messages. The “coin wars” are over and it is an industry-wide imperative to
-create stability and interoperability among the coin and token holders across the
-cryptocurrency industry. For that reason, DMD is creating strong interoperability capabilities
-with other Ethereum-based projects (Open Ethereum, POA Networks, xDAI, Artis.eco,
-lab10.coop, etc.).
+DMD Diamond’s decentralized autonomous organization (DAO) enables the community to propose and fund initiatives, adjust network parameters, and authorize smart contract upgrades. Validator pool owners vote with weight that includes their own stake and delegated DMD, while delegators participate indirectly through their choice of validator. Proposals, votes, and outcomes are recorded on-chain. Together, cooperative consensus, a fixed-supply reward model, and community governance provide the framework for the network’s continued operation and evolution.
