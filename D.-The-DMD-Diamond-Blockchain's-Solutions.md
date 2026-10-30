@@ -1,322 +1,309 @@
 ## D.1 **Mission**
 
-The fourth iteration of DMD Diamond is a cornerstone of a store-of-value monetary system that is not government-issued or controlled. Our mission is to enable people to achieve financial freedom and independence, by creating a platform that provides a safe, affordable, and rewarding smart contract powered blockchain economy.
+DMD Diamond's mission is to support financial independence through an open, community-governed blockchain. The network combines a limited-supply native coin with a platform for smart contracts, enabling people to hold and transfer value, build applications, and participate in securing and governing the network.
 
-Our vision is to contribute to the blockchain ecology through the development of Open Source protocols, utilities, and services, forwarding the interoperability of blockchains, thus increasing the viability of the entire cryptoverse.
+The project develops open-source protocols, tools, and services with a focus on accessible participation and long-term operation. Its vision includes cooperation across blockchain ecosystems, giving developers and users the freedom to choose the infrastructure that suits their needs.
 
-## D.2 **Features and Benefits** 
+## D.2 **Features and Benefits**
 
-To address the industry challenges, the DMD Diamond team presents version 4 of its blockchain. DMDv4 is the first [cooperative consensus](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) blockchain with a [delegated PoS-powered](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) validator election which allows for high speed and performance, absolute censorship resistance and fork resistance, instant finality of transactions, and other advantages that a competitive consensus cannot deliver.
+DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, and on-chain governance. HoneyBadgerBFT (HBBFT) enables validators to construct blocks together, while POSDAO selects a rotating active validator set. This architecture supports the following capabilities:
 
-The DMD v4 blockchain adds the smart contract functionality and sets out to align with the industry as it is: the coin wars are over and blockchain interoperability is important for the entire industry. Therefore, DMDv4 is compatible with Ethereum EVM smart contracts, making it simple to port smart contracts written for Ethereum towards DMD Diamond v4.
+1. **Protocol-level front-running prevention.** Threshold-encrypted validator contributions and random transaction shuffling prevent an individual validator from unilaterally manipulating the agreed transaction order. This is a defining feature of DMD Diamond and is explained in [D.2.1](#d21-protocol-level-mev-and-front-running-prevention).
 
-Diamond is also designed so that it can be a participant in future blockchain-based ecosystems that utilize bridges and other cross-chain value transaction methods. The aim is to provide every participant with maximal freedom to host projects on the platforms that best apply to their needs. The DMD blockchain answers many of those needs, and other blockchains are part of answering specific needs for other developers and participants.
+2. **A fixed maximum coin supply.** The maximum supply is 4,380,000 DMD, allocated at the v4 genesis. Network rewards redistribute coins within this limit rather than minting additional coins beyond it. Allocation at genesis does not mean that all coins are immediately in circulation.
 
-![Leaderless block authority  EN](https://github.com/user-attachments/assets/771b0dc4-c3f5-4ea7-91d5-d75bc6cc8b62)
+3. **EVM-compatible smart contracts.** Developers can deploy Solidity contracts and adapt applications using familiar Ethereum tools. EVM compatibility supports application portability; transfers of assets or messages between blockchains require separate cross-chain integrations.
 
-**To sum it up, the list of DMD Diamond v4 features includes the following important**
-**capabilities:**
+4. **Cooperative consensus and instant finality.** Validators construct blocks cooperatively under shared protocol rules. Once finalized by consensus, a block is treated as irreversible under the protocol’s fault-tolerance assumptions. Cooperative block creation avoids competing block proposals and the orphan blocks that can result from them.
 
-1. **Layer 1 MEV and frontrunning prevention**: Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node *contributions* to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as **random transaction shuffling**. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
+5. **Performance and demand-driven block production.** Performance estimates and testing indicate throughput of 400 transactions per second or more, with achievable throughput depending on transaction complexity, node resources, and network conditions. Block production responds to transaction demand rather than continuously producing empty blocks. During periods without transactions, a small heartbeat block may be produced after more than 10 minutes of inactivity.
 
-2. Limited issue of tokens, with a low cap of 4.38 million tokens, with full issuance of all tokens at [genesis block](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), with no ability to mine any additional tokens or dilute the existing amount of coins in any way.
+6. **Rotating validator participation.** POSDAO selects the active validator set using stake, Bonus Score, and randomness. Epochs normally last 12 hours, with network security procedures allowing earlier transitions. Pool staking limits and rotation are designed to distribute participation without guaranteeing that every candidate is selected in a particular epoch.
 
-3. Smart contract capabilities with Turing-complete programming language.
+7. **Censorship resistance through shared block creation.** Multiple validators contribute transactions, reducing reliance on a single block proposer. Threshold encryption protects contributions during agreement, while the protocol's collective decision-making limits unilateral control over the resulting block.
 
-4. Instant finality of all transactions using the [Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
+8. **Built-in randomness.** Protocol-generated randomness supports functions such as validator selection and transaction shuffling. These mechanisms help distribute participation and determine transaction order under shared rules.
 
-5. Fast throughput: predictions and testing demonstrate a minimum of 400 TPS.
+9. **On-chain community governance.** The DAO provides public processes for proposing and voting on ecosystem funding, network parameters, and smart contract upgrades. Pool owners vote with weight that includes their own stake and delegated DMD; delegators participate indirectly through their choice of pool.
 
-6. Rotating validation nodes, and maximum validation node staking allows for a randomized distribution of power among validators for 12 hours (Epoch), no concentration of power, and fair rotating.
+10. **Long-term network incentives.** The Delta Pot and Reinsert Pot fund rewards within the fixed maximum supply. Transaction fees and defined categories of unclaimed migration allocations and abandoned validator stakes are redistributed under protocol rules. These mechanisms do not provide general recovery of coins from wallets with lost private keys. See the [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy) for details.
 
-7. Censorship-resistant, utilizing threshold encryption. Single nodes cannot act maliciously against particular transactions because they cannot see the final block contents until it is cooperatively validated.
+11. **DMD Naming System.** Human-readable names provide a more accessible way to identify wallet addresses within the DMD ecosystem. See the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System) section for registration, management, and moderation rules.
 
-8. DMD staking happens with a limited set of [validator nodes](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), and a maximum amount staked on top of these nodes because of DMD’s scarce supply.
+### D.2.1 Protocol-Level MEV and Front-Running Prevention
 
-9. Interoperability and full compatibility with other blockchains: Code written for Ethereum EVM will run on the DMD v4 blockchain enabling easy migration between chains.
+Transaction ordering can affect the outcome of a swap, a mint, or another smart contract interaction. When a block proposer can choose the order of transactions, that control can be used to extract value from other users. Front-running and sandwich attacks are examples of ordering-based maximal extractable value (MEV).
 
-10. Fork-proof, with 2/3 majority required, and no opportunity for a dispute of the chain.
+DMD Diamond addresses this problem through cooperative block creation. HBBFT, threshold encryption, and random transaction shuffling work together to prevent an individual validator from dictating the final order of the agreed transactions.
 
-11. No orphan blocks resulted from simultaneously created competing blocks are possible on the chain, because of its cooperative protocol with fractional transactions contributed by active validators threshold encrypted to the block.
+**How the mechanism works**
 
-12. On-chain governance support.
+1. **Transactions enter the mempool.** Users broadcast transactions to the network. At this stage, transactions are visible in the mempool; DMD does not rely on keeping the mempool private.
 
-13. Random number generation capabilities built-in.
+2. **Validators encrypt their contributions.** Each validator selects transactions for its contribution to the block. Contributions are threshold-encrypted before being shared, protecting their combined contents during the agreement process.
 
-14. No wasted network capacity. If there are no transactions, no empty blocks are created as with other blockchains. DMD may include a very small heartbeat block if for periods of time of more than 10 minutes there are no transactions.
+3. **Consensus precedes decryption.** Contributions are decrypted only after the required consensus threshold is reached. Validators then process the agreed contributions under the same protocol rules.
 
-15. Recovery of lost coins through a fair aging mechanism that identifies abandoned coins in [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) after a number of years.
+4. **Random shuffling determines transaction order.** Built-in randomness determines the final transaction order through random transaction shuffling. An individual validator cannot choose a different order for its own advantage and have that block accepted under the shared rules.
 
-16. Sustainable long-term coin and ecosystem maintenance and issuance.
+5. **Validators construct the same block.** Validators independently construct the same block and collectively sign it. Once the contributions and ordering inputs are agreed, an individual validator cannot unilaterally insert, remove, or reorder transactions in the accepted block.
 
-![Leaderless block authority final](https://github.com/user-attachments/assets/c838712a-61dd-4308-a05d-7e5dc50fe0b6)
+![Protocol-level front-running prevention: five stages of cooperative block creation](https://github.com/user-attachments/assets/22aad9c3-8430-42fc-8b85-dfaa34d57ecd)
+
+
+
+*Figure: From visible mempool transactions to encrypted validator contributions, consensus, random transaction shuffling, and cooperative block creation.*
+
+**What this means for applications**
+
+For decentralized exchanges and other applications sensitive to transaction order, this design targets the ability to sell or manipulate ordering priority through a single block proposer. It provides protocol-level protection against unilateral ordering manipulation without requiring applications to implement their own block-ordering mechanism.
+
+The protection concerns how transactions are combined and ordered in a block. It does not make pending transactions private, guarantee first-come-first-served execution, or guarantee a trade's execution price. Market movements, application rules, and other sources of value extraction remain distinct from a validator's ability to choose transaction order.
+
+The underlying consensus and validator selection mechanisms are described in [E. Technology](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology).
+
+<!-- Existing illustration retained temporarily until its agreed relocation to E.3.2 during the Technology review. -->
+![Leaderless block authority: processing validator contributions](https://github.com/user-attachments/assets/ff49d777-a12b-4011-93e6-195eef7f60e5)
+
+*Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the transaction-shuffling stage is described above.*
 
 ## D.3 Interoperability and Migration for DApps
 
-DMD Diamond has taken the approach that cooperation and interoperability across chains is a must for the sustainable and long-term development of the crypto industry. For that reason, the DMDv4 is being created as a system that is fully compatible with Ethereum, using Open Ethereum addressing systems and foundations, and running EVM apps according to the protocol standards. The result is that dApps can be easily migrated across chains.
+DMD Diamond provides an EVM-compatible environment for deploying applications developed for Ethereum and other EVM networks. Developers can reuse familiar contract languages, development tools, and Ethereum-style addresses while configuring their applications for the DMD network.
 
-[Open Ethereum Client (formerly Parity)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) is included as part of the package for DMDv4. This is the most well-known and fastest Ethereum client and is robust and well-proven in the industry. Interoperability Bridges provide connectors to other chains, allowing the transfer of value across coins and other blockchains. DMDv4 allows easy integration by using third-party Layer 2 interoperability solutions that support [DeFi apps](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) and other apps that integrate smart contract functionality with multiple different crypto assets. Connectors allow access to games, NFT, DeFi, and other types of dApps across chains.
+Application migration involves deploying contracts to DMD, configuring network connections, and adapting dependencies on external services or chain-specific functionality. EVM compatibility facilitates this process, but existing application state and assets do not automatically move between networks.
 
+Cross-chain bridges and messaging services can connect independent networks where suitable integrations are available. These services have their own deployment requirements and security assumptions. They are separate from DMD's EVM compatibility and should not be understood as built-in connectivity to every blockchain.
 
 ## D.4 Smart Contract Support
 
-DMDv4 will include smart contract support based on EVM so that existing smart contracts developed on other chains can run on DMD. DMDv4 supports Solidity and the other languages that are supported by the Ethereum blockchain. Because of the much faster transaction times, lower fees, the ability to run the same code on multiple chains, and easy smart contract migration back and forth, DMD represents an appealing alternative to Ethereum. DMD Diamond is a long-running blockchain with a highly distributed community of holders, meaning that it is a very secure and stable network, so application developers can feel comfortable with using DMD as a fast-throughput alternative to Ethereum.
+DMD Diamond v4 supports smart contracts through the Ethereum Virtual Machine. Developers can use Solidity and other languages that compile to bytecode supported by the network's EVM implementation to build decentralized exchanges, digital asset applications, governance tools, and other programmable services.
 
+The DMD node client is based on OpenEthereum and incorporates DMD-specific consensus and system-contract integrations. Applications execute under DMD's network rules, with DMD used to pay transaction fees. Developers should configure compilation and deployment for the EVM features supported by the DMD client and test their contracts and external integrations on the target network.
+
+Cooperative consensus, instant finality, and protocol-level transaction ordering provide the execution environment described in this Whitepaper. Application security also depends on contract design, access controls, and the services an application uses.
 
 ## D.5 Secure Consensus
 
-DMDv4 is a decentralized multipurpose blockchain with a highly secure and distributed consensus algorithm and a distributed system for rewarding the nodes that secure the system. Diamond has an old community with many coin holders and uses [delegated Proof-of-Stake](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) so that every coin holder can be part of the validation mechanism and cast their weight to the validators that are acting in good faith on the system.
+DMD Diamond combines two complementary mechanisms: HBBFT provides cooperative consensus, while POSDAO selects the validators that participate in it. The active set normally contains 25 validators and rotates at epoch boundaries. Epochs normally last 12 hours, although network security procedures can trigger an earlier transition. The network can also operate with a smaller active set when fewer eligible candidates are available.
 
-The DMD network allows any full node with 10,000 DMD to become a validator candidate, and for any coin holder with at least 100 DMD to stake their coins on validator candidate nodes. In this way, coin holders can signal the nodes they trust most to be reliable/stable and increase by adding coin weight on them the chance to get selected to be part of the active validator set more often. The maximum DMD per node is 50,000 DMD, either held by the node or staked by DMD coin holders. Up to 438 nodes are possible, based on the amount of DMD in circulation.
+During an epoch, validators contribute transactions and construct blocks under shared protocol rules. Agreement requires the protocol's validator quorum, described as a supermajority of more than two thirds of the active set. Consensus safety and finality depend on the protocol's fault-tolerance assumptions; they should not be interpreted as unconditional guarantees under every possible network failure.
 
-Validation rotates among the validation candidates, with 25 being picked randomly every 12 hours, called Epoch. During the Epoch, the validator nodes use the [Honey Badger Byzantine Fault Tolerance consensus protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to validate transactions, and Epoch rewards are distributed equally among nodes. The distribution algorithm is weighted such that every node will get chosen to be in the Validator Set in proportion to the amount of staking on the node.
+![Leaderless block authority: cooperative validator contributions](https://github.com/user-attachments/assets/c838712a-61dd-4308-a05d-7e5dc50fe0b6)
 
-To find more information about validation, read the Node Selection through POSDAO section. 
+*Figure: Validators contribute encrypted transaction batches that are combined and processed under shared rules to construct a block.*
 
-**This system is designed such that:**
+Validator selection combines stake, Bonus Score, and randomness. Delegation increases a pool's stake, while Bonus Score reflects the behavior tracked by the network's security mechanisms. Selection is not determined by stake alone and does not guarantee a particular candidate a place in each epoch.
 
-1. Validator Candidate Full nodes secure the system: 438 maximum, 50 – 75 expected.
+At the current minimum owner stake of 10,000 DMD, the maximum supply of 4,380,000 DMD implies a theoretical ceiling of 438 simultaneously funded validator candidates if the entire supply were available for that purpose. This is not a limit on the number of full nodes or a statement about the current candidate count. Earlier planning estimates anticipated 50–75 candidates; the actual number depends on participation and available stake.
 
-2. A highly distributed system where a random subset selection of 25 active validators is made every 12 hours via POSDAO dPOS mechanic, so all validators candidates have a chance to get a turn twice a day. Note that if there are fewer than 25 candidates, the system can function with fewer validators too.
+Active pools that meet the reward conditions receive epoch rewards, which are then allocated between the pool owner, any configured operator, and delegators. Unavailability or failures during validator preparation can affect rewards, Bonus Score, and eligibility for subsequent selection. Recovery and any temporary restrictions follow the relevant protocol procedures rather than a guaranteed return after a fixed number of epochs.
 
-3. Coin holders can stake their coins on the nodes, showing support for the best candidates, which weights the choice and ensures that validator nodes that are more reliable are chosen more frequently.
+For details, see [Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao), [validator rewards](#d625-validator-reward), and the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
 
-4. Epoch rewards get split at the end of the Epoch between all active validators. Misbehaving validators get no rewards at all, their coins get locked and they cannot become a part of the active set during a few Epochs.
+<!-- Existing components illustration retained until relocation to E.1 during the Technology review. -->
+![The components of DMD Diamond v4](https://github.com/user-attachments/assets/b4d43109-6828-45c8-83a3-3ad9c77534e9)
 
-5. HBBFT consensus algorithm allows fast/instant final transactions, high transaction throughput, and increased security of the system via threshold encryption.
-
-![The Components of DMD Diamond v4 Blockchain (3)](https://github.com/user-attachments/assets/b4d43109-6828-45c8-83a3-3ad9c77534e9)
+*Figure: The node software, system contracts, and application interfaces form the main layers of the DMD architecture.*
 
 ## D.6 Network Participants
 
 ### D.6.1 Coin Holders & Wallets
 
-Diamond DMDv4 participants can potentially be one of three types:
+Participants can interact with the network in several roles:
 
-● Ethereum client wallet (participant). Any coin holder on the DMD network can stake their tokens on validators to earn Epoch rewards and participate in DAO voting process indirectly by choosing the validator, who represents their interests. 
+- **Coin holders and delegators** use compatible wallets to hold and transfer DMD, interact with applications, and delegate stake to validator pools. Delegators participate indirectly in governance by choosing pools whose owners represent their interests.
+- **Validator pool owners** register a pool, provide the required owner stake, and arrange reliable operation of the associated validator node. They may operate the node themselves or engage a technical operator.
+- **Node operators** maintain a synchronized copy of the blockchain, run the DMD client, and maintain validator infrastructure, either for their own pool or on behalf of a separate pool owner. A configured operator reward share compensates this role without transferring control of the owner’s stake or governance rights.
 
-● Full Node. A full node includes an EVM, the POSDAO codebase, and the full Diamond DMDv4 blockchain.
+A full node can also run without participating as an active validator; running a full node alone does not confer validator rewards.
 
-● Validator Candidate Node. A Full Node can become a Validator Candidate by installing the validator candidate software and staking a minimum of 10,000 DMD. Other coin holders can stake their coins on a validator candidate, up to a maximum of 50,000 DMD. The upper limit prevents the concentration of power. Validator candidates are chosen in every [Epoch](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to be validators, in proportion to the amount of staking they have on the node. Nodes must run on the Linux operating system (or a System that allows execution of Linux software (e.g. Windows subsystem for Linux)). Read more on the validator requirements in the Validators section.
+Staking is available through the [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI), using a compatible wallet configured for the DMD network. The current minimum initial delegation is 100 DMD and can be changed through DAO governance. Subsequent top-ups to an existing delegation can be smaller.
 
-The staking will be available from a [web-based dApp](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) accessible for anyone with a wallet that supports a custom Ethereum style network.
+The current 50,000 DMD pool staking limit restricts additional deposits. Rewards can increase the pool's balance above this value, so it is not an absolute ceiling on the balance displayed in the UI.
 
-Anyone with DMDv3 must upgrade to a new wallet and claim DMDv4 as described in the Migration from DMDv3 to DMDv4 section, and then they can easily participate in the securing and governance of the network. The manual how to claim coins is available [here](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide).
+Holders with eligible DMDv3 migration allocations can follow the [Claiming v4 Coins User Guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide) to claim their DMDv4 coins.
 
 ### D.6.2 Validators
 
-DMD Diamond v4 utilizes validators for the transactions, as per the [HBBFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). Each elected (active) validator receives an equal share of Epoch rewards for cooperative contributing to block creation and validating the transactions and compute smart contract executions on the DMD blockchain in a defined timeframe (one Epoch), each active validator shares the rewards among themselves and their delegates. The validation process has been described in detail in the Secure Consensus section. POSDAO whitepaper refers to validators and all dPOS staker on top of him as a mining pool. DMD Diamond prefers the terminology validator candidate because no mining is conducted in the DMD network and the word mining is misleading. 
+Validators participate in cooperative block creation and transaction execution when their pools are selected for the active set. A validator pool consists of the owner's stake and any delegated stake associated with that validator. The term pool refers to staking and reward allocation; DMD v4 does not use Proof-of-Work mining.
 
 **Validator candidates require:**
 
-● Full node installation of the DMDv4 chain on a Linux server with the DMD version of Open Ethereum which include the DMDv4 extensions including HBBFT/POSDAO and the proper configuration
+- A synchronized DMD v4 full node with the HBBFT/POSDAO extensions and the required validator configuration, running on Linux or a compatible environment.
+- A static IP address and reliable connectivity for continuous operation.
+- At least the current minimum of 10,000 DMD in owner stake.
+- Separate staking and validator node addresses configured for their respective roles.
+- Pool registration and staking through the network's contracts, accessible through the Diamond UI.
 
-● Internet with Static IP address and a reliable 24/7 uptime.
+The staking address controls the owner's stake and pool-related actions. The validator node address identifies the node that performs consensus duties. These addresses serve different purposes and should not be treated as interchangeable.
 
-● Minimum collateral of 10,000 DMD (from validator candidate owner), maximum 50,000 DMD can be staked on one validator candidate (combined from the owner and others who stake on top of his node).
+Epoch rewards are added to stake under the reward mechanism. Deposits, withdrawals, and changes of delegation follow the applicable staking and locking rules:
 
-● Link to address of the node that delivers the work.
+- Where stake is immediately withdrawable, the user can unstake and then stake with another pool.
+- Where stake is locked, the user orders a withdrawal, waits until it becomes claimable, claims it, and can then stake elsewhere.
 
-● The validator candidate registration and collateral locking through the POSDAO dApp.
-
-Note that the node address is not the same as the address where the coins are coming from. 
-
-Validator candidates re-stake the coins they earn as rewards. Validator candidates and dPOS stakers on top of them can adjust (deposit or withdraw) staked coins anytime and the change (transaction of coins) happens at the next Epoch (12 hours).
+The Diamond UI's **Unstake** action provides the applicable withdrawal flow. Eligibility and timing depend on the pool and stake state; not every adjustment takes effect at the next epoch.
 
 ### D.6.2.1 Validator statuses
 
-#### From the contracts side
+<a id="from-the-contracts-side"></a>
 
-1. **Pools to Be Elected**:
-This is a list of staking pools (addresses) with a stake amount equal to or greater than the required candidateMinStake (= 10,000 DMD). Additionally, the associated validator (pool address) has announced its availability. All pools in this list are eligible to become validators in the next epoch.
+**Contract-level sets and availability**
 
-2. **Pending Pools**:
-A subset of the "Pools to Be Elected", these are the pools selected as validators for the upcoming epoch. The selection is based on factors like current stake, bonus score, and a generated random number.
+The contracts track several related sets and conditions. These are not a second list of UI statuses, and membership can overlap:
 
-3. **Active Pools**:
-The set of validators currently active and responsible for validating transactions during the ongoing epoch.
+| Contract concept | Meaning |
+| --- | --- |
+| **Pools to Be Elected** | Pools that meet the eligibility conditions, including the required owner stake and announced validator availability, and can be considered for the next active set. |
+| **Pending Pools** | Pools selected for the upcoming epoch while the transition and validator preparation are in progress. Selection uses stake, Bonus Score, and randomness. |
+| **Active Pools** | Pools whose validators form the active set for the current epoch. |
+| **Unavailable Pools** | Pools whose validators have not announced availability or have been marked unavailable. New staking is disabled; withdrawals remain subject to the applicable staking rules. |
 
-4. **Unavailable Pools**:
-Validator candidates with connectivity issues or those who have not announced their availability. Staking is disabled for these pools, although withdrawals remain available.
+<a id="from-the-ui-side"></a>
 
-#### From the UI side
+**Diamond UI statuses**
 
-The Diamond UI displays three statuses for validator candidates:
+| Status | Meaning |
+| --- | --- |
+| **Active** | The validator is part of the current active set. Reward eligibility also depends on availability and the applicable performance conditions. |
+| **Standby** | The validator is not currently active but is eligible for selection. |
+| **Invalid** | The pool does not meet the required conditions, for example because its validator is unavailable or its owner stake is below the required minimum. |
 
-1. **Active**:
-The candidate is part of the current active set of validators, matching the "Active Pools" status from the contract side.
+**Eligible Candidates** groups **Active** and **Standby** candidates in the UI; it is not a fourth status. Pending selection is a contract-level transition concept and is distinct from these three labels.
 
-2. **Valid**:
-The candidate is not currently active but is eligible to be elected, corresponding to the "Pools to Be Elected" status.
-
-3. **Invalid**:
-The candidate is flagged as unavailable on the blockchain or does not meet the minimum staking requirement (less than 10,000 DMD staked).
+A Standby pool does not earn DMD validation rewards for an epoch in which it is not active. Its Bonus Score can nevertheless increase while it remains available under the rules described in the [Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
 
 ### D.6.2.2 (Un)availability
 
-Availability reflects a validator’s readiness and reliability in contributing to the network's consensus and transaction validation processes.
+Availability records a validator's readiness to participate in consensus. A candidate can be available without being selected for the current active set.
 
-A validator can be marked as unavailable under the following conditions:
+A validator can be marked unavailable after failing to submit required key-generation data, such as PARTS or ACKS during preparation for an epoch. Connectivity reports can also lead to unavailability through the [early epoch end procedure](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end).
 
-1. **Failure to Submit Required Data**
+The contract's **validatorAvailableSince(address)** value tracks announced availability; a zero value indicates that the validator is currently unavailable. A synchronized validator can reannounce availability through **announceAvailability**, supplying the required recent block number and block hash. The contract checks this evidence before accepting the announcement.
 
-	If a node is selected as a pending validator but fails to submit its PARTS or ACKS, it will be flagged as unavailable. The pool remains in this state until it explicitly announces its availability again.
+Unavailability affects several aspects of participation:
 
-2. **Smart Contract Tracking**
+- **Rewards:** validators marked unavailable do not receive rewards for the affected epoch. Reannouncing availability during that epoch does not restore reward eligibility for its remainder.
+- **Selection:** the validator must regain the required availability and eligibility before being considered for subsequent active sets.
+- **Bonus Score:** penalties depend on the event. Some are fixed deductions, while others depend on the duration of unavailability or disconnection. Not every penalty is proportional to elapsed time.
 
-	The smart contract function validatorSet.validatorAvailableSince(address) uint256 returns the block timestamp indicating when a validator was last marked as available.
+The [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System) describes the relevant detection, recovery, and scoring procedures.
 
-- Zero Value: If the function returns 0, the validator is currently unavailable.
+<a id="d623-electable-for-becoming-a-validator"></a>
 
-3. **Re-Announcing Availability**
+### D.6.2.3 Validator Eligibility and Selection
 
-	If a node is synchronized with the blockchain but is still marked as unavailable, it must interact with the smart contract by calling validatorSet.announceAvailability().
+<a id="1-eligibility-requirements"></a>
 
-- The node must provide a recent block number and block hash to prove it is up-to-date.
-- The smart contract verifies this information to ensure the node is genuinely synced with the latest blockchain state.
+**Eligibility requirements**
 
-4. **Unavailability Due to Connectivity Issues**
+A candidate becomes eligible by maintaining a correctly configured and synchronized node, providing the required owner stake, registering the pool, and announcing availability. Continuous operation and a static IP address support the node's readiness to participate.
 
-	A validator may also be flagged as unavailable if the majority of other validators report it as missing connectivity (as detailed in [the early epoch end](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end) procedure).
+<a id="2-selection-mechanism"></a>
 
+**Selection mechanism**
 
-5. **Impact on Rewards**
+POSDAO selects the upcoming validator set using three inputs:
 
-- Validators marked as unavailable do not receive rewards for the current epoch, even if they are part of the active validator set.
-- If a validator re-announces its availability during the current epoch, it will remain ineligible for rewards for the rest of that epoch.
-6. **Impact on Score**
+1. **Stake:** the owner's stake and delegated DMD contribute to the pool's selection weight.
+2. **Bonus Score:** the network's scoring rules account for availability and behavior during validator duties and preparation.
+3. **Randomness:** random selection operates together with the stake and score inputs to determine the upcoming set.
 
-      Unavailability significantly reduces a validator’s bonus score, directly impacting their likelihood of being selected for future validation duties.
+A larger stake alone does not guarantee selection, and delegation does not guarantee that a pool will be active in the next epoch. The pool staking limit constrains new deposits, while reward accumulation can increase the balance beyond that limit.
 
-- Each instance of unavailability results in a deduction from the validator's score, proportional to the duration of unavailability.
-- Extended periods of unavailability may lead to a more significant score penalty to discourage persistent unreliability.
+<a id="3-becoming-an-active-validator"></a>
 
-  Read more about the impact on score [here](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
+**Becoming an active validator**
 
-### D.6.2.3 Electable for becoming a validator
+Selected candidates enter the pending set and complete the required preparation, including key generation, before taking their place in the active set. Missing required submissions can lead to removal from the pending set, score penalties, and unavailability under the transition rules. Active validators then cooperate in creating blocks, validating transactions, and executing smart contracts.
 
-The process of becoming elected as a validator in the DMD (Diamond) ecosystem involves several stages and specific criteria, designed to ensure fairness and decentralization in the Delegated Proof-of-Stake (dPoS) mechanism with HBBFT (Honey Badger Byzantine Fault Tolerance). Here's how it works:
+![Node selection through POSDAO](https://github.com/user-attachments/assets/c45e2cc5-c815-46e0-8072-b374db0936c5)
 
-##### 1. Eligibility Requirements
+*Figure: Overview of staking, validator selection, cooperative block creation, and epoch reward allocation. Selection combines stake, Bonus Score, and randomness; the current parameter qualifications and reward split are explained in the surrounding text.*
 
-To be considered as a validator candidate, you must:
+<a id="4-delegator-contributions"></a>
 
-- Set Up a Node: Configure a validator node with continuous uptime (24/7) and a static IP address. The node must run the DMDv4 blockchain with appropriate extensions​
-- Stake the Minimum Amount: Lock at least 10,000 DMD as collateral via the Diamond-UI dApp. This ensures the candidate has a vested interest in the network's security and performance.
+**Delegator contributions**
 
-##### 2. Selection Mechanism
+Delegation contributes to the pool's total stake and selection weight. Delegators can support candidates based on their operational performance and governance decisions.
 
-Validators are selected at the start of each 12-hour epoch. The selection process includes:
+<a id="5-rewards-and-accountability"></a>
 
-- Stake Amount: Candidates with higher stakes are prioritized, as larger stakes indicate a greater commitment to the network.
-- Randomization: To maintain decentralization, a random element is introduced, preventing the same high-stake nodes from always being selected.
-- Pool Size Limitation: A single validator's pool (its stake and delegations combined) cannot exceed 50,000 DMD, ensuring a level playing field for smaller participants​.
-- Validator Score: A candidate's score level (visible on their profile in the [Diamond-UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI)) also influences their selection as an active validator. The score level depends on maintaining a consistently running node (without connectivity issues reported by other validators, which could lead to score loss). Read more about other factors [here](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
+**Rewards and accountability**
 
-##### 3. Becoming an Active Validator
-
-Once selected, validators are added to the active validator set for the epoch. They are responsible for:
-
-- Validating transactions.
-- Proposing and confirming new blocks.
-
-Validators who fail to perform their duties (e.g., by missing required submissions like PARTS or ACKS) may be marked as unavailable, temporarily losing eligibility for rewards and selection in subsequent epochs​.
-
-##### 4. Delegator Contributions
-
-Community members can delegate their DMD to validator candidates. This increases the candidate's total stake, improving their chances of selection. Delegators also earn a share of the rewards proportional to their stake​.
-
-##### 5. Rewards and Accountability
-
-- Reward Distribution: At the end of each epoch, validators earn rewards for their contributions, check more details about rewards distribution [here](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward).
-- Monitoring and Reannouncing Availability: Validators must maintain consistent network performance. If flagged as unavailable, they can reannounce their availability by interacting with the network and proving they are up-to-date​.
-
-The DMD election mechanism emphasizes transparency, fairness, and decentralization. By combining stake-based prioritization, random selection, and accountability measures, the system ensures a robust and reliable validator set that upholds the network's integrity.
+Reward distribution is separate from selection. Once a pool qualifies for rewards, its allocation follows the [pool reward rules](#d625-validator-reward). Delegators receive their share of the stake-proportional allocation; they do not receive a guaranteed reward merely because their pool is eligible for selection. Validators must maintain availability and complete their required duties.
 
 ### D.6.2.4 Abandoned validator handling
 
-If a validator node has not been part of the active validator set for the past 10 years, it is classified as abandoned. In this state, the coins associated with the validator - including both the validator's own stake and delegated funds - are transferred [50% to the Governance Pot and 50% to the Reinsert Pot](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). Once a pool is marked as abandoned, staking and withdrawals are not available.
+A validator pool is treated as abandoned when 10 years have elapsed since its last recorded availability, as determined by the contract's abandonment rules. This criterion is independent of when the validator was last selected for the active set. Remaining available while not being selected is not, by itself, abandonment.
 
-The Diamond UI provides:
+The abandonment mechanism covers both the owner's stake and delegated DMD in the pool. When the abandoned funds are transferred, 50% goes to the Governance Pot and 50% to the Reinsert Pot. Staking and withdrawals are unavailable once the pool has been marked as abandoned under this process.
 
-1. A button to trigger the transfer of funds to the reinsert pot.
-2. A special status indicator for validators that have already been marked as abandoned.
-
-To determine if a validator is abandoned, the smart contract verifies if 10 years have passed since the last recorded availability.
+The Diamond UI provides an action to trigger the transfer of abandoned funds and an indicator for pools already marked as abandoned. This is a protocol mechanism for abandoned validator stakes, not a general recovery service for lost wallet keys. The [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy) explains the roles of the receiving pots.
 
 ### D.6.2.5 Validator reward
 
-Block rewards for active validators and their delegates are split proportionally according to the number of coins staked for each validator. Additionally, validators receive a guaranteed reward at the end of each Epoch. Twenty percent (20%) of validator rewards go directly to the node owner. This 20% may include the node operator's share if configured. For details, see the description [here](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share). The remaining 80% of the validator rewards are distributed proportionally to coin ownership, including the node owner’s coins (so the validator gets the rewards twice: upfront 20% + % for his staked coins).
+Epoch rewards are funded by the Delta Pot and Reinsert Pot. A configurable share is allocated to the Governance Pot, and eligible active pools receive their validator allocation. A pool must meet the reward conditions; being registered or selected does not make the reward unconditional.
 
-If an Epoch duration is shorter than 12 hours, rewards will be proportionally reduced. However, if an Epoch is longer, the rewards will not be increased. If there are fewer than 25 validators eligible for rewards at the end of an Epoch, the rewards are still calculated in the same way; validators do not earn more in a smaller set.
+**Epoch and pool allocation**
 
-Here's how the epoch reward is calculated: 
+The calculation can be expressed in separate steps:
 
--> Epoch reward = (Reinsert pot + Delta pot)/6000 
+    Base epoch reward budget = (Reinsert Pot balance + Delta Pot balance) / 6000
+    Duration factor = min(actual epoch duration / 12 hours, 1)
+    Adjusted epoch reward budget = Base epoch reward budget × Duration factor
+    Reward per eligible active pool = Adjusted epoch reward budget × (1 − Governance Pot Share) / 25
 
--> To distribute rewards toward each validator = ((Epoch reward - 10%(the governance pot share)/25))
+**Governance Pot Share** is expressed as a fraction. Its current value is **0.10 (10%)**, and it can be changed through DAO governance. The divisor **25** is the reference validator count used to calculate each pool’s reward, regardless of how many pools are eligible for rewards in a particular epoch. It is not replaced by the actual number of eligible validators.
 
-Where 25 is the total number of active validator candidates.
+A shorter epoch reduces the reward proportionally. An epoch longer than 12 hours does not increase it beyond the full-epoch amount. If fewer than 25 validators are eligible, the per-pool allocation is not increased to redistribute the shares of missing or ineligible validators.
 
-***
+**Allocation within a pool**
 
-_Example 1:_
+Of the reward allocated to an eligible pool:
 
-10000 DMD - node owner stake
+- **20%** forms the upfront pool owner allocation. Any configured node operator share is paid from this portion.
+- **80%** is distributed proportionally to stake, including the owner's stake and all delegations.
 
-40000 DMD - delegated stake (shared between multiple delegates)
+The owner therefore receives the remaining upfront allocation after any operator payment, plus the owner's stake-proportional share of the 80% portion. The percentages below refer to the pool's allocated reward, after the Governance Pot allocation.
 
-would result in
+| Example | Owner stake | Delegated stake | Owner upfront share | Owner stake-based share | Delegators' combined share |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 10,000 DMD | 40,000 DMD | 20% | 16% | 64% |
+| 2 | 25,000 DMD | 25,000 DMD | 20% | 40% | 40% |
 
-20% upfront to the node owner
-
-16% to the node owner because of his 20% of staked coins
-
-64% to the delegates owning 80% of the staked coins
-
-***
-
-_Example 2:_
-
-25000 DMD - node owner stake
-
-25000 DMD - delegated stake (shared between multiple delegates)
-
-would result in
-
-20% upfront to node owner
-
-40% to the node owner because of his 50% of staked coins
-
-40% to the delegates owning 50% of the staked coins
-
-***
+These examples assume no separate node operator share. They illustrate the allocation proportions, not a guaranteed amount of DMD earned. Each delegator's portion is proportional to their stake within the pool. See [Node operator share](#d63-node-operator-share) for the operator allocation.
 
 ### D.6.3 Node operator share
 
-In addition to earning rewards by being a validator candidate or a delegated staker on top of a validator, the configurable node operator share is another way to have a fair share of DMD Diamond’s epoch reward.
+A pool owner can appoint a technical operator and configure part of the upfront owner allocation to be paid to a separate operator address. This allows the owner to retain control of the stake and governance participation while another party maintains the validator infrastructure.
 
-A configurable node operator share is a reward mechanism where a node owner delegates a share of their node owner rewards to a different node operator address. It’s designed for DMD Diamond coin holders who want to earn rewards by owning a node but don’t have the technical skills to operate it. For example, you might have the minimum 10,000 DMD Diamond coins required to be a validator candidate but lack the technical know-how to operate a blockchain node on a Linux server. A way to maintain node ownership (rather than opting to be a delegated staker on another validator candidate) and still earn node owner rewards (at the end of the epoch) is to delegate node operation to another candidate with the necessary skills, ultimately sharing the node owner rewards with them.
+The operator setting is expressed as a percentage of the pool's total allocated epoch reward, paid from the **20% upfront owner portion**. It is not a percentage applied again to that 20%. A configured share can range from 0.01% to 20%; setting 20% assigns the entire upfront portion to the operator. The remaining 80% continues to be distributed according to stake.
 
-A node owner gets an upfront 20 percent of each epoch reward because he owns the node. From this, a percentage is shared with the node operator for his role. The node owner reward (20%) is configurable for each pool, allowing a portion of this share (0.01% - 20% (20% means 100% of the node owner reward)) to be forwarded.
+For example, if a pool receives **100 DMD** and the operator share is **5%**:
 
-It's noteworthy that node owners hold the keys to the staked DMD Diamond coins. The ability to participate in DAO voting also remains with the node owners. Node operators can only have such abilities when they simultaneously have the capacity to own a node.
-The configurable node operator share mechanism offers an avenue for a node hosting business to any user who wants to offer it. However, a node owner must trust any node operator they wish to use. This is because the node owner would solely bear full responsibility for any misbehavior on the node, which can result in trust score penalties.
+| Allocation | Amount |
+| --- | --- |
+| Node operator | 5 DMD |
+| Pool owner, remaining upfront portion | 15 DMD |
+| Stake-proportional distribution to the owner and delegators | 80 DMD |
 
-A node operator address can be set up during the pool creation step or anytime after the pool creation in the personal profile on [the Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI). It is editable once per epoch. One target address can be active at a time; setting a new one disables the old one.
+The pool owner also receives their stake-proportional share of the 80 DMD. A technical operator does not acquire rights to withdraw the owner's stake or cast the pool's DAO votes merely by receiving an operator share. If the same person also owns a pool, those rights arise from the ownership role.
 
-![Node Selection through POSDAO updated](https://github.com/user-attachments/assets/c45e2cc5-c815-46e0-8072-b374db0936c5)
+The operator address can be configured during pool creation or later through the pool owner's profile in the [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI). It can be changed once per epoch, and only one recipient address is active at a time. Replacing the address replaces the previous recipient.
 
-## D.7 Governance 
+The owner remains responsible for choosing a reliable operator. Operational failures can affect the pool's availability, Bonus Score, selection prospects, and rewards, including those of its delegators.
 
-The DAO Governance module is a weighted voting module that allows validators to vote for system changes, upgrades, and other proposals and optionally approve requested funding from the DMD DAO governance funding pot.
+## D.7 Governance
 
-**Important**: DAO Governance and POSDAO are different things. DAO Governance is a manual smart contract powering the decision-making tool to vote over proposals, POSDAO is an automated smart contract to support a fair and decentral election of active validators.
+DMD Diamond's DAO provides on-chain processes for ecosystem funding, network parameter changes, smart contract upgrades, and other supported proposal types, including DAO Names Moderation. Proposals, votes, and outcomes are publicly recorded so that participants can review how governance decisions are made.
 
-Only validator candidates registered on the permissionless network can vote in the DAO, but coin holders can stake their DMD token with any validator candidate they choose and change their affiliation at any time, with the change taking place when the Epoch changes.
+DAO governance and POSDAO serve different purposes. **The DAO** enables participants to propose and vote on decisions. **POSDAO** manages staking-related mechanisms and automated selection of the active validator set. DAO participation should not be confused with being selected to create blocks in a particular epoch.
 
-To stake, coin holders use a web interface or the interface of a compatible wallet that can connect to a customized Ethereum-like network and interact with dApps via WalletConnect. The validator votes on behalf of all coins that are delegated to the validator. This way, distributed governance is enabled through [delegated Proof-of-Stake](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary).
+Registered validator pool owners exercise the pool's voting rights, with voting weight that includes their own stake and delegated DMD under the DAO's rules. Delegators participate indirectly by choosing owners whose decisions align with their interests. A technical node operator does not receive these voting rights merely through an operator reward arrangement.
 
-All proposals and voting are public and transparent. This is important so that participants can delegate their stake to the validators that are voting aligned with their interests.
+Delegators can review public voting activity and choose a different pool. Moving stake follows the applicable unstaking and locking rules; it is not always an immediate switch or a change completed automatically at the next epoch.
 
-Link to [the DAO manual](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization)
+The [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization) describes proposal types, participation requirements, approval thresholds, and the voting process. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides the interfaces for staking and governance participation.
+
