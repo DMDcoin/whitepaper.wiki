@@ -4,7 +4,7 @@ Protocol-level front-running prevention is a defining feature of DMD Diamond. Th
 
 For developers, DMD Diamond provides an EVM-compatible environment for deploying Solidity smart contracts and building applications with familiar Ethereum tools. Its architecture supports use cases such as decentralized finance, digital assets, and on-chain governance. EVM compatibility facilitates the adaptation and deployment of applications from other EVM networks; transfers of assets or messages between blockchains require separate cross-chain integrations.
 
-For users, the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System) makes wallet addresses easier to identify through human-readable names.
+For users, the DMD Naming System makes wallet addresses easier to identify through human-readable names.
 
 The network’s native coin, DMD, has a maximum supply of 4,380,000 coins and is used for transaction fees, staking, and governance participation. Validator and delegator rewards are funded from the Delta Pot and Reinsert Pot rather than by minting coins beyond this limit. Transaction fees flow into the Reinsert Pot, while unclaimed migration allocations and abandoned validator stakes are redistributed under defined protocol rules. These mechanisms support continued network incentives within a fixed maximum supply. A DAO-configurable share of epoch rewards also funds the Governance Pot to support ecosystem development.
 
