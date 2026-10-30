@@ -40,6 +40,8 @@ Utilizing cooperative HBBFT-driven block creation, this stands as the network's 
 
 ✔ Enhanced Security & Censorship Resistance – Built for the future
 
+✔ DMD Naming System – Human-readable names linked to wallet addresses
+
 ### Our values
 ***
 
@@ -139,6 +141,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 [D. The DMD Diamond Blockchain's Solutions](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions)
  - [D.1 Mission](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d1-mission)
  - [D.2 Features and Benefits](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d2-features-and-benefits)
+   + [D.2.1 Protocol-Level MEV and Front-Running Prevention](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-mev-and-front-running-prevention)
  - [D.3 Interoperability and Migration for DApps](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d3-interoperability-and-migration-for-dapps)
  - [D.4 Smart Contract Support](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d4-smart-contract-support)
  - [D.5 Secure Consensus](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d5-secure-consensus)
@@ -147,7 +150,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
    + [D.6.2 Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d62-validators)
      + [D.6.2.1 Validator statuses](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d621-validator-statuses)
      + [D.6.2.2 (Un)availability](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d622-unavailability)
-     + [D.6.2.3 Electable for becoming a validator](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d623-electable-for-becoming-a-validator)
+     + [D.6.2.3 Validator Eligibility and Selection](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d623-validator-eligibility-and-selection)
      + [D.6.2.4 Abandoned validator handling](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d624-abandoned-validator-handling)
      + [D.6.2.5 Validator reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward)
    + [D.6.3 Node operator share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share)
