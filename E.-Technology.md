@@ -12,7 +12,7 @@ The main components have distinct roles:
 
 Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d6-network-participants). Governance procedures are covered in the [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
-![The Components of DMD Diamond v4 Blockchain](https://github.com/user-attachments/assets/4f058af6-c592-4960-80d2-89af71bfa9e4)
+![The Components of DMD Diamond v4 Blockchain](https://github.com/user-attachments/assets/0d83e0d9-4253-4c08-b558-a17c432704b2)
 
 *Figure: The node software, system contracts, and application interfaces form the main layers of the DMD architecture.*
 
@@ -60,7 +60,7 @@ The practical benefits are the absence of computational mining, finality without
 
 DMD integrates HBBFT into its node client alongside validator-set management and EVM execution. The active set normally contains 25 validators, with a standard epoch duration of 12 hours, subject to the transition and early-epoch-end rules described in [E.2](#e2-node-selection-through-posdao).
 
-![Leaderless block authority: combining validator contributions](https://github.com/user-attachments/assets/a4a7fdd8-00bc-423b-87e4-bc142958b2ed)
+![Leaderless block authority: combining validator contributions](https://github.com/user-attachments/assets/21535dde-7aa8-45a8-96a0-5a2406d144f8)
 
 *Figure: Validators contribute encrypted transaction batches that are combined and processed under shared rules to construct a block.*
 
@@ -74,7 +74,7 @@ DMD integrates HBBFT into its node client alongside validator-set management and
 
 Agreement, threshold decryption, and threshold signing are separate operations. Each uses the rules and thresholds defined for that operation; they should not be interpreted as requiring a response from every active validator.
 
-![Leaderless block authority: processing validator contributions](https://github.com/user-attachments/assets/bfd94a60-a5a0-4fb6-8c09-eb70ca7d2f4b)
+![Leaderless block authority: processing validator contributions](https://github.com/user-attachments/assets/83b67ffa-b4f8-4393-8da5-836f29b41ca6)
 
 *Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the sender-order shuffling stage is described above.*
 
