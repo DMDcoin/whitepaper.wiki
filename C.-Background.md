@@ -22,7 +22,7 @@ DMD Diamond v2, released in April 2014, addressed the early staking implementati
 
 DMD Diamond v3 moved from hybrid PoW/PoS to a PoS and masternode architecture and refined the reward reduction schedule. This generation expanded the role of node operators, but the project's ambition to support a broader range of applications required a different technical foundation.
 
-DMD Diamond v4 mainnet launched on October 13, 2025. It introduced an EVM-compatible environment based on an adapted OpenEthereum client, replacing the earlier Bitcoin-derived architecture. [HoneyBadgerBFT (HBBFT)](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol) provides cooperative consensus, while [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao) selects the active validator set through stake-based rotation. Together, these mechanisms replace the former masternode model and support the network's approach to transaction finality and protocol-level front-running prevention.
+DMD Diamond v4 mainnet launched on October 13, 2025. It introduced an EVM-compatible environment based on an adapted OpenEthereum client, replacing the earlier Bitcoin-derived architecture. [HoneyBadgerBFT (HBBFT)](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol) provides cooperative consensus, while [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao) selects the active validator set through stake-based rotation. Together, these mechanisms replace the former masternode model and support the network's approach to transaction finality and protocol-level front-running mitigation.
 
 **Evolution of DMD Diamond**
 
