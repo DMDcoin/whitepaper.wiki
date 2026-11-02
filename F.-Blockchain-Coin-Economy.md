@@ -1,104 +1,107 @@
-## F.1 DMD Diamond Blockchain Coin Features
+<a id="f1-dmd-diamond-blockchain-coin-features"></a>
 
-**The functions of the DMDv4 coin include:**
+## F.1 DMD Coin and Its Uses
 
-● On-chain governance;
+DMD is the native coin of the DMD Diamond blockchain. It is used to transfer value, pay network fees, support validator participation, and participate in on-chain governance through the network's staking and voting mechanisms.
 
-● Network security;
+- **Payments and transfers.** Users can hold and transfer DMD using compatible wallets and applications.
+- **Network fees.** DMD pays for transactions, smart contract deployment, and contract execution. Transaction fees flow into the Reinsert Pot to support future epoch rewards.
+- **Staking and network security.** Pool owners commit DMD to validator pools, and coin holders can delegate to those pools. Eligible pools are selected using stake, Bonus Score, and randomness. Pools that meet the reward conditions receive epoch rewards, allocated among owners, delegators, and any configured node operator under the reward rules.
+- **Governance.** Registered validator pool owners vote with weight that includes their own stake and delegated DMD. Delegators participate indirectly through their choice of pool; holding DMD alone does not confer a direct DAO vote.
 
-● Payments;
+Staking rewards depend on pool selection, availability, and the applicable reward conditions. The participant roles and reward allocation rules are described in [D.6 Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d6-network-participants).
 
-● Network fees and deployment of smart contracts;
+<a id="f2-issuance-of-coins"></a>
+<a id="f21-coins-rollout--supply"></a>
 
-● DMD represents a limited and constant-size resource that has reward earning abilities;
+## F.2 Fixed Supply and Genesis Allocation
 
-● Earning rewards for active coin usage as a validator or dPOS staker aimed at protecting the blockchain.
+DMD Diamond v4 has a fixed maximum supply of **4,380,000 DMD**. The supply was created at genesis and allocated for migration and protocol-controlled distribution. Epoch rewards redistribute DMD within this supply rather than minting additional coins beyond the limit.
 
-In addition, DMD is highly distributed, being held by numerous smaller investors rather than concentrated in the hands of a few. Following is the distribution of DMD coins from Block explorer as of June 2024, showing the highly distributed nature of the coins holdings, with less than half of the coins being held by the top 100 people in the network.
+The genesis allocation distinguishes two purposes:
 
-## F.2 Issuance of Coins
+- **Migration allocations.** The Claiming Pot was established for eligible balances recorded in the DMDv3 snapshot. The initial allocation used a 1:1 basis; the amount available to claim is subject to the claiming contract's rules and dilution process.
+- **Reward funding.** The Delta Pot represents the difference between the DMDv3 snapshot issuance and the maximum supply of 4,380,000 DMD. It funds epoch rewards alongside the Reinsert Pot.
 
-Coins issuance for the DMD coins has followed the original plan and continues on the trajectory outlined in the original DMD Diamond Whitepaper. DMD does not issue coins based on an algorithm. Rather, all coins are created with the initiation of the blockchain, and they are allocated to the DMD coin holders on a one-to-one basis. **The total emission of DMD coins is 4,380,000.** 
+Creating the supply at genesis does not mean that every coin was immediately available for use. Coins held in protocol pots are released or redistributed under the relevant contract rules. The fixed maximum supply, balances held in those pots, and coins in circulation describe different aspects of the economy.
 
-### F.2.1 Coins Rollout & Supply
+Earlier DMD versions used block-based issuance schedules. DMD v4 instead funds rewards through epoch allocations from the Delta Pot and Reinsert Pot. Historical per-block rewards and annual issuance estimates should therefore not be read as current v4 reward parameters. The calculation is described in [D.6.2.5 Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward).
 
-DMD Diamond’s emission model was remodelled with the advent of the second iteration of the core software in 2014. It implied ever-decreasing inflation from a step 50% APR progressively to around 1% in the years to come. The premise was based on block numbers as signposts for when to introduce changes to the monetary supply. This made it clear and intuitive when and how much the adjustment would have taken place.
+<a id="f3-network-initiation"></a>
 
-The coin rollout is the cornerstone of DMD’s monetary system, however, changes to the way this new blockchain works and accounts change with DMDv4. As a leaderless consensus, there are no blocks in a classical UTXO sense; transactions are approved as fast as they come, which makes it impossible to follow a model where block numbers happen at a predefined time. The only predefined transaction is that if there is no network traffic for 10 minutes, the blockchain emits a heartbeat transaction.
+The genesis configuration also established the initial network state and consensus configuration. Network initialization and subsequent validator-set transitions are described in [E.3.2.3 Block Validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e323-block-validation).
 
-To stay true to the previously arranged coin emission there will be a new way of calculating daily inflation, and it ties to the way rewards are distributed among delegates and validators from Epoch rewards that are funded by delta pot and reinsert pot and governed by a sophisticated smart contract construct. More details can be found in Solving the Lost Coin Problem section.
+## F.3 Protocol Pots and Fund Flows
 
-DMDv4 release coincides with DMD going through Stage 3 of the emission model as outlined in DMDv3 Whitepaper where issuance of network rewards slow down from 0.5 DMD to 0.157 DMD per block, while annual monetary inflation will fall from 3.5% to 0.96% within the period of approximately 8 years.
+Four protocol pots organize the allocation and redistribution of DMD. These pots serve distinct economic purposes and are separate from validator staking pools.
 
-## F.3 Network Initiation 
+| Pot | Purpose | Sources of funds | Use of funds |
+| --- | --- | --- | --- |
+| **Claiming Pot** | Holds DMD allocated for migration from the DMDv3 snapshot. | The migration allocation established at genesis. | Eligible claims transfer DMD to claimants. Amounts released through the dilution process are split equally between the Reinsert Pot and Governance Pot. |
+| **Delta Pot** | Provides the initial reserve for epoch rewards. | The difference between DMDv3 snapshot issuance and the maximum DMD supply. | Funds epoch rewards under the protocol's allocation rules. |
+| **Reinsert Pot** | Returns defined categories of DMD to reward funding. | Transaction fees, 50% of allocations released through claiming dilution, and 50% of transferred abandoned validator stakes. | Funds epoch rewards alongside the Delta Pot. |
+| **Governance Pot** | Funds initiatives and development approved through the DAO. | A DAO-configurable share of epoch rewards, 50% of allocations released through claiming dilution, and 50% of transferred abandoned validator stakes. | Funds approved DAO proposals under the governance rules. |
 
-At the release of DMDv4, all smart contracts are initiated in the genesis block, together with information about bootstrapping validators. In order to start the network, a predefined number of nodes must be selected to provide service for the duration of the initial staking Epoch. That process requires a high degree of coordination, therefore the core team serves as the technical enablers of this blockchain and will host a trusted set of DMD Diamond Foundation nodes to launch the network.
+The reward allocation process is described in [F.4](#f4-epoch-rewards-and-governance-funding). Claiming dilution and abandoned-validator transfers are explained in [F.5](#f5-migration-and-unclaimed-allocations) and [F.6](#f6-abandoned-validator-stakes).
 
-There is no monetary advantage for initiating validators, as their pools are empty while the reward itself is lowered.
+## F.4 Epoch Rewards and Governance Funding
 
-Registration to join the new network can take place during the initial Epoch, with full registration taking an effect at the next staking [Epochs](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary). 
+Epoch rewards are funded by the Delta Pot and Reinsert Pot. The contract calculates the allocation using their balances, the epoch duration, the reference validator count, and the number of validators that satisfy the reward conditions. A configurable share of the resulting allocation goes to the Governance Pot; eligible active pools receive the validator portion.
 
-## F.4 Migration from DMDv3 to DMDv4 
+Under the reward parameters described in this Whitepaper, each pot uses a payout divisor of 6,000, the reference validator count is 25, and the standard epoch duration is 12 hours. Shorter epochs reduce the allocation proportionally; longer epochs do not increase it beyond the full-epoch amount. If fewer validators qualify for rewards, their per-pool allocations are not increased to absorb the missing shares. The detailed calculation and eligibility conditions are provided in [D.6.2.5 Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward).
 
-### F.4.1 DMDv3 coins to DMDv4 coins claiming
+Within an eligible pool, 20% of its allocated reward forms the upfront owner portion, including any configured node operator payment. The remaining 80% is distributed proportionally to stake, including the owner's stake and delegations. These percentages apply after the Governance Pot allocation. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward) for the pool reward breakdown.
 
-[Link to the guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-coins-User-Guide)
+Reward amounts change as pot balances, epoch duration, and participation change. Transaction fees and protocol-defined redistribution replenish reward funding within the fixed supply. The mechanism does not set a fixed annual return for validators or delegators.
 
-When you transition to DMDv4, you will also be able to stake DMD on validator nodes for the purpose of earning coins for validation, as well as for voting on proposals in the [DAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) that will govern the DMD chain. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins.
+<a id="f6-use-of-funds"></a>
 
-### F.4.2 Claiming roadmap
+**Governance funding and use.** The Governance Pot receives a DAO-configurable share of epoch rewards, together with its share of claiming dilution and abandoned validator stakes. The reward share is initialized at 10%; subsequent changes follow DAO governance. Funds support approved proposals, which may include protocol development, maintenance, ecosystem tools, or other initiatives permitted by the governance rules. Validator pool owners exercise voting rights with weight that includes delegated stake; delegators participate indirectly through their choice of pool. See [G. Decentralized Autonomous Organization](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
-You can voluntarily claim DMDv4 coins airdrop for DMDv4 coins in a 1:1 with your DMDv3 snapshot coin balance. However, timing is important not to reduce the amount of airdrops you could claim for v4 coins, even though you still have access to all your DMDv3 coins. You can choose to hold your DMDv3 coins and not take part in DMDv4 coin's airdrop claiming.
+<a id="f4-migration-from-dmdv3-to-dmdv4"></a>
+<a id="f5-solving-the-lost-coins-problem-previously-treasure-digging"></a>
 
-Below is the official claiming roadmap to note:
+## F.5 Migration and Unclaimed Allocations
 
-* 0–3 months: Your whole 100% DMDv3 snapshot coin balances are claimable on DMDv4 coin airdrop for v4 coins. 
+DMDv4 migration allocations are based on eligible balances recorded in the DMDv3 snapshot. Each initial allocation corresponds to the recorded balance on a 1:1 basis. The amount still available to claim depends on whether the allocation has already been claimed and which dilution stages have been executed.
 
-* 3–6 months: 75% of your DMDv3 snapshot coin balances are claimable on v4 airdrop for v4 coins. 
+<a id="f41-dmdv3-coins-to-dmdv4-coins-claiming"></a>
 
-* 6 months–5 years: 50% of your DMDv3 snapshot coin balances are claimable on v4 airdrop for v4 coins. 
+### F.5.1 Claiming DMDv4 Allocations
 
-* After 5 years: No DMDv4 airdrops can be claimed for v4 coins using your DMDv3 snapshot coin balances. 
+Claiming requires proof of control of the eligible DMDv3 address and specifies the DMDv4 address that will receive the allocation. A successful claim transfers the available DMDv4 amount and consumes that address's entitlement. The process does not transfer or burn the corresponding DMDv3 coins; balances on the legacy chain remain separate from the DMDv4 allocation.
 
-The dilution of claimable coins does not happen automatically, but it is permissionless.
-This means everyone can do the dilute transaction, once enough time passed, by sending a 0 amount transaction with the function selector to the network (Hex Data Field). The transaction will fail, if the event did already happen, or not enough time passed by.
+The [Claiming v4 Coins User Guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide) describes the user workflow. Use the [claiming application](https://claiming.bit.diamonds/) to review the available allocation and follow that workflow.
 
-- dilute1:  0x5b33bef3 (after 3 months)
-- dilute2:  0x9365fe0b (after 6 months
-- dilute3:  0x4e2ac9bf (after 5 years)
+<a id="f42-claiming-roadmap"></a>
+<a id="f51-coins-recovery-schedule"></a>
 
-The known addresses of the claiming contract:
-- Mainnet: 0xf3bf614C0EA1D14D998BcDb49Ad1F8f57332Bb42
-- Testnet: 0xCB9605E908679e7596cd67632CaffC980b5Bf895
+### F.5.2 Dilution Stages and Redistribution
 
-Kindly note: Despite your claimable airdrops for v4 coins only reduced with time if claimed lately, you always have your full balance of your DMDv3 coins with you!
+Unclaimed allocations are subject to three sequential dilution stages. The published schedule uses milestones of three months, six months, and five years. The exact eligibility times are the immutable timestamps configured in the deployed claiming contract, rather than dates derived from publication of this Whitepaper.
 
-## F.5 Solving the Lost Coins Problem (Previously Treasure Digging)
+| Stage | Scheduled milestone | Claimable share of an original, still-unclaimed allocation after execution | Funds redistributed by the operation |
+| --- | --- | --- | --- |
+| Before dilution | Before the first stage is executed | 100% | None. |
+| First dilution | Three-month milestone | 75% | One quarter of the remaining Claiming Pot balance. |
+| Second dilution | Six-month milestone, after the first stage | 50% | One third of the Claiming Pot balance remaining at that stage. |
+| Final dilution | Five-year milestone, after the second stage | 0% | The remaining Claiming Pot balance. |
 
-All coins are created at the genesis block and put in different pools for distribution over time through the blockchain rules of DMD. DMDv4 has four pots:
+The second stage reduces an unclaimed entitlement from 75% to 50% of its original amount. This is why it redistributes one third of the then-remaining pot balance, rather than another quarter of that balance. Amounts already claimed are not affected by later dilution stages.
 
-● **Claiming pot**: The Claiming pot starts as the total amount of coins that should be held by coin holders and are already allocated to the coin holders in DMDv3. At the initiation of the chain, coins are sent directly to their owners as soon as they run the claiming dApp tool to prove ownership of the old DMDv3 address and link it to their new DMDv4 address. The remaining claiming pot is a 1-to-1 representation of all coins that are waiting to be claimed by the DMDv3 coin holders.
+Dilution is permissionless but requires a transaction: reaching a timestamp makes the corresponding operation eligible; it does not execute the operation automatically. The contract enforces the order of stages and prevents a stage from executing twice. Claimable amounts follow the stages actually executed. After the final stage is executed, no allocation remains available to claim.
 
-● **Delta pot**: The delta is the coins that would have been generated between the current issuance at DMDv3 snapshot and the maximum total coins of 4.38 million DMD. The delta pot is one of the sources for epoch rewards (the other one is the reinsert pot).
+Each dilution operation splits the transferred funds equally between the **Reinsert Pot** and **Governance Pot**. The former supports future epoch rewards, while the latter funds approved DAO proposals. The [claiming contract implementation](https://github.com/DMDcoin/diamond-contracts-claiming/blob/main/contracts/ClaimContract.sol) defines the stage checks and allocation factors.
 
-● **Reinsert pot**: Coins are recovered to the Reinsert pot under 3 circumstances: when people do not claim their DMDv4 coins, when validators are inactive for 10 years and when any transaction is performed (as service/transaction fees). The reinsert pot is funded with 50% of the coins that are abandoned by being staked on an inactive validator node. Validator nodes are closed if they are not active for 10 years, so if someone stakes their coins on a validator node that has not been active for 9 years, their stake will be reclaimed 1 year later — but it should be obvious that someone should not stake coins on an inactive validator. Transaction fees also go into reinsert pot, which means they help to secure the blockchain in future years instead of instant to be added towards the actual validator reward.
+## F.6 Abandoned Validator Stakes
 
-● **Governance pot**: The Governance pot is managed by the DAO. The governance pot is funded by 10% of epoch rewards (adaptable value can be increased by DAO decisions) and by a part of the late/never claimed coins (50% towards governance pot and 50% towards reinsert pot). Moreover, the governance pot is funded with 50% of the coins that are abandoned by being staked on an inactive validator node (validator nodes are closed if they are not active for 10 years).
+A validator pool is treated as abandoned when **10 years have elapsed since its last recorded availability**, as determined by the contract's abandonment rules. This criterion is independent of when the validator was last selected for the active set. Remaining available without being selected does not, by itself, make a pool abandoned.
 
-The block rewards that are allocated from the Delta and Reinsert pools are related to the amount of funds in those pools. As the size of the pool reduces, the amount of DMD per transaction will also reduce. Depending on the value of the coins at the time, this may or may not represent a real change in the reward value for the validators.
+The abandonment mechanism covers both the owner's stake and delegated DMD held in the pool. When the abandoned funds are transferred:
 
-### F.5.1 Coins Recovery Schedule
+- **50% goes to the Reinsert Pot**, supporting future epoch rewards.
+- **50% goes to the Governance Pot**, supporting approved DAO proposals.
 
-● If a DMDv3 holder does not claim their coins within 3 months of the DMDv4 mainnet release, 25% of the coins are recovered and split between the Reinsert and DAO pools. As of the publication of this White Paper, DMDv3 holders can claim their coins, so in fact, they have 6 months from the date of release of the White Paper to claim DMDv4.
+Once a pool has been marked as abandoned under this process, staking and withdrawals are unavailable. The Diamond UI provides an action to trigger the transfer and identifies pools already processed. The operational rules are described in [D.6.2.4 Abandoned Validator Handling](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d624-abandoned-validator-handling).
 
-● If the DMDv3 holder does not claim their coins within 6 months of the release of DMDv4, another 25% of the coins are recovered.
-
-● If the DMDv3 holder does not claim their coins in 5 years, all coins are recovered, and they lose their rights to claim DMDv4. This could happen intentionally if they decide to stay with DMDv3 or if they are simply inactive.
-
-● If a validator candidate is inactive for 10 years, the staked coins for the validator nodes are recovered into the pools. Also, any delegated staked coins for that inactive validator are returned to the pool.
-
-These mechanisms are sustainable over the long term to remove the problem of missing coins, and also to continuously fund the DAO and the Reinsert pool.
-
-## F.6 Use of Funds
-
-During the coin rollout, 10% of epoch rewards go to the DAO government pot before leftover of epoch reward is split between active validators. In addition, the DAO is funded by 50% of the unclaimed coins in the transition from v3 to v4. The DAO funds will be used to promote the DMD project, as voted on by the community members. Funds can be used for chain upgrade developments, marketing, or any other activity that the coin holders choose to fund based on proposals to the Governance DAO.
+Claiming dilution and abandoned-validator handling apply to specific contract-held allocations and stakes. They do not recover DMD from arbitrary wallets whose private keys have been lost, and inactivity of an ordinary wallet does not itself trigger these mechanisms.
