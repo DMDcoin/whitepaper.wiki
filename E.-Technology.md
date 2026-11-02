@@ -1,115 +1,109 @@
-## E.1 **The Components of DMD Diamond v4 Blockchain**
+## E.1 The Components of DMD Diamond v4 Blockchain
 
-The DMDv4 is based on an Open Ethereum node client software with EVM abilities customized by the DMD team. The team has added the ability to support the implementation of the [Honey Badger Byzantine Fault Tolerant consensus protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) combined with the implementation of a [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary), a dPOS-like mechanic to choose the active validator nodes that create a higher level of decentralization than fixed consensus node protocols. The repository for DMD can be found on GitHub.
+DMD Diamond v4 combines an EVM-compatible execution environment, HoneyBadgerBFT (HBBFT) consensus, POSDAO-based validator selection, and on-chain governance. The [DMD client](https://github.com/DMDcoin/Diamond) is derived from OpenEthereum and adapted to support these mechanisms.
 
-Diamond DMDv4 uses the latest suite of proven technologies, allowing for fast transaction times, full smart contract support, and on-chain governance. In this version of DMD, coin holders can take part in the governance and staking mechanisms without running a full node as described in the Network Participants section.
+The main components have distinct roles:
 
-**The components of the DMD blockchain include**:
+- **DMD node client.** The client maintains a synchronized copy of the blockchain, communicates with peers, and verifies blocks and transactions under the network's protocol rules. Nodes in the active validator set also participate in cooperative block creation.
+- **Ethereum Virtual Machine (EVM).** The EVM executes smart contracts and updates blockchain state. Developers can use Solidity and familiar Ethereum development tools, subject to the EVM features supported by the DMD client.
+- **Staking and validator-selection contracts.** DMD's POSDAO-based system manages validator pools and delegation, selects the active validator set, and supports epoch reward allocation. Validator selection combines stake, Bonus Score, and randomness, as described in [E.2](#e2-node-selection-through-posdao).
+- **HoneyBadgerBFT consensus.** Active validators agree on a shared set of contributions and construct the same block under common protocol rules. HBBFT provides the agreement mechanism; the client and execution environment apply the transaction and state-transition rules.
+- **DAO governance contracts.** The DAO supports proposals, voting, and approved changes to network parameters and upgradeable contracts. Validator pool owners vote with weight that includes their own stake and delegated DMD. Delegators participate indirectly through their choice of pool.
 
-● **Ethereum Virtual Machine (EVM)** based on Open Ethereum is responsible for executing the smart contracts.
+Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d6-network-participants). Governance procedures are covered in the [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
-● A smart contract language code used by programmers is used to create smart contracts. DMDv4 is a Turing-complete solution that allows the development of any kind of dApp that can be supported on the blockchain. The DMDv4 supports Solidity and the other languages that are supported by the Ethereum blockchain.
+![The Components of DMD Diamond v4 Blockchain](https://github.com/user-attachments/assets/4f058af6-c592-4960-80d2-89af71bfa9e4)
 
-● Node selection, in this case, is based on POSDAO for the selection of nodes for validation in HBBFT. The core code is a set of smart contracts that determines the default functionality of the DMDv4 blockchain. The POSDAO is what makes the blockchain work true decentral by random rotation of power, staking upon different validators and distributing rewards between the active participants, both stakers and validators.
-
-● When the [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) structure is implemented, POSDAO supports it via providing the voters’ weight (total staked coins on a validator candidate) which allows the coin holders to vote for (and potentially have automated implementation of) changes such as block gas limit and minimum gas fees and similar changes in the network.
-
-● The consensus mechanism, in this case, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol, determines the transaction validation rules. HBBFT is used in combination with a POSDAO election of nodes for distributed and secure transaction validation.
+*Figure: The node software, system contracts, and application interfaces form the main layers of the DMD architecture.*
 
 ## E.2 Node Selection Through POSDAO
 
-[The Proof-of-Stake Decentralized Autonomous Organization (POSDAO)](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) algorithm is designed to create a decentralized consensus for public blockchains, based on a voting mechanism to elect the active nodes (validators) that participate in block creation. POSDAO provides a leaderless structure that incentivizes validators to act in the best interests of the network. The following picture shows the leaderless block authoring architecture, with POSDAO selecting the validators, and then the validators approving the transactions and receiving the Epoch rewards. 
+DMD uses a POSDAO-based staking and selection mechanism to determine which eligible validator pools participate in each epoch. POSDAO manages participation in the active set, while HBBFT enables the selected validators to create blocks cooperatively. Delegation contributes stake to a pool; it does not constitute a direct vote that guarantees the pool's selection.
 
-![Node Selection through POSDAO updated](https://github.com/user-attachments/assets/38d9546b-7792-4909-9fb5-5aa7649e8811)
+The active set normally contains 25 validators, and the standard epoch duration is 12 hours. These are parameters of the DMD implementation, rather than inherent limits of HBBFT. Network conditions can trigger an early epoch end, and the active set can be adjusted under the network's security rules. See [Early Epoch End](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end).
 
-DMD uses HBBFT as a cooperative consensus algorithm to overcome the issues of slow transaction time and limitations of competitive consensus protocols, but HBBFT requires a low maximum of 25 validator nodes (in the DMD implementation) to take advantage of these improvements. However, the permanent distribution of power in a network of 25 static nodes is not adequate. To solve this, DMD uses a POSDAO implementation in order to select the nodes that will act as active validators every Epoch that runs 12 hours. By electing a new subset from the candidate nodes every Epoch, POSDAO allows for the distribution over any number of validator candidates, both maintaining the speed of the network and creating a fairly distributed mechanism of securing the system and earning rewards. Note that chances of being selected are increased for nodes that are most trusted, represented by the number of coins staked on top of them.
+Selection combines three factors:
 
-In DMD, a cap of 438 validator candidates possible because of the scarcity of the DMD coins. These caps contribute to the fairness and the speed of the network. Based on the current network activity, Diamond DMD expects approximately 50 – 75 active validator сandidates competing for the active Epoch set. A maximum staking ceiling of 50,000 DMD ensures that there is no possibility to buy one’s way in or collude to become more powerful than other validators on the network. The maximum staking amount also makes sure that even candidates with a minimum stake of 10,000 DMD have a chance to get into the active set and POSDAO dPOS stakers can increase that chance by supporting smaller candidates via staking on them.
+- **Stake:** the DMD committed by the pool owner and delegators contributes to the pool's selection weight.
+- **Bonus Score:** the pool's score reflects availability and participation in required network processes, as described in the [Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
+- **Randomness:** random selection determines the active set using the applicable weights and eligibility rules.
 
-POSDAO is a highly secure mechanism with protections against breaches, outlined in detail in the POSDAO whitepaper. Participants stake coins to protect the network via electing reliable and stable nodes to take part in the active HBBFT consensus Epoch. Staking tokens allows the participants to earn rewards and take part in on-chain governance.
+These factors work together. A candidate's selection probability is not determined by stake alone, and eligibility does not guarantee selection in a particular epoch. The preparation of the next validator set includes threshold key generation before the new set becomes active; see [Key Generation Process](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-key-generation-process-for-dmd-validators).
+
+A validator pool requires a minimum owner stake of 10,000 DMD. The 50,000 DMD pool staking cap limits new stake deposits; accrued rewards can raise the pool balance above that amount. Delegation can increase a pool's selection weight within the applicable staking limits. The cap limits stake accepted by an individual pool, but does not by itself guarantee that influence cannot be concentrated across multiple pools.
+
+Dividing the maximum supply of 4,380,000 DMD by the minimum owner stake of 10,000 DMD gives a theoretical upper bound of 438 validator pools. This is not a limit on non-validating full nodes or a measure of the current candidate set. The earlier estimate of 50–75 candidates was a planning projection, not a protocol parameter or a current network count.
+
+Once selected, active validators participate in HBBFT consensus. Pools that meet the reward conditions receive epoch rewards, which are allocated among the pool owner, delegators, and any configured node operator according to the reward rules. Selection and reward allocation are separate mechanisms: stake, Bonus Score, and randomness determine selection, while the stake-based portion of a pool's reward is distributed in proportion to stake. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward) and [Node Operator Share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share).
+
+![Node selection through POSDAO](https://github.com/user-attachments/assets/38d9546b-7792-4909-9fb5-5aa7649e8811)
+
+*Figure: Overview of staking, validator selection, cooperative block creation, and epoch reward allocation. Selection combines stake, Bonus Score, and randomness; the parameter qualifications and reward allocation rules are explained in the accompanying text and linked sections.*
 
 ## E.3 Consensus Mechanism
 
-![Cooperative consensus vs  competitive consensus dark](https://github.com/user-attachments/assets/e43a9f21-c1f0-4e80-a644-9326a534ff08)
+DMD Diamond separates validator selection from block consensus. POSDAO-based contracts determine the active validator set; HoneyBadgerBFT (HBBFT) enables that set to agree on contributions and construct blocks cooperatively. This section explains the consensus model, its security assumptions, and its integration into the DMD client.
 
 ### E.3.1 Lightweight Consensus Mechanism
 
-The move from [Proof-of-Work](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) to a lightweight consensus mechanism is an essential improvement in blockchains and is being undertaken in the Ethereum network as well as in newer blockchains. Proof-of-Work is reliable but it has proven inappropriate for the long-term health of blockchains for three reasons: 
+DMD uses staking and cooperative consensus without computational mining. This avoids the mining competition and associated energy expenditure of Proof-of-Work. Validators instead perform the computation and communication required to process transactions and reach agreement.
 
-● high carbon footprint; 
+In Nakamoto-style Proof-of-Work, competing blocks can temporarily form different branches, and additional confirmations increase confidence that a transaction will remain in the accepted chain. HBBFT reaches agreement among validators before a block is finalized, providing a different finality model under its fault-tolerance assumptions.
 
-● potentially limited throughput; 
+Proof-of-Stake describes how economic stake supports participation and security; it does not, by itself, prescribe whether block production is leader-based or cooperative. DMD combines stake-based validator selection with HBBFT cooperative block creation. Rotating the active set allows eligible pools to participate across epochs, while consensus operates among the validators selected for the current epoch.
 
-● and high transaction costs.
-
-Staying profitable in the PoW mining world means rapid hardware upgrades, increasing waste, and environmental damage. Blockchains developed today no longer consider PoW to be a viable solution. Proof-of-Work blockchains are notorious for their wasteful and unsustainable energy consumption. For further reading see Bitcoin’s Growing Energy Problem and Decarbonizing Bitcoin Another disadvantage of PoW protocols, such as Nakamoto consensus, is that they do not produce block finality. In other words, blocks may be mined at the same time by several miners, resulting in a temporary dual-chain state. This can result in long waits before a transaction is verified, high and static block times, and transactions can be removed altogether if they only exist on the short chain. As a result, these blockchains are notorious for the high incidence of forking due to this competitive consensus algorithm.
-
-DMDv4 prevents forking by completely eliminating this problem by utilizing a cooperative consensus which allows dynamic extreme low block times if there is a demand on the network and long times without blocks if there is no demand. Instant transaction finality is a particularly critical feature for high-value financial systems, such as exchanges and other DeFi applications. For developers of any type of finance application, this feature makes DMDv4 superior to other blockchains.
-
-In Proof-of-Stake, anyone in the network can participate in the network security and governance, and PoS is being used in more recent blockchains, but PoS is still a competitive algorithm and it doesn’t guarantee the performance that the Diamond DMD team was seeking. Therefore, DMDv4 uses [the Honey Badger BFT protocol](https://github.com/DMDcoin/whitepaper/wiki/L.-Glossary) which achieves consensus without competition, sharing rewards among validators, again making this a more distributed and democratized network. The combination of HBBFT with the validator selection mentioned above is the key to achieving high performance and highly distributed governance without any trade-offs or compromises.
+The practical benefits are the absence of computational mining, finality without waiting for competing branches to resolve, and block production that responds to transaction demand. Performance still depends on network communication, validator resources, and transaction execution costs.
 
 ### E.3.2 Honey Badger BFT Protocol
 
-DMDv4 includes the adoption of the best-proven consensus algorithms to date, the Honey Badger Byzantine Fault Tolerant (HBBFT) protocol. DMD Diamond v4 is implementing the HBBFT protocol for faster throughput, higher security, dynamic block times, robustness, and elimination of orphan blocks and forking potential. HBBFT allows nodes in a distributed environment to use an asynchronous methodology to reach consensus on transactions. As stated in the Honey Badger BFT whitepaper “In fact, Bitcoin provides terrible performance by distributed systems standards: a transaction takes on average 10 minutes to be committed, and the system as a whole achieves throughput on the order of 10 transactions per second. … the demand for robustness is often closely related to the demand for decentralization— since decentralization would typically require the participation of a large number of diverse participants in a wide-area network.”
+[HoneyBadgerBFT](https://eprint.iacr.org/2016/199) is an asynchronous Byzantine fault-tolerant consensus protocol. It allows participating validators to agree without assuming a fixed upper bound on message-delivery time. Its guarantees depend on the fault bound, the required cryptographic assumptions, and eventual delivery of messages between honest participants.
 
-With Honey Badger BFT, block finality is immediate, and transactions can be confirmed within seconds. No mining is necessary to run HBBFT, and the protocol requires a small pool of validators. DMDv4 uses a subset of 25 active validators that are selected from the pool of all valid validator candidates every 12 hours (Epoch). The +1 validator threshold encryption (this means a stable over two-thirds majority of the active validator set is needed (to wait on the last contributing (slowest) node is not required) allows for very fast validation and low transaction fees. Rotating the validators as described in the Node Selection through POSDAO section ensures that there is no centralization and that many full nodes in the network have the opportunity to serve as validators.
+DMD integrates HBBFT into its node client alongside validator-set management and EVM execution. The active set normally contains 25 validators, with a standard epoch duration of 12 hours, subject to the transition and early-epoch-end rules described in [E.2](#e2-node-selection-through-posdao).
 
-**The HBBFT Main Features:**
+![Leaderless block authority: combining validator contributions](https://github.com/user-attachments/assets/a4a7fdd8-00bc-423b-87e4-bc142958b2ed)
 
-● Asynchronous, which is appropriate for a wide-scale global network.
+*Figure: Validators contribute encrypted transaction batches that are combined and processed under shared rules to construct a block.*
 
-● Leaderless, meaning that no one node has to declare a transaction. Instead, the validating nodes each propose a fraction of the transactions, and all nodes author the transactions simultaneously and share the block rewards.
+**Cooperative block creation proceeds through the following stages:**
 
-● Instant finality, based on the asynchronous nature and the assumption that validator nodes have reliable and secure direct connections.
+1. **Transaction propagation.** Users broadcast transactions to the network. Transactions are visible in the public mempool before validators assemble their contributions.
+2. **Encrypted contributions.** Validators prepare transaction batches and threshold-encrypt their contributions before sharing them in the consensus process.
+3. **Agreement and decryption.** Validators agree on the set of encrypted contributions. The agreed contributions are then decrypted using the required decryption shares.
+4. **Common transaction processing.** Validators apply the same rules to process the agreed contributions. DMD's random shuffling determines the final sender order, while transaction processing follows the shared protocol rules.
+5. **Block construction and certification.** Validators execute the ordered transactions, construct the same block, and contribute to its threshold signature. Nodes verify the resulting block and its consensus seal.
 
-● Censorship-resistant based on the consensus of all validators.
+Agreement, threshold decryption, and threshold signing are separate operations. Each uses the rules and thresholds defined for that operation; they should not be interpreted as requiring a response from every active validator.
 
-● Random number generation built-in. Because some of the functionality of the consensus mechanism for the validation requires random number generation, the HBBFT includes an easy way to generate random numbers, making the chain particularly useful for applications that require random numbers.
+![Leaderless block authority: processing validator contributions](https://github.com/user-attachments/assets/bfd94a60-a5a0-4fb6-8c09-eb70ca7d2f4b)
 
-● No empty blocks are produced. HBBFT approves blocks as quickly or slowly as needed for the blockchain. In the DMDv4 implementation, we will include a heartbeat if there is a long period (10 minutes) with no block production on the chain, but it will be a very small transaction so as not to impact the size of the blockchain.
+*Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the sender-order shuffling stage is described above.*
 
-### E.3.2.1 HBBFT Features to Guard Against Attacks
+DMD combines this process with protocol randomness for sender-order shuffling and validator selection. See [the transaction-ordering overview in D.2.1](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-mev-and-front-running-prevention).
 
-Even when there is heavy traffic, messages can be delivered asynchronously, so information is not lost. Even if a malicious actor is trying to overload the network, or a particular dApp is experiencing a spike for some reason, the network will continue to function, delivering messages as it can. Validators must reach an agreement on transactions while they are encrypted so that no validator can censor particular messages. The contents of the transaction are decrypted only after consensus is confirmed, preventing malicious nodes from selectively approving messages, because the validators can’t know what is in a transaction before they approve it. Malicious nodes can be identified and are reported through a fault log. Networks can then decide the best methods to remove them.
+#### E.3.2.1 HBBFT Features to Guard Against Attacks
 
-### E.3.2.2 Instant Block Finality
+HBBFT is designed to tolerate Byzantine participants: validators that fail or behave maliciously. In the standard model, the number of faulty participants must remain below one third of the participating set. Asynchrony allows the protocol to accommodate variable message delays without relying on a fixed delivery deadline; it does not imply unlimited processing capacity or progress during permanent loss of communication. See the [HBBFT implementation documentation](https://docs.rs/hbbft/latest/hbbft/) for the underlying model.
 
-The HBBFT protocol provides instant block finality. A block is only produced after the transactions have been finalized by the validating nodes in the network. If a block is signed by the validators, it is finalized, even if it is the latest block. This prevents transitory forking and creates an immutable, immediate ledger of transactions.
+Transactions are visible in the public mempool. Validators’ contributions are threshold-encrypted before being shared and decrypted after agreement on the contribution set. The final sender order is determined by random shuffling under shared protocol rules. Together, these mechanisms limit discretionary transaction ordering and prevent transaction fees alone from guaranteeing priority in the final order.
 
-### E.3.2.3 Block validation
+Availability monitoring and participation requirements complement consensus. DMD's network security mechanisms track connectivity and required validator actions, affect Bonus Score, and can trigger validator-set changes or an early epoch end. These mechanisms are described in the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System). They are distinct from the cryptographic guarantees of HBBFT itself.
 
-HBBFT relies on the following assumptions: 
+#### E.3.2.2 Instant Block Finality
 
-● A secure connection between every agent performing a transaction.
+Validators construct blocks cooperatively under shared protocol rules. Once finalized by consensus, a block is treated as irreversible under the protocol's fault-tolerance assumptions. Cooperative block creation avoids competing block proposals and the orphan blocks that can result from them.
 
-● Trusted nodes as reference points, so that agents can always refer to trusted validators and full nodes as reference points.
+A node verifies the block's consensus seal and validity under the applicable protocol rules. Finalized blocks do not require additional confirmations to resolve competing branches. Instant finality describes the status of a finalized block; it does not mean that every submitted transaction is included immediately. Inclusion still depends on propagation, available capacity, transaction validity, and completion of consensus.
 
-● Agreement of 2/3 of the nodes for consensus, rather than 51%.
+#### E.3.2.3 Block Validation
 
-● Unbounded buffers for nodes.
+**Consensus assumptions and verification.** The protocol relies on authenticated validator messages, the required cryptographic assumptions, the Byzantine fault bound, and eventual message delivery between honest participants. The participating validators are identified by the active-set rules. Nodes verify blocks using the applicable validator-set public key and the client's block and transaction rules, rather than accepting a block solely because it came from a trusted peer.
 
-● Approval of transactions does not have to follow a strict synchronous timing, as long as the consensus threshold is reached.
+**Validator-set transitions.** Before a new set becomes active, its validators participate in distributed threshold key generation. The transition is coordinated through system contracts and key-generation messages submitted as transactions. The contracts coordinate the process; private key shares remain with the participating validators. See [Key Generation Process](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-key-generation-process-for-dmd-validators).
 
-● Triggers for the consensus finding process are set with the blockchain implementation.
+**Protocol randomness.** DMD uses protocol randomness in validator selection and sender-order shuffling. These are distinct uses: selection determines who participates in consensus, while shuffling determines the order of senders during block processing. Applications that use network randomness must account for when the random value becomes available and how their own inputs are committed.
 
-Implementation of HBBFT requires a small number of validator nodes with persistent and reliable secure connections between them. DMDv4 uses 25 validator nodes in an active set, which rotate every 12 hours (Epoch). More details about validators can be found in the Node Selection through POSDAO section.
+**Networking and resources.** Active validators exchange consensus messages with one another. Reliable connectivity, adequate processing capacity, and sufficient memory support timely operation. Asynchronous consensus does not remove these operational requirements.
 
-**Triggers that are set in DMDv4 for block validation are:**
+**Block timing.** DMD is designed to produce blocks in response to transaction demand. The described one-second minimum interval is a block-production timing parameter, not a guarantee of one-second transaction confirmation. Under load or delayed communication, block completion can take longer. The heartbeat mechanism is intended to trigger block production after approximately 10 minutes without a block during normal operation; this is not an unconditional upper bound during network disruption.
 
-● **Block agreement process**: HBBFT consensus is based on a list of transactions proposed by the acting validators. The validators collaboratively sign the block using threshold signatures.
-
-● **RNG (Random Number) Generation**: HBBFT includes a mechanism for choosing the validators using a secure random selection mechanism. This ensures that validators are selected from the validator candidate pool in a fair and secure manner. A nice side effect such RNG numbers can be used by other blockchain applications that need true randomness without the need to have an own RNG engine.
-
-● **Block validation**: Blocks sealed with a threshold signature need to be accepted, so the current validator set needs to match the threshold signature with the validator set master key.
-
-● **Block creation**: New blocks are created as soon as the transactions for the previous block are initiated, even if the full block was not approved yet by all validators. This asynchronous immediate block creation mechanism translates into faster transaction times.
-
-● **Governance contract interaction**: OpenEthereum uses POSDAO to change the validator set between Epochs, and reports malicious validator behavior if detected.
-
-● **Validator set changes/key generation**: For the transition of the validator set, threshold keys are generated on-chain for the new validators through a smart contract.
-
-● **Networking**: HBBFT requires direct contact between all validators in the active validator set.
-
-● **Network startup**: Items must be added to the chain specification so they are included in the genesis block. This includes compiled governance contracts and the public master key. In addition, corresponding key shares must be distributed to initial network validators (this may be accomplished outside of the network) prior to network start.
-
-The one-second minimum block time is in fact a one second waiting time after a block is finished before starting the creation of another block to minimize the delay between the broadcast of a transaction and inclusion in the chain. When there is a heavy network load, it’s possible that the block could take longer than 1 second, so there is no guarantee of immediate processing of the block. In other words, the minimum threshold for starting a block is 1 second. The maximum is 10 minutes because the chain creates a heartbeat block if there are no transactions for 10 minutes.
+**Network initialization.** The chain specification and genesis configuration establish the initial state, including system contracts and the initial consensus configuration. Subsequent validator changes follow the network's epoch-transition and key-generation rules.
