@@ -10,7 +10,7 @@ The main components have distinct roles:
 - **HoneyBadgerBFT consensus.** Active validators agree on a shared set of contributions and construct the same block under common protocol rules. HBBFT provides the agreement mechanism; the client and execution environment apply the transaction and state-transition rules.
 - **DAO governance contracts.** The DAO supports proposals, voting, and approved changes to network parameters and upgradeable contracts. Validator pool owners vote with weight that includes their own stake and delegated DMD. Delegators participate indirectly through their choice of pool.
 
-Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d6-network-participants). Governance procedures are covered in the [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
+Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants). Governance procedures are covered in the [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
 
 ![The Components of DMD Diamond v4 Blockchain](https://github.com/user-attachments/assets/0d83e0d9-4253-4c08-b558-a17c432704b2)
 
@@ -34,7 +34,7 @@ A validator pool requires a minimum owner stake of 10,000 DMD. The 50,000 DMD po
 
 Dividing the maximum supply of 4,380,000 DMD by the minimum owner stake of 10,000 DMD gives a theoretical upper bound of 438 validator pools. This is not a limit on non-validating full nodes or a measure of the current candidate set. The earlier estimate of 50–75 candidates was a planning projection, not a protocol parameter or a current network count.
 
-Once selected, active validators participate in HBBFT consensus. Pools that meet the reward conditions receive epoch rewards, which are allocated among the pool owner, delegators, and any configured node operator according to the reward rules. Selection and reward allocation are separate mechanisms: stake, Bonus Score, and randomness determine selection, while the stake-based portion of a pool's reward is distributed in proportion to stake. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d625-validator-reward) and [Node Operator Share](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d63-node-operator-share).
+Once selected, active validators participate in HBBFT consensus. Pools that meet the reward conditions receive epoch rewards, which are allocated among the pool owner, delegators, and any configured node operator according to the reward rules. Selection and reward allocation are separate mechanisms: stake, Bonus Score, and randomness determine selection, while the stake-based portion of a pool's reward is distributed in proportion to stake. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) and [Node Operator Share](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d63-node-operator-share).
 
 ![Node selection through POSDAO](https://github.com/user-attachments/assets/38d9546b-7792-4909-9fb5-5aa7649e8811)
 
@@ -78,7 +78,7 @@ Agreement, threshold decryption, and threshold signing are separate operations. 
 
 *Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the sender-order shuffling stage is described above.*
 
-DMD combines this process with protocol randomness for sender-order shuffling and validator selection. See [the transaction-ordering overview in D.2.1](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-mev-and-front-running-prevention).
+DMD combines this process with protocol randomness for sender-order shuffling and validator selection. See [the transaction-ordering overview in D.2.1](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d21-protocol-level-front-running-mitigation).
 
 #### E.3.2.1 HBBFT Features to Guard Against Attacks
 
