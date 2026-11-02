@@ -1,12 +1,12 @@
 ## Welcome to the DMD Diamond Blockchain Version-4 (DMD v4.0) Whitepaper Wiki!
 
 1. [What is DMD Diamond?](#dmd-diamond--a-true-decentralized-layer-1-since-2013-)
-2. [Our values](#Our-values)
-3. [Early steps of project development](#Early-steps-of-project-development)
-4. [DMD coin](#DMD-coin)
-5. [Community](#Community)
+2. [Our values](#our-values)
+3. [Early steps of project development](#early-steps-of-project-development)
+4. [DMD coin](#dmd-coin)
+5. [Community](#community)
 6. [Security & Audit Review](#security--audit-review)
-7. [Wiki table of contents](#Wiki-table-of-contents)
+7. [Wiki table of contents](#wiki-table-of-contents)
 
 ### DMD Diamond – A True Decentralized Layer 1 Since 2013 💎
 
@@ -24,9 +24,9 @@ After several years of active development, the DMD Diamond blockchain launched i
 
 **Core Feature:**
 
-✔ Layer 1 MEV and frontrunning prevention
+✔ Protocol-Level Front-Running Mitigation
 
-Utilizing cooperative HBBFT-driven block creation, this stands as the network's most unique and powerful capability. While transactions are visible in the mempool, node contributions to the collaboratively created block are threshold-encrypted until a consensus threshold of contributions is reached. Once the threshold is met and the content is decrypted, all nodes strictly follow the same ruleset. A built-in random number generator determines the final transaction order—a unique DMD Diamond improvement known as random transaction shuffling. Because all nodes must mathematically construct and sign the exact same block, no single node can add, remove, or reorder transactions to their advantage, completely eliminating frontrunning at the protocol level.
+DMD Diamond combines cooperative HBBFT consensus, threshold-encrypted validator contributions, and random sender-order shuffling to limit discretionary transaction ordering. Transactions remain visible in the public mempool. Validator contributions are encrypted before sharing and decrypted after agreement on the contribution set. Validators then construct the same block under shared protocol rules, with transaction fees alone unable to guarantee priority in the final order. See [D.2.1 Protocol-Level Front-Running Mitigation](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-front-running-mitigation) for details.
 
 **Other Key Features:**
 
@@ -34,7 +34,7 @@ Utilizing cooperative HBBFT-driven block creation, this stands as the network's 
 
 ✔ Fast & Low-Cost Transactions – Optimized for speed and efficiency
 
-✔ Dynamic Blocktime & Instant Finality – No waiting, no rollbacks
+✔ Dynamic Blocktime & Instant Finality – Demand-driven block production and finality under the consensus protocol’s fault-tolerance assumptions
 
 ✔ Fully Decentralized & DAO-Governed – A blockchain owned by its community
 
@@ -141,7 +141,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
 [D. The DMD Diamond Blockchain's Solutions](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions)
  - [D.1 Mission](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d1-mission)
  - [D.2 Features and Benefits](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d2-features-and-benefits)
-   + [D.2.1 Protocol-Level MEV and Front-Running Prevention](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-mev-and-front-running-prevention)
+   + [D.2.1 Protocol-Level Front-Running Mitigation](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d21-protocol-level-front-running-mitigation)
  - [D.3 Interoperability and Migration for DApps](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d3-interoperability-and-migration-for-dapps)
  - [D.4 Smart Contract Support](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d4-smart-contract-support)
  - [D.5 Secure Consensus](https://github.com/DMDcoin/whitepaper/wiki/D.-The-DMD-Diamond-Blockchain's-Solutions#d5-secure-consensus)
@@ -164,7 +164,7 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
    + [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol)
      + [E.3.2.1 HBBFT Features to Guard Against Attacks](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e321-hbbft-features-to-guard-against-attacks)
      + [E.3.2.2 Instant Block Finality](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e322-instant-block-finality)
-     + [E.3.2.3 Block validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e323-block-validation)
+     + [E.3.2.3 Block Validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e323-block-validation)
 
 [F. Blockchain Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy)
  - [F.1 DMD Diamond Blockchain Coin Features](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f1-dmd-diamond-blockchain-coin-features)
