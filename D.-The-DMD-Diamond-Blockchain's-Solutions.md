@@ -8,7 +8,7 @@ The project develops open-source protocols, tools, and services with a focus on 
 
 DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, and on-chain governance. HoneyBadgerBFT (HBBFT) enables validators to construct blocks together, while POSDAO selects a rotating active validator set. This architecture supports the following capabilities:
 
-1. **Protocol-level front-running prevention.** Threshold-encrypted validator contributions and random transaction shuffling prevent an individual validator from unilaterally manipulating the agreed transaction order. This is a defining feature of DMD Diamond and is explained in [D.2.1](#d21-protocol-level-mev-and-front-running-prevention).
+1. **Protocol-level front-running mitigation.** Threshold-encrypted validator contributions and random sender-order shuffling limit discretionary transaction ordering. Transaction fees alone do not guarantee priority in the final order. This is a defining feature of DMD Diamond and is explained in [D.2.1](#d21-protocol-level-front-running-mitigation).
 
 2. **A fixed maximum coin supply.** The maximum supply is 4,380,000 DMD, allocated at the v4 genesis. Network rewards redistribute coins within this limit rather than minting additional coins beyond it. Allocation at genesis does not mean that all coins are immediately in circulation.
 
@@ -22,7 +22,7 @@ DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, a
 
 7. **Censorship resistance through shared block creation.** Multiple validators contribute transactions, reducing reliance on a single block proposer. Threshold encryption protects contributions during agreement, while the protocol's collective decision-making limits unilateral control over the resulting block.
 
-8. **Built-in randomness.** Protocol-generated randomness supports functions such as validator selection and transaction shuffling. These mechanisms help distribute participation and determine transaction order under shared rules.
+8. **Built-in randomness.** Protocol-generated randomness supports functions such as validator selection and sender-order shuffling. These mechanisms help distribute participation and determine transaction order under shared rules.
 
 9. **On-chain community governance.** The DAO provides public processes for proposing and voting on ecosystem funding, network parameters, and smart contract upgrades. Pool owners vote with weight that includes their own stake and delegated DMD; delegators participate indirectly through their choice of pool.
 
@@ -30,42 +30,37 @@ DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, a
 
 11. **DMD Naming System.** Human-readable names provide a more accessible way to identify wallet addresses within the DMD ecosystem. See the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System) section for registration, management, and moderation rules.
 
-### D.2.1 Protocol-Level MEV and Front-Running Prevention
+<a id="d21-protocol-level-mev-and-front-running-prevention"></a>
+
+### D.2.1 Protocol-Level Front-Running Mitigation
 
 Transaction ordering can affect the outcome of a swap, a mint, or another smart contract interaction. When a block proposer can choose the order of transactions, that control can be used to extract value from other users. Front-running and sandwich attacks are examples of ordering-based maximal extractable value (MEV).
 
-DMD Diamond addresses this problem through cooperative block creation. HBBFT, threshold encryption, and random transaction shuffling work together to prevent an individual validator from dictating the final order of the agreed transactions.
+DMD Diamond uses cooperative block creation to limit discretionary transaction ordering. Transactions are visible in the public mempool. Validators’ contributions are threshold-encrypted before being shared and decrypted after agreement on the contribution set. The final sender order is determined by random shuffling under shared protocol rules. Together, these mechanisms limit discretionary transaction ordering and prevent transaction fees alone from guaranteeing priority in the final order.
 
 **How the mechanism works**
 
-1. **Transactions enter the mempool.** Users broadcast transactions to the network. At this stage, transactions are visible in the mempool; DMD does not rely on keeping the mempool private.
+1. **Transactions enter the public mempool.** Users broadcast transactions to the network, where pending transactions are visible before validators assemble their contributions.
 
-2. **Validators encrypt their contributions.** Each validator selects transactions for its contribution to the block. Contributions are threshold-encrypted before being shared, protecting their combined contents during the agreement process.
+2. **Validators encrypt their contributions.** Each validator selects a transaction batch and threshold-encrypts its contribution before sharing it in the consensus process. Encryption applies to validator contributions, rather than to transactions when users broadcast them.
 
-3. **Consensus precedes decryption.** Contributions are decrypted only after the required consensus threshold is reached. Validators then process the agreed contributions under the same protocol rules.
+3. **Agreement precedes decryption.** Validators agree on the set of encrypted contributions. The agreed contributions are then decrypted using the required decryption shares and processed under common protocol rules.
 
-4. **Random shuffling determines transaction order.** Built-in randomness determines the final transaction order through random transaction shuffling. An individual validator cannot choose a different order for its own advantage and have that block accepted under the shared rules.
+4. **Random shuffling determines sender order.** Protocol-generated randomness determines the final order of senders. Validators apply the same transaction-processing rules to the agreed contributions; transaction fees alone do not guarantee a position in that order.
 
-5. **Validators construct the same block.** Validators independently construct the same block and collectively sign it. Once the contributions and ordering inputs are agreed, an individual validator cannot unilaterally insert, remove, or reorder transactions in the accepted block.
+5. **Validators construct the same block.** Validators execute the ordered transactions, construct the same block, and contribute to its threshold signature. Nodes verify the resulting block under the shared consensus and validity rules.
 
-![Protocol-level front-running prevention: five stages of cooperative block creation](https://github.com/user-attachments/assets/22aad9c3-8430-42fc-8b85-dfaa34d57ecd)
+![Protocol-level transaction ordering: five stages of cooperative block creation](https://github.com/user-attachments/assets/22aad9c3-8430-42fc-8b85-dfaa34d57ecd)
 
-
-
-*Figure: From visible mempool transactions to encrypted validator contributions, consensus, random transaction shuffling, and cooperative block creation.*
+*Figure: From public mempool transactions to encrypted validator contributions, agreement and decryption, random sender-order shuffling, and cooperative block creation.*
 
 **What this means for applications**
 
-For decentralized exchanges and other applications sensitive to transaction order, this design targets the ability to sell or manipulate ordering priority through a single block proposer. It provides protocol-level protection against unilateral ordering manipulation without requiring applications to implement their own block-ordering mechanism.
+For decentralized exchanges and other applications sensitive to transaction order, DMD provides a shared protocol mechanism for combining validator contributions and determining sender order. Validators commit their encrypted contributions before the agreed set is decrypted, and the final sender order follows protocol randomness rather than a single block proposer's discretion.
 
-The protection concerns how transactions are combined and ordered in a block. It does not make pending transactions private, guarantee first-come-first-served execution, or guarantee a trade's execution price. Market movements, application rules, and other sources of value extraction remain distinct from a validator's ability to choose transaction order.
+This mechanism concerns transaction ordering at the consensus layer. Pending transactions remain public; application behavior and execution prices depend on contract rules and market conditions.
 
-The underlying consensus and validator selection mechanisms are described in [E. Technology](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology).
-
-<!-- Existing illustration retained temporarily until its agreed relocation to E.3.2 during the Technology review. -->
-![Leaderless block authority: processing validator contributions](https://github.com/user-attachments/assets/ff49d777-a12b-4011-93e6-195eef7f60e5)
-
-*Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the transaction-shuffling stage is described above.*
+The underlying consensus process and its fault-tolerance assumptions are described in [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol).
 
 ## D.3 Interoperability and Migration for DApps
 
@@ -89,9 +84,7 @@ DMD Diamond combines two complementary mechanisms: HBBFT provides cooperative co
 
 During an epoch, validators contribute transactions and construct blocks under shared protocol rules. Agreement requires the protocol's validator quorum, described as a supermajority of more than two thirds of the active set. Consensus safety and finality depend on the protocol's fault-tolerance assumptions; they should not be interpreted as unconditional guarantees under every possible network failure.
 
-![Leaderless block authority: cooperative validator contributions](https://github.com/user-attachments/assets/c838712a-61dd-4308-a05d-7e5dc50fe0b6)
-
-*Figure: Validators contribute encrypted transaction batches that are combined and processed under shared rules to construct a block.*
+The cooperative block-creation process is illustrated in [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol).
 
 Validator selection combines stake, Bonus Score, and randomness. Delegation increases a pool's stake, while Bonus Score reflects the behavior tracked by the network's security mechanisms. Selection is not determined by stake alone and does not guarantee a particular candidate a place in each epoch.
 
@@ -100,11 +93,6 @@ At the current minimum owner stake of 10,000 DMD, the maximum supply of 4,380,00
 Active pools that meet the reward conditions receive epoch rewards, which are then allocated between the pool owner, any configured operator, and delegators. Unavailability or failures during validator preparation can affect rewards, Bonus Score, and eligibility for subsequent selection. Recovery and any temporary restrictions follow the relevant protocol procedures rather than a guaranteed return after a fixed number of epochs.
 
 For details, see [Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao), [validator rewards](#d625-validator-reward), and the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
-
-<!-- Existing components illustration retained until relocation to E.1 during the Technology review. -->
-![The components of DMD Diamond v4](https://github.com/user-attachments/assets/b4d43109-6828-45c8-83a3-3ad9c77534e9)
-
-*Figure: The node software, system contracts, and application interfaces form the main layers of the DMD architecture.*
 
 ## D.6 Network Participants
 
@@ -218,9 +206,7 @@ A larger stake alone does not guarantee selection, and delegation does not guara
 
 Selected candidates enter the pending set and complete the required preparation, including key generation, before taking their place in the active set. Missing required submissions can lead to removal from the pending set, score penalties, and unavailability under the transition rules. Active validators then cooperate in creating blocks, validating transactions, and executing smart contracts.
 
-![Node selection through POSDAO](https://github.com/user-attachments/assets/c45e2cc5-c815-46e0-8072-b374db0936c5)
-
-*Figure: Overview of staking, validator selection, cooperative block creation, and epoch reward allocation. Selection combines stake, Bonus Score, and randomness; the current parameter qualifications and reward split are explained in the surrounding text.*
+For an illustration of the staking and validator-selection process, see [E.2 Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao).
 
 <a id="4-delegator-contributions"></a>
 
