@@ -1,3 +1,4 @@
+
 ## D.1 **Mission**
 
 DMD Diamond's mission is to support financial independence through an open, community-governed blockchain. The network combines a limited-supply native coin with a platform for smart contracts, enabling people to hold and transfer value, build applications, and participate in securing and governing the network.
@@ -50,7 +51,7 @@ DMD Diamond uses cooperative block creation to limit discretionary transaction o
 
 5. **Validators construct the same block.** Validators execute the ordered transactions, construct the same block, and contribute to its threshold signature. Nodes verify the resulting block under the shared consensus and validity rules.
 
-![Protocol-level transaction ordering: five stages of cooperative block creation](https://github.com/user-attachments/assets/22aad9c3-8430-42fc-8b85-dfaa34d57ecd)
+![Protocol-level front-running mitigation: five stages of cooperative block creation](https://github.com/user-attachments/assets/ea1f5723-422f-43ce-936f-66eee7d6c602)
 
 *Figure: From public mempool transactions to encrypted validator contributions, agreement and decryption, random sender-order shuffling, and cooperative block creation.*
 
