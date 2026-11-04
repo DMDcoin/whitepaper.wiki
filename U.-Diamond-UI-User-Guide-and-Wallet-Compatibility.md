@@ -1,26 +1,19 @@
 This guide covers Diamond UI staking and pool-management workflows, followed by wallet compatibility reports. For an overview of the application, see [H. Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
 
-- [Connect and access the interface](#connect-and-access-the-interface)
-- [Review your profile and validator pools](#review-your-profile-and-validator-pools)
-- [Create and manage a pool](#create-and-manage-a-pool)
-- [Delegate DMD](#delegate-dmd)
-- [Withdraw stake](#withdraw-stake)
-- [Understand automatically restaked rewards](#understand-automatically-restaked-rewards)
-- [Governance and names](#governance-and-names)
-- [Wallet compatibility](#wallet-compatibility)
-
-## Connect and Access the Interface
+## U.1 Connect and Access the Interface
 
 1. Open [Diamond UI mainnet](https://ui.bit.diamonds/) or the separate [testnet interface](https://testnet-ui.bit.diamonds/).
 2. Select **Connect** and choose your wallet or its supported connection method.
 3. Confirm that the wallet is connected to the intended DMD network and account. Keep DMD available in the account for transaction gas fees in addition to the amount being staked.
 4. Review requested transactions in the wallet before confirming them. The interface updates after the transaction is processed.
 
-Wallet support varies by platform and operation. See the [compatibility reports](#wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
+Wallet support varies by platform and operation. See the [compatibility reports](#u8-wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
 
 The application can also run locally with a configured DMD RPC endpoint, including a user's own node. This requires access to the network and a working endpoint. Hosted statistics and other external services may remain unavailable independently of core contract interactions.
 
-## Review Your Profile and Validator Pools
+<a id="review-your-profile-and-validator-pools"></a>
+
+## U.2 Review Your Profile and Validator Pools
 
 Your profile provides account and pool information, including your name where available, stake, delegations to other pools, delegates to your pool, Bonus Score, governance voting weight, and any configured node operator share. Network views provide epoch and network statistics and access to DAO information.
 
@@ -36,9 +29,13 @@ Open **Validators** to review pools. A pool's detailed view includes its address
 
 Use the available filters to review candidates and pools you have staked on. **Eligible Candidates** groups Active and Standby pools. Selection uses stake, Bonus Score, and randomness; registration or eligibility alone does not guarantee selection or rewards.
 
-## Create and Manage a Pool
+<a id="create-and-manage-a-pool"></a>
 
-### Create a Pool
+## U.3 Create and Manage a Pool
+
+<a id="create-a-pool"></a>
+
+### U.3.1 Create a Pool
 
 1. Prepare a synchronized validator node and its required configuration. The [validator requirements](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators) describe the prerequisites.
 2. Connect the wallet that will own the pool and open your profile.
@@ -49,13 +46,17 @@ Use the available filters to review candidates and pools you have staked on. **E
 
 Pool registration and selection for the active set are separate steps. The node must also meet the availability and validator-preparation requirements.
 
-### Configure a Node Operator Share
+<a id="configure-a-node-operator-share"></a>
+
+### U.3.2 Configure a Node Operator Share
 
 The pool owner can configure an operator address during pool creation or later through the profile. One recipient is active at a time; changing it replaces the previous recipient. Changes are limited to once per epoch.
 
 The share is expressed as a percentage of the pool's allocated reward and is paid from the upfront owner portion. See [Node Operator Share](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d63-node-operator-share) for the range and allocation examples. An operator payment does not transfer pool ownership or governance voting rights.
 
-### Remove a Pool
+<a id="remove-a-pool"></a>
+
+### U.3.3 Remove a Pool
 
 1. Open the pool owner's profile and review whether removal is available. An active validator pool cannot be removed while it remains in the active set.
 2. Select **Remove pool** when permitted and follow the withdrawal information shown by the interface.
@@ -63,7 +64,9 @@ The share is expressed as a percentage of the pool's allocated reward and is pai
 
 The required minimum owner stake cannot be partially withdrawn in a way that leaves a registered pool below its minimum; removing the remaining owner stake follows the pool-removal process. The pool owner's staking address (the wallet account used to manage the pool in Diamond UI) and the validator's mining address are fixed for that pool and cannot be replaced. After the pool is removed, neither address can be reused to register a new pool.
 
-## Delegate DMD
+<a id="delegate-dmd"></a>
+
+## U.4 Delegate DMD
 
 1. Choose an eligible pool from the validator list or open its detailed page.
 2. Select **Stake** and enter the amount to delegate.
@@ -76,7 +79,9 @@ A new delegation to an active pool becomes effective for reward participation fr
 
 Moving a delegation must follow the available withdrawal and staking operations.
 
-## Withdraw Stake
+<a id="withdraw-stake"></a>
+
+## U.5 Withdraw Stake
 
 Open the relevant delegation or pool and select **Unstake**. The Unstake DMD dialog shows the actions available for your balance: claiming a previous order, withdrawing immediately available stake, or placing a new unstake order. Where supported by the current balance, claiming a previous order can be combined with an additional withdrawal or a new order in the same flow.
 
@@ -93,21 +98,29 @@ Review **Receive now**, any **New order**, and the remaining stake where shown b
 
 Available actions depend on your balance and the pool's state. Owner withdrawals must respect the pool's minimum owner stake and removal conditions. An ordered withdrawal requires a later claim once eligible.
 
-## Understand Automatically Restaked Rewards
+<a id="understand-automatically-restaked-rewards"></a>
+
+## U.6 Understand Automatically Restaked Rewards
 
 Allocated rewards are added directly to staked balances. They follow the staking withdrawal rules rather than being held in a separate reward account.
 
 For example, if your stake is **500 DMD** and your allocated reward is **10 DMD**, the resulting staked balance is **510 DMD**. This is an arithmetic illustration, not a promised reward or rate of return. The [reward rules](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) explain allocation and eligibility.
 
-## Governance and Names
+<a id="governance-and-names"></a>
+
+## U.7 Governance and Names
 
 The DAO module provides proposal submission, voting, history, finalization, and execution. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the rules and the [DAO user guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) for the workflow.
 
 Human-readable names are managed through the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System). A displayed name identifies an associated address in supported views; transaction details should still be reviewed before confirmation.
 
-## Wallet Compatibility
+<a id="wallet-compatibility"></a>
 
-### Test Results and Community Reports
+## U.8 Wallet Compatibility
+
+<a id="test-results-and-community-reports"></a>
+
+### U.8.1 Test Results and Community Reports
 
 The records below preserve the wallet tests and community experience previously collected in the Whitepaper. They are historical observations, not new tests performed for this guide. A successful connection does not by itself confirm staking, withdrawal, or transfer support.
 
@@ -135,6 +148,8 @@ Reports with unspecified operations remain general-use reports. Different networ
 | OneKey | Chrome extension; Windows 11 laptop | Testnet (tDMD) | Network setup and receiving tDMD succeeded; staking failed. | Staking failed with JSON RPC execution exception |
 | Trust Wallet | Chrome extension; Windows 11 laptop | Testnet (tDMD) | Network setup, receiving, staking, unstaking, and sending tDMD succeeded. | No issues reported |
 
-### Maintaining the Test Record
+<a id="maintaining-the-test-record"></a>
+
+### U.8.2 Maintaining the Test Record
 
 For each new test, record wallet and browser versions, operating system, network, connection method, and results for the operations actually attempted: connection, receiving, sending, staking, unstaking, and claiming an ordered withdrawal. Mark operations that were not attempted as **Not tested**. Preserve the error message and context for a failed operation so a later retest can distinguish resolved issues from ongoing limitations.
