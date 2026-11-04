@@ -190,8 +190,6 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
  - [H.4 Governance and Naming](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h4-governance-and-naming)
  - [H.5 Wallet Connections and User Resources](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI#h5-wallet-connections-and-user-resources)
 
-[Diamond UI User Guide and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/Diamond-UI-User-Guide-and-Wallet-Compatibility)
-
 [I. Claiming v4 Coins User Guide](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide) 
  - [I.1 Important information](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide#i1-important-information)
  - [I.2 Claiming steps](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide#i2-claiming-steps)
@@ -253,3 +251,18 @@ Are you a third-party company seeking a sustainable blockchain solution with ind
  - [S.2 Use Cases](https://github.com/DMDcoin/whitepaper/wiki/S.-DMD-Chatrooms#s2-use-cases)
 
 [T. Mainnet Snapshot](https://github.com/DMDcoin/whitepaper/wiki/T.-Mainnet-Snapshot)
+
+[U. Diamond UI User Guide and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility)
+ - [U.1 Connect and Access the Interface](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u1-connect-and-access-the-interface)
+ - [U.2 Review Your Profile and Validator Pools](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u2-review-your-profile-and-validator-pools)
+ - [U.3 Create and Manage a Pool](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u3-create-and-manage-a-pool)
+   + [U.3.1 Create a Pool](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u31-create-a-pool)
+   + [U.3.2 Configure a Node Operator Share](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u32-configure-a-node-operator-share)
+   + [U.3.3 Remove a Pool](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u33-remove-a-pool)
+ - [U.4 Delegate DMD](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u4-delegate-dmd)
+ - [U.5 Withdraw Stake](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u5-withdraw-stake)
+ - [U.6 Understand Automatically Restaked Rewards](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u6-understand-automatically-restaked-rewards)
+ - [U.7 Governance and Names](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u7-governance-and-names)
+ - [U.8 Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u8-wallet-compatibility)
+   + [U.8.1 Test Results and Community Reports](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u81-test-results-and-community-reports)
+   + [U.8.2 Maintaining the Test Record](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u82-maintaining-the-test-record)
