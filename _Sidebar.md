@@ -20,7 +20,7 @@
 - [Diamond UI and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/Diamond-UI-User-Guide-and-Wallet-Compatibility)
 - [Claiming DMDv4 Coins](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide)
 - [DAO Proposals and Voting](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO)
-- [Contract Upgrade Proposals](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI)
+- [Contract Upgrade Proposals](https://github.com/DMDcoin/whitepaper/wiki/O.-Contract-Upgrade-Proposal-Guide)
 - [Participating in the DMD Ecosystem](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem)
 
 ### References
