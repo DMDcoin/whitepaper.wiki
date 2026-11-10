@@ -6,11 +6,11 @@ The main components have distinct roles:
 
 - **DMD node client.** The client maintains a synchronized copy of the blockchain, communicates with peers, and verifies blocks and transactions under the network's protocol rules. Nodes in the active validator set also participate in cooperative block creation.
 - **Ethereum Virtual Machine (EVM).** The EVM executes smart contracts and updates blockchain state. Developers can use Solidity and familiar Ethereum development tools, subject to the EVM features supported by the DMD client.
-- **Staking and validator-selection contracts.** DMD's POSDAO-based system manages validator pools and delegation, selects the active validator set, and supports epoch reward allocation. Validator selection combines stake, Bonus Score, and randomness, as described in [E.2](#e2-node-selection-through-posdao).
+- **Staking and validator-selection contracts.** DMD's POSDAO-based system manages validator pools and delegation, selects the active validator set, and supports epoch reward allocation. Validator selection combines stake, Bonus Score, and randomness, as described in [Node Selection Through POSDAO](#e2-node-selection-through-posdao).
 - **HoneyBadgerBFT consensus.** Active validators agree on a shared set of contributions and construct the same block under common protocol rules. HBBFT provides the agreement mechanism; the client and execution environment apply the transaction and state-transition rules.
 - **DAO governance contracts.** The DAO supports proposals, voting, and approved changes to network parameters and upgradeable contracts. Validator pool owners vote with weight that includes their own stake and delegated DMD. Delegators participate indirectly through their choice of pool.
 
-Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants). Governance procedures are covered in the [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
+Coin holders can delegate stake and participate indirectly in governance without operating a node. The roles of coin holders, validator pool owners, and node operators are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants). Governance procedures are covered in the [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
 
 ![The Components of DMD Diamond v4 Blockchain](https://github.com/user-attachments/assets/0d83e0d9-4253-4c08-b558-a17c432704b2)
 
@@ -20,7 +20,7 @@ Coin holders can delegate stake and participate indirectly in governance without
 
 DMD uses a POSDAO-based staking and selection mechanism to determine which eligible validator pools participate in each epoch. POSDAO manages participation in the active set, while HBBFT enables the selected validators to create blocks cooperatively. Delegation contributes stake to a pool; it does not constitute a direct vote that guarantees the pool's selection.
 
-The active set normally contains 25 validators, and the standard epoch duration is 12 hours. These are parameters of the DMD implementation, rather than inherent limits of HBBFT. Network conditions can trigger an early epoch end, and the active set can be adjusted under the network's security rules. See [Early Epoch End](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end).
+The active set normally contains 25 validators, and the standard epoch duration is 12 hours. These are parameters of the DMD implementation, rather than inherent limits of HBBFT. Network conditions can trigger an early epoch end, and the active set can be adjusted under the network's security rules. See [Connectivity Monitoring and Epoch Transitions](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-connectivity-monitoring-and-epoch-transitions).
 
 Selection combines three factors:
 
@@ -28,7 +28,7 @@ Selection combines three factors:
 - **Bonus Score:** the pool's score reflects availability and participation in required network processes, as described in the [Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
 - **Randomness:** random selection determines the active set using the applicable weights and eligibility rules.
 
-These factors work together. A candidate's selection probability is not determined by stake alone, and eligibility does not guarantee selection in a particular epoch. The preparation of the next validator set includes threshold key generation before the new set becomes active; see [Key Generation Process](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-key-generation-process-for-dmd-validators).
+These factors work together. A candidate's selection probability is not determined by stake alone, and eligibility does not guarantee selection in a particular epoch. The preparation of the next validator set includes threshold key generation before the new set becomes active; see [Validator Key Generation](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-validator-key-generation).
 
 A validator pool requires a minimum owner stake of 10,000 DMD. The 50,000 DMD pool staking cap limits new stake deposits; accrued rewards can raise the pool balance above that amount. Delegation can increase a pool's selection weight within the applicable staking limits. The cap limits stake accepted by an individual pool, but does not by itself guarantee that influence cannot be concentrated across multiple pools.
 
@@ -58,7 +58,7 @@ The practical benefits are the absence of computational mining, finality without
 
 [HoneyBadgerBFT](https://eprint.iacr.org/2016/199) is an asynchronous Byzantine fault-tolerant consensus protocol. It allows participating validators to agree without assuming a fixed upper bound on message-delivery time. Its guarantees depend on the fault bound, the required cryptographic assumptions, and eventual delivery of messages between honest participants.
 
-DMD integrates HBBFT into its node client alongside validator-set management and EVM execution. The active set normally contains 25 validators, with a standard epoch duration of 12 hours, subject to the transition and early-epoch-end rules described in [E.2](#e2-node-selection-through-posdao).
+DMD integrates HBBFT into its node client alongside validator-set management and EVM execution. The active set normally contains 25 validators, with a standard epoch duration of 12 hours, subject to the transition and early-epoch-end rules described in [Node Selection Through POSDAO](#e2-node-selection-through-posdao).
 
 ![Leaderless block authority: combining validator contributions](https://github.com/user-attachments/assets/21535dde-7aa8-45a8-96a0-5a2406d144f8)
 
@@ -78,7 +78,7 @@ Agreement, threshold decryption, and threshold signing are separate operations. 
 
 *Figure: Validator contributions are encrypted, agreed, decrypted, and checked before the transaction set is finalized. This diagram focuses on contribution processing; the sender-order shuffling stage is described above.*
 
-DMD combines this process with protocol randomness for sender-order shuffling and validator selection. See [the transaction-ordering overview in D.2.1](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d21-protocol-level-front-running-mitigation).
+DMD combines this process with protocol randomness for sender-order shuffling and validator selection. See [Protocol-Level Front-Running Mitigation](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d21-protocol-level-front-running-mitigation).
 
 #### E.3.2.1 HBBFT Features to Guard Against Attacks
 
@@ -98,7 +98,7 @@ A node verifies the block's consensus seal and validity under the applicable pro
 
 **Consensus assumptions and verification.** The protocol relies on authenticated validator messages, the required cryptographic assumptions, the Byzantine fault bound, and eventual message delivery between honest participants. The participating validators are identified by the active-set rules. Nodes verify blocks using the applicable validator-set public key and the client's block and transaction rules, rather than accepting a block solely because it came from a trusted peer.
 
-**Validator-set transitions.** Before a new set becomes active, its validators participate in distributed threshold key generation. The transition is coordinated through system contracts and key-generation messages submitted as transactions. The contracts coordinate the process; private key shares remain with the participating validators. See [Key Generation Process](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-key-generation-process-for-dmd-validators).
+**Validator-set transitions.** Before a new set becomes active, its validators participate in distributed threshold key generation. The transition is coordinated through system contracts and key-generation messages submitted as transactions. The contracts coordinate the process; private key shares remain with the participating validators. See [Validator Key Generation](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n3-validator-key-generation).
 
 **Protocol randomness.** DMD uses protocol randomness in validator selection and sender-order shuffling. These are distinct uses: selection determines who participates in consensus, while shuffling determines the order of senders during block processing. Applications that use network randomness must account for when the random value becomes available and how their own inputs are committed.
 
