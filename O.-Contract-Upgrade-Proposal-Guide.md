@@ -50,7 +50,7 @@ Submission records the proposal; it does not execute the contract call. The prop
 
 Under the mainnet schedule described in [Proposal Lifecycle and Fees](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g5-proposal-lifecycle-and-fees), the execution window covers the following proposal and voting phases, totaling **28 days**. An accepted proposal cannot be executed after its window expires.
 
-After execution, check the transaction result and the affected contract state to confirm that the intended change took effect. For the general interface workflow, see the [DAO proposal and voting guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO).
+After execution, check the transaction result and the affected contract state to confirm that the intended change took effect. For the general interface workflow, see the [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide).
 
 ## O.5 Calldata Reference and Tools
 
