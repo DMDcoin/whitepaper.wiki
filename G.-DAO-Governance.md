@@ -12,15 +12,15 @@ The DMD Diamond Decentralized Autonomous Organization (DAO) provides on-chain go
 - **Validator pool owners** cast votes with weight that includes their own stake and delegated DMD under the DAO's voting rules. Voting participation is not restricted to the active validator set.
 - **Delegators** participate indirectly by choosing pools whose owners represent their interests. Their delegated stake contributes to the pool's voting weight. Changing delegation follows the applicable staking and withdrawal rules.
 
-A technical node operator does not acquire the pool's governance rights merely by receiving an operator reward share. The participant roles are described in [D.6 Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants).
+A technical node operator does not acquire the pool's governance rights merely by receiving an operator reward share. The participant roles are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants).
 
-DAO governance is separate from POSDAO validator selection: governance determines community decisions, while validator selection determines which pools participate in block creation. Governance funding and its sources are explained in [F. Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy#f4-epoch-rewards-and-governance-funding).
+DAO governance is separate from POSDAO validator selection: governance determines community decisions, while validator selection determines which pools participate in block creation. Governance funding and its sources are explained in [Epoch Rewards and Governance Funding](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy#f4-epoch-rewards-and-governance-funding).
 
 <a id="g231-proposal-types"></a>
 
 ## G.2 Proposal Types
 
-The DAO supports the following proposal types. Low Majority and High Majority refer to the approval thresholds defined in [G.3](#g3-voting-weight-and-approval-thresholds).
+The DAO supports the following proposal types. Low Majority and High Majority refer to the approval thresholds defined in [Voting Weight and Approval Thresholds](#g3-voting-weight-and-approval-thresholds).
 
 | Proposal type | Purpose | Approval category |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ The DAO supports the following proposal types. Low Majority and High Majority re
 
 DAO Names Moderation connects governance to the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#moderation-and-ui-filtering). Approved moderation decisions govern name restrictions and filtering in the hosted interface; the Naming System section explains their scope and local-interface filtering preferences.
 
-Contract Upgrade proposals require review of the target contract and executable call data, as well as the proposal description. The [contract upgrade guide](https://github.com/DMDcoin/whitepaper/wiki/O.-How-to-Create-a-%22Contract-Upgrade%22-Proposal-Using-the-Diamond-UI) covers technical preparation. The existing upgrade guidance advises against approving Contract Upgrade proposals using the CREATE2 opcode. The executable action must be reviewed independently of its description.
+Contract Upgrade proposals require review of the target contract and executable call data, as well as the proposal description. The [Contract Upgrade Proposal Guide](https://github.com/DMDcoin/whitepaper/wiki/O.-Contract-Upgrade-Proposal-Guide) covers technical preparation. The existing upgrade guidance advises against approving Contract Upgrade proposals using the CREATE2 opcode. The executable action must be reviewed independently of its description.
 
 <a id="g24-voting-process"></a>
 <a id="g241-voting-results-calculation"></a>
@@ -82,9 +82,9 @@ The table lists permitted values and the initial values documented for the DAO l
 | **Report Disallow Period** — `reportDisallowPeriod` | Interval after the start of an epoch during which connectivity reporting is disallowed. | 3–30 minutes, in steps of 3 minutes | 15 minutes |
 | **Bonus Score Gain per Epoch** — `scoreGainPerEpoch` | Score increment for candidates meeting the applicable eligibility conditions during an epoch. | 10–50 points, in steps of 5 points | 20 points |
 
-Block-production behavior is described in [E. Technical Architecture](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e323-block-validation).
+Block-production behavior is described in [Block Validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e323-block-validation).
 
-The effects of reward and staking parameters are described in [F. Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) and [D. Network Features and Participation](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation). Connectivity reporting and Bonus Score rules are covered in the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
+The effects of reward and staking parameters are described in [Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) and [Network Features and Participation](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation). Connectivity reporting and Bonus Score rules are covered in the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
 
 <a id="g2-getting-started"></a>
 <a id="g21-getting-started"></a>
@@ -118,4 +118,4 @@ Mainnet governance alternates between a **14-day proposal phase** and a **14-day
 
 <a id="g27-historic-proposals"></a>
 
-**Public record and interface.** Proposal history and voting results remain available on-chain. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides access to governance records and available actions. The [DAO user guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) contains the step-by-step submission and voting workflows.
+**Public record and interface.** Proposal history and voting results remain available on-chain. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides access to governance records and available actions. The [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) contains the step-by-step submission and voting workflows.
