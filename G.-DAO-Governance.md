@@ -118,4 +118,4 @@ Mainnet governance alternates between a **14-day proposal phase** and a **14-day
 
 <a id="g27-historic-proposals"></a>
 
-**Public record and interface.** Proposal history and voting results remain available on-chain. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides access to governance records and available actions. The [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) contains the step-by-step submission and voting workflows.
+**Public record and interface.** Proposal history and voting results remain available on-chain. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides access to governance records and available actions. The [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) contains the step-by-step submission and voting workflows.
