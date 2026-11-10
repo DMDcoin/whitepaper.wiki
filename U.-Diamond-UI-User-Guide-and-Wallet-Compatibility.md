@@ -110,7 +110,7 @@ For example, if your stake is **500 DMD** and your allocated reward is **10 DMD*
 
 ## U.7 Governance and Names
 
-The DAO module provides proposal submission, voting, history, finalization, and execution. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the rules and the [DAO user guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) for the workflow.
+The DAO module provides proposal submission, voting, history, finalization, and execution. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the rules and the [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for the workflow.
 
 Human-readable names are managed through the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System). A displayed name identifies an associated address in supported views; transaction details should still be reviewed before confirmation.
 
