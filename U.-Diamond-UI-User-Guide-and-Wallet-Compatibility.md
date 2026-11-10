@@ -1,13 +1,13 @@
-This guide covers Diamond UI staking and pool-management workflows, followed by wallet compatibility reports. For an overview of the application, see [H. Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
+This guide covers Diamond UI staking and pool-management workflows, followed by wallet compatibility reports. For an overview of the application, see [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
 
 ## U.1 Connect and Access the Interface
 
-1. Open [Diamond UI mainnet](https://ui.bit.diamonds/) or the separate [testnet interface](https://testnet-ui.bit.diamonds/).
+1. Open [Diamond UI Mainnet](https://ui.bit.diamonds/) or the separate [Diamond UI Testnet](https://testnet-ui.bit.diamonds/).
 2. Select **Connect** and choose your wallet or its supported connection method.
 3. Confirm that the wallet is connected to the intended DMD network and account. Keep DMD available in the account for transaction gas fees in addition to the amount being staked.
 4. Review requested transactions in the wallet before confirming them. The interface updates after the transaction is processed.
 
-Wallet support varies by platform and operation. See the [compatibility reports](#u8-wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
+Wallet support varies by platform and operation. See the [Wallet Compatibility](#u8-wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
 
 The application can also run locally with a configured DMD RPC endpoint, including a user's own node. This requires access to the network and a working endpoint. Hosted statistics and other external services may remain unavailable independently of core contract interactions.
 
@@ -37,7 +37,7 @@ Use the available filters to review candidates and pools you have staked on. **E
 
 ### U.3.1 Create a Pool
 
-1. Prepare a synchronized validator node and its required configuration. The [validator requirements](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators) describe the prerequisites.
+1. Prepare a synchronized validator node and its required configuration. The [Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators) describe the prerequisites.
 2. Connect the wallet that will own the pool and open your profile.
 3. Select **Create a pool**.
 4. Enter the owner stake and the requested node public key. The minimum owner stake described in the Whitepaper is **10,000 DMD**; the contract and interface determine the applicable requirement.
@@ -104,7 +104,7 @@ Available actions depend on your balance and the pool's state. Owner withdrawals
 
 Allocated rewards are added directly to staked balances. They follow the staking withdrawal rules rather than being held in a separate reward account.
 
-For example, if your stake is **500 DMD** and your allocated reward is **10 DMD**, the resulting staked balance is **510 DMD**. This is an arithmetic illustration, not a promised reward or rate of return. The [reward rules](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) explain allocation and eligibility.
+For example, if your stake is **500 DMD** and your allocated reward is **10 DMD**, the resulting staked balance is **510 DMD**. This is an arithmetic illustration, not a promised reward or rate of return. The [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) explain allocation and eligibility.
 
 <a id="governance-and-names"></a>
 
