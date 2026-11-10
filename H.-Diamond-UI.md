@@ -7,7 +7,7 @@
 
 Diamond UI is the DMD ecosystem's interface for staking, validator pool management, network information, DAO governance, and human-readable names. It connects users to the network's contracts and public records through a web application.
 
-The [mainnet interface](https://ui.bit.diamonds/) provides access to the live DMD network. A separate [testnet interface](https://testnet-ui.bit.diamonds/) supports testing. Public information can be viewed without connecting a wallet; transactions require a connected account and wallet confirmation.
+The [Diamond UI Mainnet](https://ui.bit.diamonds/) provides access to the live DMD network. A separate [Diamond UI Testnet](https://testnet-ui.bit.diamonds/) supports testing. Public information can be viewed without connecting a wallet; transactions require a connected account and wallet confirmation.
 
 The application can also be run locally and configured to use an available DMD RPC endpoint, including a user's own node. This provides an alternative to the hosted interface. Contract interactions still require network access and an operational endpoint; services such as hosted statistics may have separate availability requirements.
 
@@ -32,7 +32,7 @@ Transaction availability depends on the account's role, pool status, stake balan
 
 Allocated staking rewards are added to staked balances. Rewards depend on pool participation and eligibility, rather than on delegation alone. The UI displays staking information; the network's contracts determine selection, reward allocation, and withdrawal conditions.
 
-Pool roles, staking limits, and operator arrangements are described in [D. Network Features and Participation](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants). Reward funding is described in [F. Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy).
+Pool roles, staking limits, and operator arrangements are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants). Reward funding is described in [Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy).
 
 <a id="h22-homepage"></a>
 <a id="h25-validator-candidate-list"></a>
@@ -48,13 +48,13 @@ The interface provides network and epoch statistics, a validator directory, and 
 | **Standby** | The validator is not currently active but is eligible for selection. |
 | **Invalid** | The pool does not meet the required conditions, for example because the validator is unavailable or owner stake is below the required minimum. |
 
-Active and Standby pools form the Eligible Candidates group. Selection combines stake, Bonus Score, and randomness; a status or stake balance alone does not guarantee selection or rewards. Detailed status and availability rules are described in [D.6.2 Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators).
+Active and Standby pools form the Eligible Candidates group. Selection combines stake, Bonus Score, and randomness; a status or stake balance alone does not guarantee selection or rewards. Detailed status and availability rules are described in [Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators).
 
 ## H.4 Governance and Naming
 
-The DAO module provides access to proposals, voting, results, and proposal history. Eligible pool owners vote through their governance accounts, while delegators participate indirectly through their choice of pool. The interface also exposes finalization and execution actions when permitted by the proposal's state. The governing rules are described in [G. DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
+The DAO module provides access to proposals, voting, results, and proposal history. Eligible pool owners vote through their governance accounts, while delegators participate indirectly through their choice of pool. The interface also exposes finalization and execution actions when permitted by the proposal's state. The governing rules are described in [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
 
-The DMD Naming System associates human-readable names with addresses in supported interface views. Its registration, ownership, activation, and moderation rules are described in [R. DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System).
+The DMD Naming System associates human-readable names with addresses in supported interface views. Its registration, ownership, activation, and moderation rules are described in [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System).
 
 <a id="h3-dmd-key-management-tools-compatibility-with-diamond-ui"></a>
 
@@ -62,4 +62,4 @@ The DMD Naming System associates human-readable names with addresses in supporte
 
 Users connect through supported wallet integrations, including browser wallets and WalletConnect-compatible applications. Compatibility depends on the wallet, connection method, device, and operation being performed. WalletConnect is a connection method rather than a separate wallet.
 
-The [Diamond UI User Guide and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/Diamond-UI-User-Guide-and-Wallet-Compatibility) contains practical staking and pool-management instructions, recorded wallet test results, and known issues. It distinguishes successful operations from partial compatibility and community reports. The [DAO user guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-How-to-create-and-vote-on-the-proposals-in-DMD-DAO) covers proposal submission and voting.
+The [Diamond UI User Guide and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility) contains practical staking and pool-management instructions, recorded wallet test results, and known issues. It distinguishes successful operations from partial compatibility and community reports. The [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) covers proposal submission and voting.
