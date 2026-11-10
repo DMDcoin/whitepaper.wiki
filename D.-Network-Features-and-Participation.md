@@ -9,7 +9,7 @@ The project develops open-source protocols, tools, and services with a focus on 
 
 DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, and on-chain governance. HoneyBadgerBFT (HBBFT) enables validators to construct blocks together, while POSDAO selects a rotating active validator set. This architecture supports the following capabilities:
 
-1. **Protocol-level front-running mitigation.** Threshold-encrypted validator contributions and random sender-order shuffling limit discretionary transaction ordering. Transaction fees alone do not guarantee priority in the final order. This is a defining feature of DMD Diamond and is explained in [D.2.1](#d21-protocol-level-front-running-mitigation).
+1. **Protocol-level front-running mitigation.** Threshold-encrypted validator contributions and random sender-order shuffling limit discretionary transaction ordering. Transaction fees alone do not guarantee priority in the final order. This is a defining feature of DMD Diamond and is explained in [Protocol-Level Front-Running Mitigation](#d21-protocol-level-front-running-mitigation).
 
 2. **A fixed maximum coin supply.** The maximum supply is 4,380,000 DMD, allocated at the v4 genesis. Network rewards redistribute coins within this limit rather than minting additional coins beyond it. Allocation at genesis does not mean that all coins are immediately in circulation.
 
@@ -27,7 +27,7 @@ DMD Diamond v4 combines cooperative consensus, EVM-compatible smart contracts, a
 
 9. **On-chain community governance.** The DAO provides public processes for proposing and voting on ecosystem funding, network parameters, and smart contract upgrades. Pool owners vote with weight that includes their own stake and delegated DMD; delegators participate indirectly through their choice of pool.
 
-10. **Long-term network incentives.** The Delta Pot and Reinsert Pot fund rewards within the fixed maximum supply. Transaction fees and defined categories of unclaimed migration allocations and abandoned validator stakes are redistributed under protocol rules. These mechanisms do not provide general recovery of coins from wallets with lost private keys. See the [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) for details.
+10. **Long-term network incentives.** The Delta Pot and Reinsert Pot fund rewards within the fixed maximum supply. Transaction fees and defined categories of unclaimed migration allocations and abandoned validator stakes are redistributed under protocol rules. These mechanisms do not provide general recovery of coins from wallets with lost private keys. See the [Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) for details.
 
 11. **DMD Naming System.** Human-readable names provide a more accessible way to identify wallet addresses within the DMD ecosystem. See the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System) section for registration, management, and moderation rules.
 
@@ -61,7 +61,7 @@ For decentralized exchanges and other applications sensitive to transaction orde
 
 This mechanism concerns transaction ordering at the consensus layer. Pending transactions remain public; application behavior and execution prices depend on contract rules and market conditions.
 
-The underlying consensus process and its fault-tolerance assumptions are described in [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e32-honey-badger-bft-protocol).
+The underlying consensus process and its fault-tolerance assumptions are described in [HoneyBadgerBFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e32-honey-badger-bft-protocol).
 
 ## D.3 Interoperability and Migration for DApps
 
@@ -85,7 +85,7 @@ DMD Diamond combines two complementary mechanisms: HBBFT provides cooperative co
 
 During an epoch, validators contribute transactions and construct blocks under shared protocol rules. Agreement requires the protocol's validator quorum, described as a supermajority of more than two thirds of the active set. Consensus safety and finality depend on the protocol's fault-tolerance assumptions; they should not be interpreted as unconditional guarantees under every possible network failure.
 
-The cooperative block-creation process is illustrated in [E.3.2 Honey Badger BFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e32-honey-badger-bft-protocol).
+The cooperative block-creation process is illustrated in [HoneyBadgerBFT Protocol](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e32-honey-badger-bft-protocol).
 
 Validator selection combines stake, Bonus Score, and randomness. Delegation increases a pool's stake, while Bonus Score reflects the behavior tracked by the network's security mechanisms. Selection is not determined by stake alone and does not guarantee a particular candidate a place in each epoch.
 
@@ -167,7 +167,7 @@ A Standby pool does not earn DMD validation rewards for an epoch in which it is 
 
 Availability records a validator's readiness to participate in consensus. A candidate can be available without being selected for the current active set.
 
-A validator can be marked unavailable after failing to submit required key-generation data, such as PARTS or ACKS during preparation for an epoch. Connectivity reports can also lead to unavailability through the [early epoch end procedure](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-early-epoch-end).
+A validator can be marked unavailable after failing to submit required key-generation data, such as PARTS or ACKS during preparation for an epoch. Connectivity reports can also lead to unavailability through the [Connectivity Monitoring and Epoch Transitions](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n1-connectivity-monitoring-and-epoch-transitions).
 
 The contract's **validatorAvailableSince(address)** value tracks announced availability; a zero value indicates that the validator is currently unavailable. A synchronized validator can reannounce availability through **announceAvailability**, supplying the required recent block number and block hash. The contract checks this evidence before accepting the announcement.
 
@@ -196,7 +196,7 @@ A candidate becomes eligible by maintaining a correctly configured and synchroni
 POSDAO selects the upcoming validator set using three inputs:
 
 1. **Stake:** the owner's stake and delegated DMD contribute to the pool's selection weight.
-2. **Bonus Score:** the network's scoring rules account for availability and behavior during validator duties and preparation.
+2. **Bonus Score:** the network's scoring rules account for availability and behavior during validator duties and preparation. See [Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system) for score adjustments and examples.
 3. **Randomness:** random selection operates together with the stake and score inputs to determine the upcoming set.
 
 A larger stake alone does not guarantee selection, and delegation does not guarantee that a pool will be active in the next epoch. The pool staking limit constrains new deposits, while reward accumulation can increase the balance beyond that limit.
@@ -207,7 +207,7 @@ A larger stake alone does not guarantee selection, and delegation does not guara
 
 Selected candidates enter the pending set and complete the required preparation, including key generation, before taking their place in the active set. Missing required submissions can lead to removal from the pending set, score penalties, and unavailability under the transition rules. Active validators then cooperate in creating blocks, validating transactions, and executing smart contracts.
 
-For an illustration of the staking and validator-selection process, see [E.2 Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e2-node-selection-through-posdao).
+For an illustration of the staking and validator-selection process, see [Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e2-node-selection-through-posdao).
 
 <a id="4-delegator-contributions"></a>
 
@@ -227,7 +227,7 @@ A validator pool is treated as abandoned when 10 years have elapsed since its la
 
 The abandonment mechanism covers both the owner's stake and delegated DMD in the pool. When the abandoned funds are transferred, 50% goes to the Governance Pot and 50% to the Reinsert Pot. Staking and withdrawals are unavailable once the pool has been marked as abandoned under this process.
 
-The Diamond UI provides an action to trigger the transfer of abandoned funds and an indicator for pools already marked as abandoned. This is a protocol mechanism for abandoned validator stakes, not a general recovery service for lost wallet keys. The [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) explains the roles of the receiving pots.
+The Diamond UI provides an action to trigger the transfer of abandoned funds and an indicator for pools already marked as abandoned. This is a protocol mechanism for abandoned validator stakes, not a general recovery service for lost wallet keys. The [Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) explains the roles of the receiving pots.
 
 ### D.6.2.5 Validator reward
 
@@ -260,7 +260,7 @@ The owner therefore receives the remaining upfront allocation after any operator
 | 1 | 10,000 DMD | 40,000 DMD | 20% | 16% | 64% |
 | 2 | 25,000 DMD | 25,000 DMD | 20% | 40% | 40% |
 
-These examples assume no separate node operator share. They illustrate the allocation proportions, not a guaranteed amount of DMD earned. Each delegator's portion is proportional to their stake within the pool. See [Node operator share](#d63-node-operator-share) for the operator allocation.
+These examples assume no separate node operator share. They illustrate the allocation proportions, not a guaranteed amount of DMD earned. Each delegator's portion is proportional to their stake within the pool. See [Node Operator Share](#d63-node-operator-share) for the operator allocation.
 
 ### D.6.3 Node operator share
 
@@ -292,5 +292,5 @@ Registered validator pool owners exercise the pool's voting rights, with voting 
 
 Delegators can review public voting activity and choose a different pool. Moving stake follows the applicable unstaking and locking rules; it is not always an immediate switch or a change completed automatically at the next epoch.
 
-The [DAO section](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization) describes proposal types, participation requirements, approval thresholds, and the voting process. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides the interfaces for staking and governance participation.
+The [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) describes proposal types, participation requirements, approval thresholds, and the voting process. The [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI) provides the interfaces for staking and governance participation.
 
