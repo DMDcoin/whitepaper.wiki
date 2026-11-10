@@ -17,11 +17,11 @@
 
 ### User Guides
 
-- [Diamond UI and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/Diamond-UI-User-Guide-and-Wallet-Compatibility)
+- [Diamond UI User Guide and Wallet Compatibility](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility)
 - [Claiming DMDv4 Coins](https://github.com/DMDcoin/whitepaper/wiki/I.-Claiming-v4-Coins-User-Guide)
 - [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide)
-- [Contract Upgrade Proposals](https://github.com/DMDcoin/whitepaper/wiki/O.-Contract-Upgrade-Proposal-Guide)
-- [Participating in the DMD Ecosystem](https://github.com/DMDcoin/whitepaper/wiki/M.-How-to-participate-in-the-DMD-ecosystem)
+- [Contract Upgrade Proposal Guide](https://github.com/DMDcoin/whitepaper/wiki/O.-Contract-Upgrade-Proposal-Guide)
+- [Participating in the DMD Ecosystem](https://github.com/DMDcoin/whitepaper/wiki/M.-Participating-in-the-DMD-Ecosystem)
 
 ### References
 
