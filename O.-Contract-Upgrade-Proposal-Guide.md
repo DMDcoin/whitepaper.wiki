@@ -6,7 +6,7 @@ Contract Upgrade proposals use **High Majority** approval. The voting thresholds
 
 Before creating a proposal, prepare the target contract address, the relevant contract ABI, the function to call, and its arguments. Confirm that the proposed action is supported by the target contract and its governance permissions. Creating a proposal does not require ownership of a validator pool.
 
-Use [Diamond UI on mainnet](https://ui.bit.diamonds/) for mainnet proposals. The separate [testnet interface](https://testnet-ui.bit.diamonds/) is available for testing. Contract addresses and configuration must correspond to the selected network. Keep enough DMD in the submitting wallet for the applicable proposal fee and transaction gas fees.
+Use [Diamond UI Mainnet](https://ui.bit.diamonds/) for mainnet proposals. The separate [Diamond UI Testnet](https://testnet-ui.bit.diamonds/) is available for testing. Contract addresses and configuration must correspond to the selected network. Keep enough DMD in the submitting wallet for the applicable proposal fee and transaction gas fees.
 
 Outstanding proposals from previous voting phases must be finalized before new proposals can be submitted. Any participant can finalize a proposal; finalization and execution are separate operations.
 
@@ -18,7 +18,7 @@ Outstanding proposals from previous voting phases must be finalized before new p
 4. **Verify the encoded call.** Decode the calldata with the same ABI and check that the function and every argument match the intended action. Confirm the target address separately: the calldata does not identify the contract to which it will be sent.
 5. **Review the expected effect.** Test or simulate the intended call in an appropriate environment, accounting for execution through the DAO and the target's access permissions. Successful encoding alone does not establish that the call is authorized or will execute successfully.
 
-The proposal description should explain the purpose, affected contracts, expected outcome, and supporting technical material. Reviewers must be able to compare that explanation with the actual target and calldata. Follow the existing [Contract Upgrade guidance in DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g2-proposal-types).
+The proposal description should explain the purpose, affected contracts, expected outcome, and supporting technical material. Reviewers must be able to compare that explanation with the actual target and calldata. Follow the existing [Proposal Types](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g2-proposal-types).
 
 ## O.3 Submitting the Proposal
 
@@ -56,6 +56,6 @@ After execution, check the transaction result and the affected contract state to
 
 For a standard ABI-encoded function call, calldata consists of a **4-byte function selector** followed by the **encoded arguments**. The selector is derived from the first four bytes of the Keccak-256 hash of the canonical function signature. This signature includes the function name and parameter types, without argument names or spaces; for example, `upgrade(address)`.
 
-In standard ABI encoding, an address is a 20-byte value encoded in a 32-byte word. Dynamic arguments such as strings and byte arrays use offsets, lengths, and padding. Use an ABI encoder rather than manually concatenating these values. The [Solidity ABI specification](https://docs.soliditylang.org/en/latest/abi-spec.html) provides the complete encoding rules.
+In standard ABI encoding, an address is a 20-byte value encoded in a 32-byte word. Dynamic arguments such as strings and byte arrays use offsets, lengths, and padding. Use an ABI encoder rather than manually concatenating these values. The [Solidity ABI Specification](https://docs.soliditylang.org/en/latest/abi-spec.html) provides the complete encoding rules.
 
 ABI-aware libraries such as **Ethers.js** and **Web3.js**, and development environments such as **Remix** and **Hardhat**, can support call preparation and testing. Use the API and documentation for the installed tool version. A graphical interface can simplify data entry, but the target address, ABI, function, arguments, and execution permissions still require technical review.
