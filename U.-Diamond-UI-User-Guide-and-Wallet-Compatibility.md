@@ -1,4 +1,4 @@
-This guide covers Diamond UI staking and pool-management workflows, followed by wallet compatibility reports. For an overview of the application, see [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
+This guide covers Diamond UI staking, pool management, governance access, and DMD name workflows, followed by wallet compatibility reports. For an overview of the application, see [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
 
 ## U.1 Connect and Access the Interface
 
@@ -18,6 +18,8 @@ The application can also run locally with a configured DMD RPC endpoint, includi
 Your profile provides account and pool information, including your name where available, stake, delegations to other pools, delegates to your pool, Bonus Score, governance voting weight, and any configured node operator share. Network views provide epoch and network statistics and access to DAO information.
 
 Open **Validators** to review pools. A pool's detailed view includes its address or name, validator node address, public key, stake and delegation information, status, score, connectivity reports, and available histories. Governance history is available through the DAO module.
+
+The DAO module provides proposal submission, voting, history, finalization, and execution. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the rules and the [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for the workflow.
 
 **Connectivity Report (CR)** indicates how many other active validators have reported connectivity problems with the validator.
 
@@ -108,13 +110,85 @@ For example, if your stake is **500 DMD** and your allocated reward is **10 DMD*
 
 <a id="governance-and-names"></a>
 
-## U.7 Governance and Names
+## U.7 Manage DMD Names
 
-The DAO module provides proposal submission, voting, history, finalization, and execution. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the rules and the [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for the workflow.
+Diamond UI provides registration and management of human-readable DMD names. For ownership rules, name format, fees, validity, and moderation, see [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System). A displayed name identifies an associated address in supported views; review the address and transaction details before confirming an operation.
 
-Human-readable names are managed through the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System). A displayed name identifies an associated address in supported views; transaction details should still be reviewed before confirmation.
+### U.7.1 Find a Name
 
-<a id="wallet-compatibility"></a>
+Use the name-search field on **Home**, open **DMD Ecosystem → DMD Names** from the header, or open **My DMD Names** from your profile.
+
+1. Enter the desired name in the search field; the interface displays the `.dmd` suffix separately.
+2. Select **Search** to check the name.
+3. Review its availability. For a registered name, open its name page to inspect ownership and history. For an available name, proceed to registration.
+
+The **DMD Names** catalogue also supports searching the list by name or owner address, filtering, and sorting. This catalogue search is separate from the availability search used to register a new name.
+
+### U.7.2 Register a Name
+
+1. Connect the wallet that will own the name and check its network and account.
+2. Search for an available name and select **Register name**.
+3. In the **Create** dialog, review the name, minting fee, estimated gas fee, and total estimated cost.
+4. Review the information about activation. If the address has no active name, the new name is activated automatically. If it already has an active name, the new name is created but remains inactive until you activate it; the current active name is unchanged.
+5. Select **Confirm & Create**, then review and confirm the transaction in your wallet.
+6. After confirmation, open **My DMD Names** to review the registered name.
+
+Keep enough unstaked DMD in the wallet for the minting fee and gas. Use the current fee shown by the interface rather than assuming the initial minting-fee value still applies.
+
+### U.7.3 Review and Manage Owned Names
+
+Open your profile and select **My DMD Names**. The page shows the active name, the number of owned names, names nearing expiration, and an **Owned names** table with status, expiration, and last-action information.
+
+Use **Manage** for the actions available to a name. Select the name or **History** to open its history page. The history view includes the creator, creation time, current owner, activation timeline, ownership transfers, and links to transactions in the explorer.
+
+### U.7.4 Change the Active Name
+
+An address can own multiple names, but only one can be its public active name at a time.
+
+1. Open **My DMD Names** and locate the owned name you want to use.
+2. Open its **Manage** menu and choose the available activation action.
+3. Review the selected name and the applicable activation fee and gas before confirming in your wallet.
+4. After confirmation, check the active-name information.
+
+See [Activation Fee](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r42-activation-fee) for the fee schedule when changing the active name.
+
+### U.7.5 Renew a Name
+
+1. In **My DMD Names**, open **Manage → Renew** for the name.
+2. Review the current expiration date, the keep-alive action, and estimated gas cost.
+3. Select **Confirm & Renew**, then review and confirm the transaction in your wallet.
+4. Check the updated expiration after confirmation.
+
+Renewal sends a keep-alive transaction and resets the 10-year validity window from the time of confirmation. It can be performed before the final year; there is no need to wait for an expiration reminder.
+
+### U.7.6 Transfer a Name
+
+1. In **My DMD Names**, open **Manage → Transfer** for the name.
+2. Enter and verify the recipient's wallet address.
+3. Review the transfer fee, estimated gas fee, and total estimated cost.
+4. Select **Confirm & Transfer**, then review and confirm the transaction in your wallet.
+5. After confirmation, check the updated ownership and transfer history. The transferred name is removed from your owned-name list.
+
+Diamond UI includes the mandatory transfer fee. A standard NFT transfer through another wallet or marketplace fails unless that application implements the required fee mechanism. See [Transfer Fee and Application Compatibility](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r43-transfer-fee-and-application-compatibility).
+
+### U.7.7 Report a Name
+
+1. Open the name's history page and select **Report Username**. A report action is also available in the name catalogue.
+2. Enter a description of the issue. Add supporting links or transaction references in **Evidence** if relevant.
+3. Select **Submit report** to open a prepared email to the moderation team.
+4. Review and send the email through your email application.
+
+Submitting a report requests team review; it does not immediately hide the name or initiate a DAO vote. See [Moderation and Display Filtering](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r6-moderation-and-display-filtering) for the distinction between hosted UI filtering and DAO-governed blacklisting.
+
+### U.7.8 Configure Website and Email Settings
+
+**DNS integration is in the final stages of implementation.** The following describes the agreed workflow once the feature is available; it is not an instruction to use controls already present in every release.
+
+From the owned name's management area, the owner will be able to configure a website target and an email forwarding destination. The website target can be an IP address (A record) or a domain/hostname (CNAME), with only one website target active at a time. Email forwarding sends messages to an existing email address and does not create a mailbox.
+
+Creating, updating, or removing settings requires a wallet-confirmed on-chain transaction and gas. The DNS synchronization service then applies the change through the external provider, so the blockchain confirmation and the visible DNS update do not necessarily occur at the same time.
+
+After an ownership transfer, previous DNS and email settings are cleared and the new owner can configure their own. See [DNS and Email Integration](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r7-dns-and-email-integration) for synchronization, moderation, and service details.
 
 ## U.8 Wallet Compatibility
 
