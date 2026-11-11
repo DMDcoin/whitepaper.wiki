@@ -31,7 +31,7 @@ The DAO supports the following proposal types. Low Majority and High Majority re
 
 **Low Majority Fill** is a subtype of Contract Upgrade used to replenish the Low Majority Contract for Open Proposal funding. It follows High Majority approval rules.
 
-DAO Names Moderation connects governance to the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#moderation-and-ui-filtering). Approved moderation decisions govern name restrictions and filtering in the hosted interface; the Naming System section explains their scope and local-interface filtering preferences.
+DAO Names Moderation connects governance to the [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System#r6-moderation-and-display-filtering). Approved moderation decisions govern name restrictions and filtering in the hosted interface; the Naming System section explains their scope and local-interface filtering preferences.
 
 Contract Upgrade proposals require review of the target contract and executable call data, as well as the proposal description. The [Contract Upgrade Proposal Guide](https://github.com/DMDcoin/whitepaper/wiki/O.-Contract-Upgrade-Proposal-Guide) covers technical preparation. The existing upgrade guidance advises against approving Contract Upgrade proposals using the CREATE2 opcode. The executable action must be reviewed independently of its description.
 
