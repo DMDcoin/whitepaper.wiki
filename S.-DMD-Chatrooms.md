@@ -1,6 +1,32 @@
-## **S.1 Overview**
+This section outlines the proposed DMD Chatrooms feature: public on-chain discussions, posting permissions, moderation, and planned user flows.
 
 > **Status: Planned roadmap feature — not yet implemented.** This section describes the proposed DMD Chatrooms functionality and its use cases. Phase 1 and Phase 2 are planned development stages, not currently available features. Open questions and example parameter values remain subject to implementation decisions.
+
+**On this page**
+
+- [Overview](#s1-overview)
+  - [Purpose and Philosophy](#purpose-and-philosophy)
+  - [Privacy & Censorship Resistance](#privacy--censorship-resistance)
+  - [Phase 1: Core Use Cases](#phase-1-core-use-cases)
+  - [Technical Rules and Spam Protection](#technical-rules-and-spam-protection)
+  - [Technical Considerations](#technical-considerations)
+  - [Phase 2: Expanded Features](#phase-2-expanded-features)
+  - [UI/UX Design Insights](#uiux-design-insights)
+  - [Cost and Incentive Design](#cost-and-incentive-design)
+  - [Room Types & Rules (1st phase)](#room-types--rules-1st-phase)
+  - [Front-End Behavior (Diamond UI)](#front-end-behavior-diamond-ui)
+- [Use Cases](#s2-use-cases)
+  - [Use Case 1: Create Proposal-Linked Chatroom](#use-case-1-create-proposal-linked-chatroom)
+  - [Use Case 2: Post in Proposal-Linked Room](#use-case-2-post-in-proposal-linked-room)
+  - [Use Case 3: Read Proposal Chatroom](#use-case-3-read-proposal-chatroom)
+  - [Use Case 4: General Validator Chatroom Access](#use-case-4-general-validator-chatroom-access)
+  - [Use Case 5: Create Validator Blog](#use-case-5-create-validator-blog)
+  - [Use Case 6: Post in Validator Blog](#use-case-6-post-in-validator-blog)
+  - [Use Case 7: Blacklisted Chat Rooms](#use-case-7-blacklisted-chat-rooms)
+  - [Use Case 8: Hide Specific Messages from Display](#use-case-8-hide-specific-messages-from-display)
+  - [(Phase 2) Use Case 9: Create Custom Chatroom](#phase-2-use-case-9-create-custom-chatroom)
+
+## **S.1 Overview**
 
 ### **Purpose and Philosophy**
 
