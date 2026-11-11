@@ -1,5 +1,29 @@
 This guide covers Diamond UI staking, pool management, governance access, and DMD name workflows, followed by wallet compatibility reports. For an overview of the application, see [Diamond UI](https://github.com/DMDcoin/whitepaper/wiki/H.-Diamond-UI).
 
+**On this page**
+
+- [Connect and Access the Interface](#u1-connect-and-access-the-interface)
+- [Review Your Profile and Validator Pools](#u2-review-your-profile-and-validator-pools)
+- [Create and Manage a Pool](#u3-create-and-manage-a-pool)
+  - [Create a Pool](#u31-create-a-pool)
+  - [Configure a Node Operator Share](#u32-configure-a-node-operator-share)
+  - [Remove a Pool](#u33-remove-a-pool)
+- [Delegate DMD](#u4-delegate-dmd)
+- [Withdraw Stake](#u5-withdraw-stake)
+- [Understand Automatically Restaked Rewards](#u6-understand-automatically-restaked-rewards)
+- [Manage DMD Names](#u7-manage-dmd-names)
+  - [Find a Name](#u71-find-a-name)
+  - [Register a Name](#u72-register-a-name)
+  - [Review and Manage Owned Names](#u73-review-and-manage-owned-names)
+  - [Change the Active Name](#u74-change-the-active-name)
+  - [Renew a Name](#u75-renew-a-name)
+  - [Transfer a Name](#u76-transfer-a-name)
+  - [Report a Name](#u77-report-a-name)
+  - [Configure Website and Email Settings](#u78-configure-website-and-email-settings)
+- [Wallet Compatibility](#u8-wallet-compatibility)
+  - [Test Results and Community Reports](#u81-test-results-and-community-reports)
+  - [Maintaining the Test Record](#u82-maintaining-the-test-record)
+
 ## U.1 Connect and Access the Interface
 
 1. Open [Diamond UI Mainnet](https://ui.bit.diamonds/) or the separate [Diamond UI Testnet](https://testnet-ui.bit.diamonds/).
@@ -7,7 +31,7 @@ This guide covers Diamond UI staking, pool management, governance access, and DM
 3. Confirm that the wallet is connected to the intended DMD network and account. Keep DMD available in the account for transaction gas fees in addition to the amount being staked.
 4. Review requested transactions in the wallet before confirming them. The interface updates after the transaction is processed.
 
-Wallet support varies by platform and operation. See the [Wallet Compatibility](#u8-wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
+Wallet support varies by platform and operation. See [Wallet Compatibility](#u8-wallet-compatibility) below. WalletConnect connects the interface to a compatible wallet; it is not a wallet itself.
 
 The application can also run locally with a configured DMD RPC endpoint, including a user's own node. This requires access to the network and a working endpoint. Hosted statistics and other external services may remain unavailable independently of core contract interactions.
 
@@ -39,7 +63,7 @@ Use the available filters to review candidates and pools you have staked on. **E
 
 ### U.3.1 Create a Pool
 
-1. Prepare a synchronized validator node and its required configuration. The [Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators) describe the prerequisites.
+1. Prepare a synchronized validator node and its required configuration. See [Validators](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d62-validators) for the prerequisites.
 2. Connect the wallet that will own the pool and open your profile.
 3. Select **Create a pool**.
 4. Enter the owner stake and the requested node public key. The minimum owner stake described in the Whitepaper is **10,000 DMD**; the contract and interface determine the applicable requirement.
@@ -106,7 +130,7 @@ Available actions depend on your balance and the pool's state. Owner withdrawals
 
 Allocated rewards are added directly to staked balances. They follow the staking withdrawal rules rather than being held in a separate reward account.
 
-For example, if your stake is **500 DMD** and your allocated reward is **10 DMD**, the resulting staked balance is **510 DMD**. This is an arithmetic illustration, not a promised reward or rate of return. The [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) explain allocation and eligibility.
+For example, if your stake is **500 DMD** and your allocated reward is **10 DMD**, the resulting staked balance is **510 DMD**. This is an arithmetic illustration, not a promised reward or rate of return. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) for allocation and eligibility.
 
 <a id="governance-and-names"></a>
 
