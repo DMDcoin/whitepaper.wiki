@@ -1,3 +1,18 @@
+This section introduces DMD Diamond’s network features and the ways coin holders, delegators, validator pool owners, and node operators participate. It explains the role of smart contracts and cooperative consensus, followed by validator eligibility, availability, rewards, and governance participation.
+
+**On this page**
+
+- [Mission](#d1-mission)
+- [Features and Benefits](#d2-features-and-benefits)
+  - [Protocol-Level Front-Running Mitigation](#d21-protocol-level-front-running-mitigation)
+- [Interoperability and Migration for DApps](#d3-interoperability-and-migration-for-dapps)
+- [Smart Contract Support](#d4-smart-contract-support)
+- [Secure Consensus](#d5-secure-consensus)
+- [Network Participants](#d6-network-participants)
+  - [Coin Holders & Wallets](#d61-coin-holders--wallets)
+  - [Validators](#d62-validators)
+  - [Node Operator Share](#d63-node-operator-share)
+- [Governance](#d7-governance)
 
 ## D.1 **Mission**
 
@@ -93,7 +108,7 @@ At the current minimum owner stake of 10,000 DMD, the maximum supply of 4,380,00
 
 Active pools that meet the reward conditions receive epoch rewards, which are then allocated between the pool owner, any configured operator, and delegators. Unavailability or failures during validator preparation can affect rewards, Bonus Score, and eligibility for subsequent selection. Recovery and any temporary restrictions follow the relevant protocol procedures rather than a guaranteed return after a fixed number of epochs.
 
-For details, see [Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e2-node-selection-through-posdao), [validator rewards](#d625-validator-reward), and the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
+For details, see [Node Selection Through POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e2-node-selection-through-posdao), [Validator Reward](#d625-validator-reward), and the [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System).
 
 ## D.6 Network Participants
 
@@ -219,7 +234,7 @@ Delegation contributes to the pool's total stake and selection weight. Delegator
 
 **Rewards and accountability**
 
-Reward distribution is separate from selection. Once a pool qualifies for rewards, its allocation follows the [pool reward rules](#d625-validator-reward). Delegators receive their share of the stake-proportional allocation; they do not receive a guaranteed reward merely because their pool is eligible for selection. Validators must maintain availability and complete their required duties.
+Reward distribution is separate from selection. Once a pool qualifies for rewards, its allocation follows the rules described in [Validator Reward](#d625-validator-reward). Delegators receive their share of the stake-proportional allocation; they do not receive a guaranteed reward merely because their pool is eligible for selection. Validators must maintain availability and complete their required duties.
 
 ### D.6.2.4 Abandoned validator handling
 
