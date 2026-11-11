@@ -54,7 +54,7 @@ Active and Standby pools form the Eligible Candidates group. Selection combines 
 
 The DAO module provides access to proposals, voting, results, and proposal history. Eligible pool owners vote through their governance accounts, while delegators participate indirectly through their choice of pool. The interface also exposes finalization and execution actions when permitted by the proposal's state. The governing rules are described in [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
 
-The DMD Naming System associates human-readable names with addresses in supported interface views. Its registration, ownership, activation, and moderation rules are described in [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System).
+The DMD Naming System associates human-readable names with addresses in supported interface views. Its registration, ownership, activation, and moderation rules are described in [DMD Naming System](https://github.com/DMDcoin/whitepaper/wiki/R.-DMD-Naming-System). For step-by-step instructions, see [Manage DMD Names](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u7-manage-dmd-names).
 
 <a id="h3-dmd-key-management-tools-compatibility-with-diamond-ui"></a>
 
