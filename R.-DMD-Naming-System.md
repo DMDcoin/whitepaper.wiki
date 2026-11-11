@@ -1,244 +1,112 @@
-## **R.1 Overview**
+## R.1 Overview
 
-The DMD Naming System introduces decentralized identity and human-readable addressing to the DMD Diamond blockchain.
+The DMD Naming System provides human-readable names for addresses and identities within the DMD Diamond ecosystem. A registered name, such as `alice.dmd`, is represented by an ERC-721 NFT, with ownership and history recorded on-chain.
 
-It allows users to register unique usernames as NFTs (ERC-721) linked to wallet addresses. These names can function as:
+Names serve as wallet aliases and identifiers in supported ecosystem applications, including Diamond UI and chat services. DNS integration extends their use to websites and email services, as described below.
 
-- wallet aliases
-- chat handles
-- DNS-compatible identifiers
-- identity anchors across DMD ecosystem tools
+Diamond UI provides name search, registration, activation, renewal, ownership transfers, and history. For step-by-step instructions, see [Manage DMD Names](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u7-manage-dmd-names).
 
-Each name is fully owned on-chain, transferable, and verifiable.
+## R.2 Ownership and Active Names
 
----
+An address can own multiple name NFTs, but only one name can be active for that address at a time. The active name is the public name associated with the address in supported views. Ownership and active-name selection are separate: owning several names does not make all of them active. When an address already has an active name, registering another name leaves the new name inactive until the owner activates it. The existing active name remains unchanged.
 
-## **R.2 Key Features**
+Names can be transferred to another address subject to the mandatory transfer fee. On-chain records provide verifiable information about the creator, creation time, ownership transfers, active-name changes, and related transactions.
 
-### Usernames as NFTs
+DMD also supports recognition of names registered natively on Ethereum through its naming integration. This does not imply reciprocal recognition of DMD names by Ethereum applications, which requires integration on their side.
 
-Each registered name is minted as an ERC-721 NFT, ensuring:
+## R.3 Registration and Name Format
 
-- uniqueness
-- transferable ownership
-- verifiable on-chain history
+Registration checks name availability and format before minting the name NFT. The following rules apply to the name itself, excluding the displayed `.dmd` suffix.
 
-### Single Active Name per Address
-
-Users can own multiple addresses, and each address can have several names. But only one name per address can be set as “active.”
-
-The active name is publicly associated with the address.
-
-### Fee Model
-
-Registering a username requires the following fees in addition to network gas fees:
-
-| Fee Type | Purpose |
+| Rule | Requirement |
 |---|---|
-| Minting Fee | Payment required to create the username NFT |
-| Activation Fee | Paid when switching the active username |
-| Transfer Fee | Paid when the NFT is transferred to another wallet |
+| Length | 2–63 characters |
+| Characters | Lowercase letters `a–z`, digits `0–9`, and hyphens `-` |
+| Hyphens | Cannot appear at the beginning or end, or consecutively |
+| Excluded characters | Spaces, underscores, periods, and other special symbols |
+| Case | Names are case-insensitive and stored in lowercase; uppercase characters are not part of the stored name format |
 
-#### Minting Fee
+## R.4 Fees and Governance
 
-The Minting Fee represents the economic cost of creating a username NFT.
+Name operations require network gas fees. Minting, changing the active name, and transferring ownership also follow the fee rules below. The current minting fee is a governance parameter; its initial default is not a statement of the current fee.
 
-Initial default value:
+### R.4.1 Minting Fee
 
-```text
-5 DMD
-```
+The initial minting fee was **5 DMD**. The economic target is approximately **USD 10** per registration, with adjustments made through DAO governance rather than an automatic fixed-dollar conversion.
 
-The system aims to maintain a ~$10 equivalent price for registering a name.
+The permitted minting-fee values, in DMD, are:
 
-Because the token price fluctuates, the minting fee is governed through DAO ecosystem parameters.
+`0.078125, 0.15625, 0.3125, 0.625, 1.25, 2.5, 5, 10, 20, 40`
 
-DAO governance can modify the fee using the following steps:
+Community members can propose an adjustment when the DMD-denominated fee diverges from the target. Minting fees are transferred to the Reinsert Pot. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for parameter-change proposals and voting rules.
 
-```text
-0.078125 0.15625 0.3125 0.625 1.25 2.5 5 10 20 40
-```
+### R.4.2 Activation Fee
 
-If the price deviates significantly from the target, the community may submit a proposal to adjust the parameter.
+The activation fee depends on how many times an address has changed its active name and is calculated as a percentage of the minting fee.
 
-All minting fees are transferred to the Reinsert Pot.
-
-#### Activation Fee
-
-Activation fees are calculated as a percentage of the Minting Fee.
-
-| Activation Event | Fee |
+| Activation event | Fee, excluding gas |
 |---|---|
-| First activation | Free (gas only) |
-| 1st change | 10% of minting fee |
-| 2nd change | 20% of minting fee |
-| 3rd & later | 30% of minting fee |
+| First activation | Free |
+| First change | 10% of the minting fee |
+| Second change | 20% of the minting fee |
+| Third and subsequent changes | 30% of the minting fee |
 
-All activation fees are transferred to the Reinsert Pot.
+Activation fees are transferred to the Reinsert Pot.
 
-#### Transfer Fee
+### R.4.3 Transfer Fee and Application Compatibility
 
-The Transfer Fee is enforced directly at the NFT smart contract level and is required for every successful username transfer.
+Every successful name transfer requires a fee of **10% of the minting fee**, in addition to gas. This requirement is enforced by the NFT smart contract, regardless of the interface used.
 
-The Diamond UI is aware of this logic and automatically includes the required Transfer Fee when performing transfers.
+Diamond UI automatically includes the required transfer fee. A standard NFT transfer through a wallet or marketplace that does not implement this fee mechanism fails at the contract level. Third-party applications can support transfers or trading only by integrating the required transfer-fee logic; ERC-721 support alone is insufficient.
 
-Third-party applications, wallets, or NFT marketplaces can also support transfers if they implement the required fee logic correctly.
+## R.5 Validity and Renewal
 
-If a transfer attempt is made through a tool that does not support the required Transfer Fee mechanism, the transaction will fail at the smart contract level.
+Names have a **10-year validity window** under the naming system's inactivity mechanism (Dead Man Switch). The owner can send a keep-alive transaction at any time to restart that window from the time of confirmation.
 
-The Transfer Fee is calculated as a percentage of the Minting Fee.
+If the validity window elapses without the required activity, the name expires and becomes publicly claimable. Diamond UI displays expiration information and provides reminders during the final year. Owners can use **Renew** to submit the keep-alive transaction; see [Renew a Name](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u75-renew-a-name).
 
-| Action | Fee |
+## R.6 Moderation and Display Filtering
+
+### R.6.1 Reports and Hosted UI Filtering
+
+Users can report an inappropriate name to the moderation team through Diamond UI. A report requests review; submitting it does not immediately hide the name or change ownership.
+
+The hosted Diamond UI can hide names through its server-side filtering list and display the associated wallet address instead. This display-level filtering is distinct from DAO-governed blacklisting. Locally hosted UI installations can manage their own display-filtering preferences.
+
+### R.6.2 DAO-Governed Blacklisting
+
+DAO Names Moderation proposals allow the community to decide on name blacklisting. Approved and executed moderation actions add the name to a blacklist that prevents its creation; the hosted UI hides blacklisted names.
+
+See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the applicable voting thresholds and [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for submission, voting, finalization, and execution.
+
+## R.7 DNS and Email Integration
+
+**Status: DNS integration is in the final stages of implementation.** This section describes the agreed functionality; availability in Diamond UI depends on its release.
+
+### R.7.1 Website Targets and Email Forwarding
+
+DNS integration connects a registered name such as `alice.dmd` with the conventional internet subdomain `alice.dmd.domains`.
+
+| Setting | Purpose |
 |---|---|
-| Transfer via Diamond UI | 10% of Minting Fee |
+| A record | Points the subdomain to an IPv4 address |
+| CNAME record | Makes the subdomain an alias of another domain or hostname |
+| Email forwarding | Forwards messages sent to an alias such as `alice@dmd.domains` to the owner's chosen email address |
 
-### Renewal via Dead Man Switch
+Only one website target, A or CNAME, can be active at a time. Email forwarding is a separate setting and does not provide mailbox storage. A CNAME is a DNS alias rather than a web redirect; website hosting and HTTPS configuration remain the responsibility of the owner or hosting provider.
 
-Names remain valid for 10 years from the last interaction by the owning address.
+Basic DNS configuration and email forwarding are provided as free ecosystem services, while changes recorded on-chain require gas. Optional website hosting, dedicated mailboxes, and other paid services are handled separately by external providers.
 
-To retain ownership, the address must send a keep-alive transaction.
+### R.7.2 On-Chain Configuration and Synchronization
 
-If no interaction occurs during the 10-year window:
+Owners manage their settings through Diamond UI. Creating, updating, or removing a configuration submits a transaction to the naming contract, which stores the authoritative settings on the DMD blockchain.
 
-- the name expires
-- the name becomes publicly claimable
+A synchronization service reads those settings and updates the external DNS provider. Diamond UI does not directly modify the provider's records or expose its API credentials. The service is supported by the non-profit DMD Diamond Association, with DNS infrastructure operated by an external provider.
 
-The Diamond UI will provide reminders during the final year.
+A synchronization interval of approximately 15 minutes has been proposed. This is not a guaranteed propagation time: synchronization and DNS caching can delay when changes become visible.
 
-A DMD name owner can trigger the keep-alive transaction anytime he wants so that the 10-years counter starts from that point once again.
+### R.7.3 Ownership Changes and Moderation
 
-### Search, Mint and Trade
+When a name changes ownership, its existing website and email forwarding settings are automatically cleared on-chain. The synchronization service removes the corresponding provider configuration, subject to synchronization delays and DNS caching. The new owner can configure fresh settings.
 
-The system includes:
-
-- built-in username availability search
-- format validation
-- on-chain minting via smart contracts
-
-### Fully Transparent History
-
-The system records:
-
-- creator address
-- creation timestamp
-- transaction reference
-- ownership transfers
-- activation/deactivation history
-
-All history is verifiable on-chain.
-
-### DNS Integration (Phase 2)
-
-#### Subdomain Linking
-
-Each username can be linked to a DNS subdomain:
-
-```text
-username.dmd.domains
-```
-
-#### Managed by a Non-Profit
-
-The `.dmd.domains` DNS zone is operated by a non-profit DMD Association supporting the DMD ecosystem.
-
-The DNS infrastructure:
-
-- monitors on-chain records
-- synchronizes DNS configuration automatically
-
-#### Free DNS Records
-
-Basic DNS records supported:
-
-| Record | Purpose |
-|---|---|
-| A Record | Point to a server IP |
-| MX Record | Email routing |
-
-#### Optional Paid Add-Ons
-
-Optional services may be offered by third-party providers:
-
-- web hosting
-- email inbox storage
-- additional storage services
-
-### Moderation and UI Filtering
-
-#### DAO-Governed Blacklisting
-
-Community members can submit proposals to blacklist inappropriate names.
-
-If approved:
-
-- the name is added to a not-creatable blacklist
-- server-hosted UI hides the name
-
-#### UI Filtering
-
-Server-hosted Diamond UI uses:
-
-```text
-hidden_names.json
-```
-
-Hidden names:
-
-- are not displayed
-- the wallet address is shown instead
-
-Local UI installations allow users to manage their own filtering preferences.
-
-### Technical Constraints
-
-#### Username Length
-
-| Rule | Value |
-|---|---|
-| Minimum length | 2 characters |
-| Maximum length | 63 characters |
-
-#### Allowed Characters
-
-Only characters allowed in domain names are permitted:
-
-```text
-a-z
-0-9
-hyphen (-)
-```
-
-Hyphen rules:
-
-- cannot start the name
-- cannot end the name
-- cannot appear consecutively
-
-#### Disallowed Characters
-
-Not allowed:
-
-- uppercase letters
-- special symbols
-- spaces
-- underscores
-- periods (`.`)
-
-#### Case Sensitivity
-
-Names are case insensitive.
-
-All names are stored in lowercase.
-
-### Integration with Diamond UI
-
-All name management occurs through Diamond UI, which connects directly to the blockchain.
-
-Users can:
-
-- search names
-- register names
-- activate/deactivate names
-- renew ownership
-- view history
-- transfer names
+Names on the server-side hidden or blocked list are not published to DNS. If a previously published name is subsequently blocked, its existing DNS records are removed through synchronization. This filtering remains separate from DAO-governed name blacklisting.
