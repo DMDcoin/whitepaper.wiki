@@ -1,14 +1,20 @@
+This guide explains how to claim an eligible DMDv4 allocation using a DMDv3 wallet and the claiming application. It covers wallet preparation, signing the claiming message, and submitting the claim to a DMDv4 address.
 
-### I.1 Important information
+**On this page**
+
+- [Important Information](#i1-important-information)
+- [Claiming Steps](#i2-claiming-steps)
+
+## I.1 Important Information
 
 1. Set up a wallet that can accept DMDv4. Any Ethereum-compatible wallet can accept DMDv4.
 2. V3 coins have 1to1 value to V4 coins, so for every 1 DMD from the version 3 you will get 1 DMD from the version 4.
 3. You need to connect a DMD v4 address to interact with the dapp, but it is not necessary to claim to the wallet from which you’ve logged in. Please note, that we highly recommend to make sure, that you have access to the wallet you claim the coins to, and you control the DMD movement. It is possible to claim from different wallet v3 addresses to different v4 address for the single user if there is a necessity.
 4. We recommend copying the v4 address you want to claim to from the wallet management tool in order to avoid differences in the address formats and case-sensitive aspect.
 5. Claimable balance is more than 1 DMD, if you have less, you can’t claim the coins.
-6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins. The link to the [Claiming roadmap](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy#f42-claiming-roadmap).
+6. After the transition, the Diamond DMD team will no longer provide any support for the DMDv3 blockchain. DMDv3 is open source, so it is feasible for anyone who wishes to maintain the legacy code to do so. To eliminate inactive users and lost coins, there will be a claiming period under which the DMDv4 coins need to be claimed in order not to return to the pool of coins. See [Dilution Stages and Redistribution](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy#f52-dilution-stages-and-redistribution).
 7. Claiming UI supports Metamask native wallet, Walletconnect v2, Brave and Coinbase wallets. To view your balance in DMD instead of USD in Metamask, navigate to Settings -> General and enable the 'Show native token as main balance' checkbox.
-8. The v4 address needs to be provided in the EIP-55 address format (Mixed-case checksum address encoding). You can identify if you find mixed cases (abcdef,ABCDEF) in the address format. You can look up the address in https://explorer.bit.diamonds/, it will always show you the correct address format.
+8. The v4 address needs to be provided in the EIP-55 address format (Mixed-case checksum address encoding). You can identify if you find mixed cases (abcdef,ABCDEF) in the address format. You can look up the address in the [DMD Block Explorer](https://explorer.bit.diamonds/), it will always show you the correct address format.
 9. Adding the Network to a Web3 Wallet:
 Use a wallet such as MetaMask or the Brave Browser to connect to the DMD Diamond v4 Network. Any key management system compatible with the Ethereum address format can be used, provided it supports custom network configuration and WalletConnect for interacting with dApps.
 Network Configuration:
@@ -23,7 +29,7 @@ Network Configuration:
 
 `Block Explorer URL: https://explorer.bit.diamonds/`
 
-### I.2 Claiming steps
+## I.2 Claiming Steps
 
 1. Open your v3 Diamond wallet.
 
@@ -61,9 +67,9 @@ IMPORTANT: We can process all Signatures that start with ‘I’. If your signat
 
 8. Do not close the v3 wallet, as the exact copy of the message and the signature is needed to claim the coins.
 
-9. To be able to perform claiming you need a tiny amount of DMD on your Metamask v4 address, please follow the link to get it for the Testnet: http://62.171.133.46:8083/ and for the Mainnet: https://faucet.bit.diamonds/
+9. Your connected DMDv4 wallet needs a small amount of DMD to pay the claiming transaction fee. For mainnet, see the [DMD Mainnet Faucet](https://faucet.bit.diamonds/). For testnet, fund the wallet with test DMD before continuing.
 
-10. Open the claiming tool. Testnet URL: https://testnet-claiming.bit.diamonds/ Mainnet URL: https://claiming.bit.diamonds/
+10. Open the [DMD Mainnet Claiming Application](https://claiming.bit.diamonds/) or, for testing, the [DMD Testnet Claiming Application](https://testnet-claiming.bit.diamonds/).
 **IMPORTANT:** The guide includes screenshots of the previous UI design, which has since been updated to a new appearance. However, the functionality remains unchanged, so the guide is still applicable.
 
 11. Enter your v3 wallet address from which you want to claim. Previously, you have already signed a message from the wallet.
