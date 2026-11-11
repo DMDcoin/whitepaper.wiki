@@ -1,11 +1,19 @@
+Diamond UI is the DMD ecosystem's interface for staking, validator pool management, network information, DAO governance, and human-readable names. It connects users to the network's contracts and public records through a web application.
+
+**On this page**
+
+- [Overview and Access](#h1-overview-and-access)
+- [Staking and Pool Management](#h2-staking-and-pool-management)
+- [Network and Participant Information](#h3-network-and-participant-information)
+- [Governance and Naming](#h4-governance-and-naming)
+- [Wallet Connections and User Resources](#h5-wallet-connections-and-user-resources)
+
 <a id="diamond-ui"></a>
 <a id="h1-general-information"></a>
 <a id="h11-system-overview"></a>
 <a id="h21-accessing-the-staking-platform"></a>
 
 ## H.1 Overview and Access
-
-Diamond UI is the DMD ecosystem's interface for staking, validator pool management, network information, DAO governance, and human-readable names. It connects users to the network's contracts and public records through a web application.
 
 The [Diamond UI Mainnet](https://ui.bit.diamonds/) provides access to the live DMD network. A separate [Diamond UI Testnet](https://testnet-ui.bit.diamonds/) supports testing. Public information can be viewed without connecting a wallet; transactions require a connected account and wallet confirmation.
 
