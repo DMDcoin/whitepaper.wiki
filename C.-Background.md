@@ -1,3 +1,10 @@
+This section outlines the industry challenges that shaped DMD Diamond and traces the project’s development from its launch in 2013 to the v4 mainnet. It provides the background for the network features, technical architecture, coin economy, and governance described in the following sections.
+
+**On this page**
+
+- [Industry Challenges](#c1-industry-challenges)
+- [The DMD Diamond Blockchain's History](#c2-the-dmd-diamond-blockchains-history)
+
 ## **C.1 Industry Challenges**
 
 Blockchains enable digital asset transfers and programmable applications without relying on a single operator. Their usefulness depends on how they address practical questions of security, transaction execution, participation, and long-term maintenance. These questions shaped the development of DMD Diamond v4:
@@ -22,7 +29,7 @@ DMD Diamond v2, released in April 2014, addressed the early staking implementati
 
 DMD Diamond v3 moved from hybrid PoW/PoS to a PoS and masternode architecture and refined the reward reduction schedule. This generation expanded the role of node operators, but the project's ambition to support a broader range of applications required a different technical foundation.
 
-DMD Diamond v4 mainnet launched on October 13, 2025. It introduced an EVM-compatible environment based on an adapted OpenEthereum client, replacing the earlier Bitcoin-derived architecture. [HoneyBadgerBFT (HBBFT)](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e32-honey-badger-bft-protocol) provides cooperative consensus, while [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technology#e2-node-selection-through-posdao) selects the active validator set through stake-based rotation. Together, these mechanisms replace the former masternode model and support the network's approach to transaction finality and protocol-level front-running mitigation.
+DMD Diamond v4 mainnet launched on October 13, 2025. It introduced an EVM-compatible environment based on an adapted OpenEthereum client, replacing the earlier Bitcoin-derived architecture. [HoneyBadgerBFT (HBBFT)](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e32-honey-badger-bft-protocol) provides cooperative consensus, while [POSDAO](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e2-node-selection-through-posdao) selects the active validator set through stake-based rotation. Together, these mechanisms replace the former masternode model and support the network's approach to transaction finality and protocol-level front-running mitigation.
 
 **Evolution of DMD Diamond**
 
@@ -35,6 +42,6 @@ DMD Diamond v4 mainnet launched on October 13, 2025. It introduced an EVM-compat
 
 DMD Diamond builds on open-source work, adapting components to its own network requirements. The consensus protocol's research foundation is described in [The Honey Badger of BFT Protocols](https://eprint.iacr.org/2016/199) by Andrew Miller, Yu Xia, Kyle Croman, Elaine Shi, and Dawn Song.
 
-The v4 [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Blockchain-Coin-Economy) supports ongoing rewards through the Delta Pot and Reinsert Pot without increasing the maximum supply of 4,380,000 DMD. Transaction fees and defined categories of unclaimed or abandoned allocations return to circulation under protocol rules. These mechanisms extend the project's focus on long-term network incentives.
+The v4 [coin economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) supports ongoing rewards through the Delta Pot and Reinsert Pot without increasing the maximum supply of 4,380,000 DMD. Transaction fees and defined categories of unclaimed or abandoned allocations return to circulation under protocol rules. These mechanisms extend the project's focus on long-term network incentives.
 
-The [DAO](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization) provides on-chain processes for community funding, network parameter changes, and smart contract upgrades. It formalizes the community's role in the network's continued development, carrying forward the approach established when community members took responsibility for the project after its launch.
+The [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) model provides on-chain processes for community funding, network parameter changes, and smart contract upgrades. It formalizes the community's role in the network's continued development, carrying forward the approach established when community members took responsibility for the project after its launch.
