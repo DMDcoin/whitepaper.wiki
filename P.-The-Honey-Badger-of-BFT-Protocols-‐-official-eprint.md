@@ -1,5 +1,26 @@
+This reference section reproduces *The Honey Badger of BFT Protocols*, the research paper underlying HoneyBadgerBFT. It covers the protocol, its assumptions, security analysis, and experimental evaluation. For DMD-specific implementation details, see [Technical Architecture](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture).
+
+*Editorial note: This introduction and navigation are separate from the reproduced paper, which retains its original wording and numbering.*
+
+**On this page**
+
+- [Abstract](#abstract)
+- [Introduction](#1-introduction)
+- [Background and Related Work](#2-background-and-related-work)
+- [The Gap Between Asynchronous and Weakly Synchronous Network Models](#3-the-gap-between-asynchronous-and-weakly-synchronous-network-models)
+- [The HoneyBadgerBFT Protocol](#4-the-honeybadgerbft-protocol)
+- [Implementation and Evaluation](#5-implementation-and-evaluation)
+- [Conclusion](#6-conclusion)
+- [References](#7-references)
+- [Appendix](#appendix)
+  - [Attacking PBFT](#a-attacking-pbft)
+  - [Deferred Proofs](#b-deferred-proofs)
+  - [Asynchronous Binary Byzantine Agreement](#c-asynchronous-binary-byzantine-agreement)
+
+---
+
 # The Honey Badger of BFT Protocols
-_[Link to the initial document](https://eprint.iacr.org/2016/199.pdf)_
+_[Original Paper (PDF)](https://eprint.iacr.org/2016/199.pdf)_
 
 Andrew Miller - University of Illinois, Urbana-Champaign
 
@@ -366,7 +387,7 @@ Figure 9 shows how latency changes with throughput. In contrast to our EC2 exper
 
 In general, messages transmitted over Tor’s relay network tends to have significant and highly variable latency. For instance, during our experiment on 8 parties proposing 16384 transactions per party, a single message can be delayed for 316.18 seconds and the delay variance is over 2208 while the average delay is only 12 seconds. We stress that our protocol did not need to be tuned for such network conditions, as would a traditional eventually-synchronous protocol.
 
-> (*9) https://[metrics.torproject.org/bandwidth.html](metrics.torproject.org/bandwidth.html) as of Nov 10, 2015
+> (*9) https://[metrics.torproject.org/bandwidth.html](https://metrics.torproject.org/bandwidth.html) as of Nov 10, 2015
 
 ![image](https://github.com/user-attachments/assets/45c6e2fc-b65e-4dbd-bcec-b4908046bf2a)
 
