@@ -1,3 +1,23 @@
+This section describes the DMD Naming System, including name ownership, registration, fees, renewal, moderation, and the planned DNS and email integration. Practical instructions are available in [Manage DMD Names](https://github.com/DMDcoin/whitepaper/wiki/U.-Diamond-UI-User-Guide-and-Wallet-Compatibility#u7-manage-dmd-names).
+
+**On this page**
+
+- [Overview](#r1-overview)
+- [Ownership and Active Names](#r2-ownership-and-active-names)
+- [Registration and Name Format](#r3-registration-and-name-format)
+- [Fees and Governance](#r4-fees-and-governance)
+  - [Minting Fee](#r41-minting-fee)
+  - [Activation Fee](#r42-activation-fee)
+  - [Transfer Fee and Application Compatibility](#r43-transfer-fee-and-application-compatibility)
+- [Validity and Renewal](#r5-validity-and-renewal)
+- [Moderation and Display Filtering](#r6-moderation-and-display-filtering)
+  - [Reports and Hosted UI Filtering](#r61-reports-and-hosted-ui-filtering)
+  - [DAO-Governed Blacklisting](#r62-dao-governed-blacklisting)
+- [DNS and Email Integration](#r7-dns-and-email-integration)
+  - [Website Targets and Email Forwarding](#r71-website-targets-and-email-forwarding)
+  - [On-Chain Configuration and Synchronization](#r72-on-chain-configuration-and-synchronization)
+  - [Ownership Changes and Moderation](#r73-ownership-changes-and-moderation)
+
 ## R.1 Overview
 
 The DMD Naming System provides human-readable names for addresses and identities within the DMD Diamond ecosystem. A registered name, such as `alice.dmd`, is represented by an ERC-721 NFT, with ownership and history recorded on-chain.
@@ -77,7 +97,7 @@ The hosted Diamond UI can hide names through its server-side filtering list and 
 
 DAO Names Moderation proposals allow the community to decide on name blacklisting. Approved and executed moderation actions add the name to a blacklist that prevents its creation; the hosted UI hides blacklisted names.
 
-See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance) for the applicable voting thresholds and [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for submission, voting, finalization, and execution.
+See [Voting Weight and Approval Thresholds](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g3-voting-weight-and-approval-thresholds) for the applicable voting thresholds and [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for submission, voting, finalization, and execution.
 
 ## R.7 DNS and Email Integration
 
