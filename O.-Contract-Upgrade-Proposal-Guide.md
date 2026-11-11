@@ -1,5 +1,13 @@
 This guide explains how to prepare and submit a **Contract Upgrade** proposal through Diamond UI and follow it through to execution. The proposal identifies a target contract and an encoded contract call; its description explains the intended change, while the address and calldata define the executable action.
 
+**On this page**
+
+- [Overview and Requirements](#o1-overview-and-requirements)
+- [Preparing the Contract Call](#o2-preparing-the-contract-call)
+- [Submitting the Proposal](#o3-submitting-the-proposal)
+- [Voting, Finalization, and Execution](#o4-voting-finalization-and-execution)
+- [Calldata Reference and Tools](#o5-calldata-reference-and-tools)
+
 ## O.1 Overview and Requirements
 
 Contract Upgrade proposals use **High Majority** approval. The voting thresholds, proposal phases, fees, and execution rules are described in [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
@@ -18,11 +26,11 @@ Outstanding proposals from previous voting phases must be finalized before new p
 4. **Verify the encoded call.** Decode the calldata with the same ABI and check that the function and every argument match the intended action. Confirm the target address separately: the calldata does not identify the contract to which it will be sent.
 5. **Review the expected effect.** Test or simulate the intended call in an appropriate environment, accounting for execution through the DAO and the target's access permissions. Successful encoding alone does not establish that the call is authorized or will execute successfully.
 
-The proposal description should explain the purpose, affected contracts, expected outcome, and supporting technical material. Reviewers must be able to compare that explanation with the actual target and calldata. Follow the existing [Proposal Types](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g2-proposal-types).
+The proposal description should explain the purpose, affected contracts, expected outcome, and supporting technical material. Reviewers must be able to compare that explanation with the actual target and calldata. See [Proposal Types](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g2-proposal-types).
 
 ## O.3 Submitting the Proposal
 
-1. Open **DAO** in [Diamond UI](https://ui.bit.diamonds/) and connect the submitting wallet to the intended network.
+1. Open **DAO** in [Diamond UI Mainnet](https://ui.bit.diamonds/) and connect the submitting wallet to the intended network.
 2. During the proposal phase, select **Create Proposal**, then choose **Contract Upgrade**.
 3. Complete the proposal fields:
 
