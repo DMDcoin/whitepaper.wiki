@@ -1,3 +1,16 @@
+This section explains how DMD is used and distributed within the network’s fixed maximum supply. It covers the genesis allocation, protocol pots, epoch rewards and governance funding, migration from DMDv3, and the redistribution rules for unclaimed allocations and abandoned validator stakes.
+
+**On this page**
+
+- [DMD Coin and Its Uses](#f1-dmd-coin-and-its-uses)
+- [Fixed Supply and Genesis Allocation](#f2-fixed-supply-and-genesis-allocation)
+- [Protocol Pots and Fund Flows](#f3-protocol-pots-and-fund-flows)
+- [Epoch Rewards and Governance Funding](#f4-epoch-rewards-and-governance-funding)
+- [Migration and Unclaimed Allocations](#f5-migration-and-unclaimed-allocations)
+  - [Claiming DMDv4 Allocations](#f51-claiming-dmdv4-allocations)
+  - [Dilution Stages and Redistribution](#f52-dilution-stages-and-redistribution)
+- [Abandoned Validator Stakes](#f6-abandoned-validator-stakes)
+
 <a id="f1-dmd-diamond-blockchain-coin-features"></a>
 
 ## F.1 DMD Coin and Its Uses
@@ -9,7 +22,7 @@ DMD is the native coin of the DMD Diamond blockchain. It is used to transfer val
 - **Staking and network security.** Pool owners commit DMD to validator pools, and coin holders can delegate to those pools. Eligible pools are selected using stake, Bonus Score, and randomness. Pools that meet the reward conditions receive epoch rewards, allocated among owners, delegators, and any configured node operator under the reward rules.
 - **Governance.** Registered validator pool owners vote with weight that includes their own stake and delegated DMD. Delegators participate indirectly through their choice of pool; holding DMD alone does not confer a direct DAO vote.
 
-Staking rewards depend on pool selection, availability, and the applicable reward conditions. The participant roles and reward allocation rules are described in [D.6 Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants).
+Staking rewards depend on pool selection, availability, and the applicable reward conditions. The participant roles and reward allocation rules are described in [Network Participants](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d6-network-participants).
 
 <a id="f2-issuance-of-coins"></a>
 <a id="f21-coins-rollout--supply"></a>
@@ -25,11 +38,11 @@ The genesis allocation distinguishes two purposes:
 
 Creating the supply at genesis does not mean that every coin was immediately available for use. Coins held in protocol pots are released or redistributed under the relevant contract rules. The fixed maximum supply, balances held in those pots, and coins in circulation describe different aspects of the economy.
 
-Earlier DMD versions used block-based issuance schedules. DMD v4 instead funds rewards through epoch allocations from the Delta Pot and Reinsert Pot. Historical per-block rewards and annual issuance estimates should therefore not be read as current v4 reward parameters. The calculation is described in [D.6.2.5 Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward).
+Earlier DMD versions used block-based issuance schedules. DMD v4 instead funds rewards through epoch allocations from the Delta Pot and Reinsert Pot. Historical per-block rewards and annual issuance estimates should therefore not be read as current v4 reward parameters. The calculation is described in [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward).
 
 <a id="f3-network-initiation"></a>
 
-The genesis configuration also established the initial network state and consensus configuration. Network initialization and subsequent validator-set transitions are described in [E.3.2.3 Block Validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e323-block-validation).
+The genesis configuration also established the initial network state and consensus configuration. Network initialization and subsequent validator-set transitions are described in [Block Validation](https://github.com/DMDcoin/whitepaper/wiki/E.-Technical-Architecture#e323-block-validation).
 
 ## F.3 Protocol Pots and Fund Flows
 
@@ -42,13 +55,13 @@ Four protocol pots organize the allocation and redistribution of DMD. These pots
 | **Reinsert Pot** | Returns defined categories of DMD to reward funding. | Transaction fees, 50% of allocations released through claiming dilution, and 50% of transferred abandoned validator stakes. | Funds epoch rewards alongside the Delta Pot. |
 | **Governance Pot** | Funds initiatives and development approved through the DAO. | A DAO-configurable share of epoch rewards, 50% of allocations released through claiming dilution, and 50% of transferred abandoned validator stakes. | Funds approved DAO proposals under the governance rules. |
 
-The reward allocation process is described in [F.4](#f4-epoch-rewards-and-governance-funding). Claiming dilution and abandoned-validator transfers are explained in [F.5](#f5-migration-and-unclaimed-allocations) and [F.6](#f6-abandoned-validator-stakes).
+The reward allocation process is described in [Epoch Rewards and Governance Funding](#f4-epoch-rewards-and-governance-funding). Claiming dilution and abandoned-validator transfers are explained in [Migration and Unclaimed Allocations](#f5-migration-and-unclaimed-allocations) and [Abandoned Validator Stakes](#f6-abandoned-validator-stakes).
 
 ## F.4 Epoch Rewards and Governance Funding
 
 Epoch rewards are funded by the Delta Pot and Reinsert Pot. The contract calculates the allocation using their balances, the epoch duration, the reference validator count, and the number of validators that satisfy the reward conditions. A configurable share of the resulting allocation goes to the Governance Pot; eligible active pools receive the validator portion.
 
-Under the reward parameters described in this Whitepaper, each pot uses a payout divisor of 6,000, the reference validator count is 25, and the standard epoch duration is 12 hours. Shorter epochs reduce the allocation proportionally; longer epochs do not increase it beyond the full-epoch amount. If fewer validators qualify for rewards, their per-pool allocations are not increased to absorb the missing shares. The detailed calculation and eligibility conditions are provided in [D.6.2.5 Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward).
+Under the reward parameters described in this Whitepaper, each pot uses a payout divisor of 6,000, the reference validator count is 25, and the standard epoch duration is 12 hours. Shorter epochs reduce the allocation proportionally; longer epochs do not increase it beyond the full-epoch amount. If fewer validators qualify for rewards, their per-pool allocations are not increased to absorb the missing shares. The detailed calculation and eligibility conditions are provided in [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward).
 
 Within an eligible pool, 20% of its allocated reward forms the upfront owner portion, including any configured node operator payment. The remaining 80% is distributed proportionally to stake, including the owner's stake and delegations. These percentages apply after the Governance Pot allocation. See [Validator Reward](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d625-validator-reward) for the pool reward breakdown.
 
@@ -56,7 +69,7 @@ Reward amounts change as pot balances, epoch duration, and participation change.
 
 <a id="f6-use-of-funds"></a>
 
-**Governance funding and use.** The Governance Pot receives a DAO-configurable share of epoch rewards, together with its share of claiming dilution and abandoned validator stakes. The reward share is initialized at 10%; subsequent changes follow DAO governance. Funds support approved proposals, which may include protocol development, maintenance, ecosystem tools, or other initiatives permitted by the governance rules. Validator pool owners exercise voting rights with weight that includes delegated stake; delegators participate indirectly through their choice of pool. See [G. Decentralized Autonomous Organization](https://github.com/DMDcoin/whitepaper/wiki/G.-Decentralized-Autonomous-Organization).
+**Governance funding and use.** The Governance Pot receives a DAO-configurable share of epoch rewards, together with its share of claiming dilution and abandoned validator stakes. The reward share is initialized at 10%; subsequent changes follow DAO governance. Funds support approved proposals, which may include protocol development, maintenance, ecosystem tools, or other initiatives permitted by the governance rules. Validator pool owners exercise voting rights with weight that includes delegated stake; delegators participate indirectly through their choice of pool. See [DAO Governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance).
 
 <a id="f4-migration-from-dmdv3-to-dmdv4"></a>
 <a id="f5-solving-the-lost-coins-problem-previously-treasure-digging"></a>
@@ -102,6 +115,6 @@ The abandonment mechanism covers both the owner's stake and delegated DMD held i
 - **50% goes to the Reinsert Pot**, supporting future epoch rewards.
 - **50% goes to the Governance Pot**, supporting approved DAO proposals.
 
-Once a pool has been marked as abandoned under this process, staking and withdrawals are unavailable. The Diamond UI provides an action to trigger the transfer and identifies pools already processed. The operational rules are described in [D.6.2.4 Abandoned Validator Handling](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d624-abandoned-validator-handling).
+Once a pool has been marked as abandoned under this process, staking and withdrawals are unavailable. The Diamond UI provides an action to trigger the transfer and identifies pools already processed. The operational rules are described in [Abandoned Validator Handling](https://github.com/DMDcoin/whitepaper/wiki/D.-Network-Features-and-Participation#d624-abandoned-validator-handling).
 
 Claiming dilution and abandoned-validator handling apply to specific contract-held allocations and stakes. They do not recover DMD from arbitrary wallets whose private keys have been lost, and inactivity of an ordinary wallet does not itself trigger these mechanisms.
