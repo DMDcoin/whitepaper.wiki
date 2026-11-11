@@ -1,5 +1,19 @@
 DMD Diamond combines connectivity monitoring, validator scoring, and threshold key generation to support network operation across epochs. Connectivity reports help determine when an epoch should end early, Bonus Score influences validator selection, and key generation prepares the next validator set for consensus.
 
+**On this page**
+
+- [Connectivity Monitoring and Epoch Transitions](#n1-connectivity-monitoring-and-epoch-transitions)
+  - [Connectivity Reports](#n11-connectivity-reports)
+  - [Early Epoch Termination](#n12-early-epoch-termination)
+  - [Validator Set Upscaling](#n13-validator-set-upscaling)
+- [Bonus Score System](#n2-bonus-score-system)
+  - [Score Adjustments](#n21-score-adjustments)
+  - [Calculation Examples](#n22-calculation-examples)
+- [Validator Key Generation](#n3-validator-key-generation)
+  - [Pending Validator Selection](#n31-pending-validator-selection)
+  - [Key Generation Rounds](#n32-key-generation-rounds)
+  - [Failures and Retries](#n33-failures-and-retries)
+
 ## N.1 Connectivity Monitoring and Epoch Transitions
 
 The network monitors validator connectivity to identify conditions that could bring HBBFT consensus close to its fault-tolerance limit. An epoch may end early in response to connectivity failures or to expand a reduced validator set when sufficient eligible candidates are available.
@@ -52,7 +66,7 @@ The Standby Bonus of **20 points per epoch** below is the initial value document
 
 | Adjustment | Condition and Timing | Score Change | Contract Reference |
 | --- | --- | --- | --- |
-| **Standby Bonus** | Available validators that are ready to participate but not selected for the current active set. Calculated at epoch end from the duration of availability since the last update. | **+20 points per epoch**, adjusted for the eligible duration; configurable through [governance](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g4-governance-parameters). | `ScoringFactor.StandByBonus` |
+| **Standby Bonus** | Available validators that are ready to participate but not selected for the current active set. Calculated at epoch end from the duration of availability since the last update. | **+20 points per epoch**, adjusted for the eligible duration; configurable through governance; see [Governance Parameters](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g4-governance-parameters). | `ScoringFactor.StandByBonus` |
 | **No Standby Penalty** | Validators marked unavailable when they should be on standby. Calculated at epoch end from the duration of unavailability since the last update. | **−15 points per epoch**, adjusted for the unavailable duration. | `ScoringFactor.NoStandByPenalty` |
 | **No Key Write Penalty** | Failure to submit the required key generation PARTs or ACKs. A fixed deduction applies independently of the elapsed time. | **−100 points**. | `ScoringFactor.NoKeyWritePenalty` |
 | **Temporary Disconnection Penalty** | Loss of connectivity. Calculated on reconnection from the duration of the disconnection. | Up to **−100 points per epoch**, proportional to the disconnected duration. | `ScoringFactor.BadPerformancePenalty` |
