@@ -1,3 +1,16 @@
+This section explains how DMD Diamond’s software components, validator-selection mechanism, and consensus protocol work together. It covers the network architecture, POSDAO-based selection, and HoneyBadgerBFT block creation, including security assumptions, finality, and block validation.
+
+**On this page**
+
+- [The Components of DMD Diamond v4 Blockchain](#e1-the-components-of-dmd-diamond-v4-blockchain)
+- [Node Selection Through POSDAO](#e2-node-selection-through-posdao)
+- [Consensus Mechanism](#e3-consensus-mechanism)
+  - [Lightweight Consensus Mechanism](#e31-lightweight-consensus-mechanism)
+  - [Honey Badger BFT Protocol](#e32-honey-badger-bft-protocol)
+    - [HBBFT Features to Guard Against Attacks](#e321-hbbft-features-to-guard-against-attacks)
+    - [Instant Block Finality](#e322-instant-block-finality)
+    - [Block Validation](#e323-block-validation)
+
 ## E.1 The Components of DMD Diamond v4 Blockchain
 
 DMD Diamond v4 combines an EVM-compatible execution environment, HoneyBadgerBFT (HBBFT) consensus, POSDAO-based validator selection, and on-chain governance. The [DMD client](https://github.com/DMDcoin/Diamond) is derived from OpenEthereum and adapted to support these mechanisms.
