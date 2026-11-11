@@ -1,4 +1,7 @@
 ## **S.1 Overview**
+
+> **Status: Planned roadmap feature — not yet implemented.** This section describes the proposed DMD Chatrooms functionality and its use cases. Phase 1 and Phase 2 are planned development stages, not currently available features. Open questions and example parameter values remain subject to implementation decisions.
+
 ### **Purpose and Philosophy**
 
 * **Goal**: To create an *on-chain communication tool* that **eliminates dependence on third-party services** for important discussions in a decentralized project, especially around **governance proposals**.
@@ -11,7 +14,7 @@
 
 ### **Privacy & Censorship Resistance**
 
-* **Not a privacy tool**: All messages are **publicly visible**, even if only selected users are allowed to write. This design avoids potential misuse (e.g., by terrorists) and promotes transparency.
+* **Not a privacy tool**: All messages are **publicly visible**, even if only selected users are allowed to write. Restricted posting does not make a room or its messages private.
 
 * **Censorship resistance** is a foundational value: Messages once written on-chain cannot be deleted, making it ideal for **permanent, immutable public records**.
 
@@ -22,19 +25,19 @@
 1. **Proposal-Linked Rooms**
 
    * Automatically created when a proposal is made.  
-   * Everyone can read, only validators can write.  
+   * Everyone can read; only eligible validator pool owners can write.  
    * Rooms are **linked to the proposal** and navigable from the proposal's UI page.
 
 2. **Validator-Only Chat**
 
    * A **general-purpose chat room** for validators to communicate outside of proposal contexts.  
-   * Writing restricted to validator pool owners; read access is open to all.
+   * Writing is restricted to eligible validator pool owners; read access is open to all.
 
 3. **Validator Blog**
 
    * Each validator may have a **public message board**.  
    * Used for sharing updates, decisions, or statements.  
-   * Writing restricted to the validator; could allow or disable replies.
+   * Writing is restricted to the eligible owner of the associated validator pool. Replies by other users remain an open question and are outside the confirmed Phase 1 scope.
 
 ---
 
@@ -42,7 +45,10 @@
 
 * **Access Control** Rules:
 
-  * **Minimum DMD balance** (e.g., 100 DMD) required to post (for phase 2, when everyone can write).  
+  * In Phase 1, posting is restricted to eligible validator pool owners. A validator blog permits posting only by the eligible owner of its associated pool. The signing address is the pool owner’s wallet address, not the validator node’s mining address.
+  * The smart contract must check the sender’s eligibility and the room’s posting rules for every message transaction. Disabling a frontend control is an additional usability measure, not the enforcement mechanism.
+
+  * **Minimum DMD balance** (e.g., 100 DMD, illustrative and not finalized) may be required to post in Phase 2 rooms that allow broader participation.  
   * Optional rules based on **account age** or **continuous DMD holding period** (open question).  
   * Consideration of **ERC20 token ownership** for access control (open question).  
   * **Social trust systems** (e.g., score) are considered for future phases.
@@ -72,8 +78,8 @@
 
 1. **User-Created Rooms**
 
-   * Any DMD user can create a room by **paying a creation fee** (e.g., 10 DMD).  
-   * Fee helps **prevent spam** and is **soft-burned** into **Reinsert pot**.
+   * DMD users who meet the room-creation requirements can create a room by **paying a creation fee** (e.g., 10 DMD, illustrative and not finalized).  
+   * Fee helps **prevent spam** and is **soft-burned** into **Reinsert Pot**.
 
 2. **Flexible Posting Rules**
 
@@ -116,13 +122,13 @@
 
 | Room Type | Writer Eligibility | Reader Eligibility | Creation Trigger |
 | :---- | :---- | :---- | :---- |
-| Proposal Room | Validator owners | Public | Proposal creation |
-| General Validator | Validator owners | Public | At deployment |
-| Validator Blog | Validator owner | Public | On validator registration |
+| Proposal Room | Eligible validator pool owners | Public | Proposal creation |
+| General Validator | Eligible validator pool owners | Public | At deployment |
+| Validator Blog | Eligible owner of the associated validator pool | Public | On validator registration |
 
-* Rooms are **immutable**: names and metadata cannot be changed.  
+* Room identifiers and names are **immutable**. Phase 2 posting rules may be updated by the room creator where supported by the contract; these access-control settings are separate from the immutable room identity.  
 * Messages are **permanent** (stored on-chain), cannot be edited or deleted.  
-* Validators must meet eligibility **at the time of posting**.
+* Validator pool owners must meet eligibility **at the time of posting**, as checked by the smart contract. Eligibility must be applied consistently across Phase 1 room types; the term does not by itself mean membership in the current active validator set.
 
 ---
 
@@ -150,13 +156,13 @@
 
 **Preconditions**
 
-* Any DMD holder has enough DMD to pay the proposal creation fee.
+* The proposer meets the DAO proposal-submission conditions, including the proposal phase and applicable fees, and has enough DMD for gas.
 
 **Flow**
 
 1. Any DMD holder submits a new proposal via Diamond UI.  
 2. Smart contract automatically creates a chatroom linked to the proposal ID.  
-3. Chatroom is initialized with rules: only validators can post, everyone can read.  
+3. Chatroom is initialized with rules: only eligible validator pool owners can post, everyone can read.  
 4. Room ID is attached to the proposal object and indexed.  
 5. Frontend displays a “Chat” tab in the proposal detail view.
 
@@ -174,34 +180,34 @@
 
 **Actors**
 
-* Validator  
+* Validator pool owner  
 * Smart contract  
 * Diamond UI frontend
 
 **Trigger**
 
-* Validator opens a proposal page and chooses to write a message.
+* The validator pool owner opens a proposal page and chooses to write a message.
 
 **Preconditions**
 
-* Validator address is active and recognized.  
-* Room exists and rules permit validator posting.
+* The connected wallet belongs to an eligible validator pool owner.  
+* The room exists and its rules permit posting by that pool owner.
 
 **Flow**
 
-1. Validator opens the proposal room in the UI.  
-2. Validator types and sends a message.  
+1. The validator pool owner opens the proposal room in the UI.  
+2. The validator pool owner types and sends a message.  
 3. Message is signed by wallet and pushed on-chain.  
-4. Smart contract stores message and emits *MessagePosted* event.  
+4. The smart contract checks the sender’s eligibility and room rules, then stores the message and emits a *MessagePosted* event if authorized.  
 5. Frontend refreshes message list.
 
 **Alternative Flow**
 
-* If frontend shows validator is ineligible (e.g., lost validator status), posting is disabled at UI level.
+* If the frontend identifies the pool owner as ineligible, it disables posting. The contract independently enforces eligibility even if the frontend state is outdated or the transaction is submitted directly.
 
 **Exception Flow**
 
-* Transaction fails (e.g., gas error) → Message not posted.
+* If the sender is ineligible, room rules prohibit posting, or the transaction fails (e.g., insufficient gas), the message is not stored.
 
 ***
 
@@ -242,34 +248,34 @@
 
 **Actors**
 
-* Validator  
+* Validator pool owner  
 * Any reader  
 * Smart contract  
 * Diamond UI frontend
 
 **Trigger**
 
-* Validator visits the general validator chat page (created on deployment for validators' communication).
+* The validator pool owner visits the general validator chat page (created on deployment for validators' communication).
 
 **Preconditions**
 
-* Validator is still in the validator registry.  
-* Room was deployed with correct validator-only rules.
+* The connected wallet belongs to an eligible validator pool owner.  
+* The room was deployed with the correct rules for eligible validator pool owners.
 
 **Flow**
 
-1. Validator opens general chatroom.  
-2. Validator types a message and submits it.  
+1. The validator pool owner opens general chatroom.  
+2. The validator pool owner types a message and submits it.  
 3. Message is signed and broadcast on-chain.  
-4. Message becomes visible to all users.
+4. The contract checks the sender’s eligibility and room rules before storing the message. Once confirmed, the message is publicly readable, subject to frontend display filtering.
 
 **Alternative Flow**
 
-* If validator is removed or unbonded, frontend disables their posting UI.
+* If the pool owner no longer meets posting eligibility, the frontend disables posting and the contract rejects any message transaction from that sender.
 
 **Exception Flow**
 
-* Posting fails due to low balance or expired validator status.
+* Posting fails if the sender is ineligible, room rules prohibit posting, or the wallet cannot cover gas.
 
 ***
 
@@ -277,25 +283,25 @@
 
 **Actors**
 
-* Validator  
+* Validator pool owner  
 * Smart contract  
 * Diamond UI frontend
 
 **Trigger**
 
-* Validator is registered in the system for the first time.
+* A validator pool is registered in the system for the first time.
 
 **Preconditions**
 
-* Validator is onboarded.  
-* Blog creation is tied to validator address.
+* The validator pool has been successfully registered.  
+* Blog creation is tied to the registered pool and its owner wallet address.
 
 **Flow**
 
 1. Upon registration, the system auto-generates a "blog" chatroom.  
-2. Posting rights are assigned to the validator wallet.  
-3. Validator sees the blog section on their page.  
-4. Any user can view posts; only validator can write.
+2. Posting rights are assigned to the associated pool owner’s wallet, subject to posting eligibility.  
+3. The validator pool owner sees the blog section on their page.  
+4. Any user can view posts; only the eligible owner of the associated pool can write.
 
 **Alternative Flow**
 
@@ -303,7 +309,7 @@
 
 **Exception Flow**
 
-* Blog room creation fails if validator is not properly onboarded or misconfigured.
+* The blog is not initialized if pool registration fails.
 
 ***
 
@@ -311,32 +317,33 @@
 
 **Actors**
 
-* Validator  
+* Validator pool owner  
+* Smart contract  
 * Diamond UI frontend
 
 **Trigger**
 
-* Validator wants to share a message with followers.
+* The validator pool owner wants to share a message with followers.
 
 **Preconditions**
 
 * Blog room already exists.  
-* Validator is eligible to post.
+* The connected wallet is the owner of the pool associated with the blog and is eligible to post.
 
 **Flow**
 
-1. Validator opens their blog page.  
-2. Validator writes and posts a message.  
-3. Message is posted to chain.  
+1. The validator pool owner opens their blog page.  
+2. The validator pool owner writes and posts a message.  
+3. The contract verifies that the sender owns the associated pool and meets posting eligibility, then stores the message on-chain.  
 4. Public sees the message on the blog page.
 
 **Alternative Flow**
 
-* Room could be configured to disallow replies or discussion (open question if we need replies at validator blog).
+* Replies by other users remain an open question and are outside the confirmed Phase 1 scope. Phase 1 blog posting is limited to the eligible owner of the associated pool.
 
 **Exception Flow**
 
-* Posting fails if validator lacks DMD balance.
+* Posting fails if the sender is not the associated pool owner, is ineligible, or lacks DMD for gas.
 
 ***
 
@@ -369,11 +376,13 @@ Certain chat rooms must be hidden from display within the Diamond UI interface, 
 4. Messages from those rooms are not rendered anywhere in the interface.  
 5. Server maintainers may update the file in response to abuse reports, legal takedown requests, or policy violations.  
 6. Users cannot override or bypass this behavior on the hosted UI.  
-   **Flow (Locally Run Diamond UI)**  
+
+**Flow (Locally Run Diamond UI)**
+
 1. A local user runs their own Diamond UI instance.  
 2. The user may use the default *hidden\_rooms.json*, modify it, or delete it.  
 3. At runtime, the UI applies the same filtering logic: rooms in the list are hidden from view.  
-4. Messages from hidden rooms are suppressed, and only wallet addresses are shown where applicable.  
+4. Messages from hidden rooms are not rendered.  
 5. The user has the option to:  
    * Remove rooms from the list to re-enable them  
    * Clear the file entirely to show **all chatrooms**, bypassing any enforced filters.
@@ -385,7 +394,8 @@ Certain chat rooms must be hidden from display within the Diamond UI interface, 
 
 **Exception Flow**
 
-* If *hidden\_rooms.json* is missing or corrupted, the frontend logs a warning at startup: ‘Warning: Hidden room configuration not found. All rooms will be shown.’
+* **Hosted UI:** If the room-filter configuration is missing, corrupted, or cannot be loaded, the frontend logs the error and does not render chatroom content until a valid configuration is available. Direct room links must follow the same rule. An explicitly configured empty list is valid and is not a loading failure.
+* **Local UI:** The user may explicitly disable filtering. If filtering is enabled but its configuration cannot be loaded, the UI displays a warning and lets the local user choose whether to restore the configuration or continue without filtering.
 
 ***
 
@@ -434,7 +444,8 @@ Certain messages need to be hidden from display in the Diamond UI interface, eit
 
 **Exception Flow**
 
-* If hidden\_messages.json is missing or corrupted, the frontend logs a warning: ‘Warning: Hidden message configuration not found. All messages will be shown.’
+* **Hosted UI:** If the message-filter configuration is missing, corrupted, or cannot be loaded, the frontend logs the error and does not render chat messages until a valid configuration is available. It must not fall back to an unfiltered feed. An explicitly configured empty list is valid.
+* **Local UI:** The user may explicitly disable filtering. If filtering is enabled but its configuration cannot be loaded, the UI displays a warning and lets the local user choose whether to restore the configuration or continue without filtering.
 
 ***
 
@@ -451,7 +462,7 @@ Certain messages need to be hidden from display in the Diamond UI interface, eit
 
 **Preconditions**
 
-* User wallet holds minimum DMD (e.g., 100 DMD).  
+* The wallet meets the configured room-creation conditions, if any. A minimum balance of 100 DMD is an illustrative proposal, not a finalized parameter.  
 * Wallet signs and authorizes room creation.
 
 **Flow**
@@ -463,7 +474,7 @@ Certain messages need to be hidden from display in the Diamond UI interface, eit
 
 **Alternative Flow**
 
-* If rules are dynamic, the user may later update who can post.
+* Where the contract supports dynamic posting rules, the room creator may update them after creation. The room identifier and name remain unchanged.
 
 **Exception Flow**
 
