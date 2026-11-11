@@ -1,3 +1,11 @@
+This section introduces the DMD Diamond Association, team members, and honored contributors. The profiles describe their roles and contributions to the project, with links to professional profiles where available.
+
+**On this page**
+
+- [DMD Diamond Association](#dmd-diamond-association)
+- [Team Members](#team-members)
+- [Honored Members](#honored-members)
+
 ## **DMD Diamond Association**
 
 ### **Helmut Siedl — The Visionary \- Chairman**
@@ -9,7 +17,7 @@ Leading the vision and research on the mechanics and technology of the DMD Diamo
 
 ### **Dieter Biernat — The Web & Digital Expert \- Vice-Chairman**
 
-[LinkedIn](http://www.linkedin.com/in/perfectnet)
+[LinkedIn](https://www.linkedin.com/in/perfectnet)
 
 Responsible for DMD’s online presence, Dieter oversees the official website, digital communications, and online marketing. His focus is on ensuring that the DMD community and ecosystem are represented with clarity, consistency, and reach across platforms. 
 
@@ -26,7 +34,7 @@ Actively involved in the DMD Diamond Association, Lukas contributes to organizat
 ### **Artsiom Vasilevich — Lead Developer**
 
 [LinkedIn](https://www.linkedin.com/in/avasilevich/)
-[Github](https://github.com/axel-muller)
+[GitHub](https://github.com/axel-muller)
 
 Artsiom is the Lead Developer of DMD Diamond, bringing strong experience in smart contract architecture, protocol design, and decentralised applications. He leads the development of DMD’s on-chain systems, focusing on secure, scalable, and reliable blockchain infrastructure.
 
@@ -44,7 +52,7 @@ Krystsina oversees requirements engineering, documentation, and organisational p
 
 ### **Salman Shahzada — Full-Stack Web3 Developer**
 
-[LinkedIn](https://www.linkedin.com/in/salman-shahzada/) [Github](https://www.github.com/MSalman6) 
+[LinkedIn](https://www.linkedin.com/in/salman-shahzada/) [GitHub](https://github.com/MSalman6) 
 
 Salman is a versatile Web3 developer skilled across the entire stack — from designing and deploying smart contracts to building robust backends and intuitive frontends. He plays a key role in creating seamless user experiences while bridging DMD’s blockchain infrastructure with its web applications.
 
