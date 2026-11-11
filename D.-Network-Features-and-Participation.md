@@ -149,7 +149,7 @@ Epoch rewards are added to stake under the reward mechanism. Deposits, withdrawa
 
 The Diamond UI's **Unstake** action provides the applicable withdrawal flow. Eligibility and timing depend on the pool and stake state; not every adjustment takes effect at the next epoch.
 
-### D.6.2.1 Validator statuses
+#### D.6.2.1 Validator statuses
 
 <a id="from-the-contracts-side"></a>
 
@@ -178,7 +178,7 @@ The contracts track several related sets and conditions. These are not a second 
 
 A Standby pool does not earn DMD validation rewards for an epoch in which it is not active. Its Bonus Score can nevertheless increase while it remains available under the rules described in the [Bonus Score System](https://github.com/DMDcoin/whitepaper/wiki/N.-Network-Security-System#n2-bonus-score-system).
 
-### D.6.2.2 (Un)availability
+#### D.6.2.2 (Un)availability
 
 Availability records a validator's readiness to participate in consensus. A candidate can be available without being selected for the current active set.
 
@@ -196,7 +196,7 @@ The [Network Security System](https://github.com/DMDcoin/whitepaper/wiki/N.-Netw
 
 <a id="d623-electable-for-becoming-a-validator"></a>
 
-### D.6.2.3 Validator Eligibility and Selection
+#### D.6.2.3 Validator Eligibility and Selection
 
 <a id="1-eligibility-requirements"></a>
 
@@ -236,7 +236,7 @@ Delegation contributes to the pool's total stake and selection weight. Delegator
 
 Reward distribution is separate from selection. Once a pool qualifies for rewards, its allocation follows the rules described in [Validator Reward](#d625-validator-reward). Delegators receive their share of the stake-proportional allocation; they do not receive a guaranteed reward merely because their pool is eligible for selection. Validators must maintain availability and complete their required duties.
 
-### D.6.2.4 Abandoned validator handling
+#### D.6.2.4 Abandoned validator handling
 
 A validator pool is treated as abandoned when 10 years have elapsed since its last recorded availability, as determined by the contract's abandonment rules. This criterion is independent of when the validator was last selected for the active set. Remaining available while not being selected is not, by itself, abandonment.
 
@@ -244,7 +244,7 @@ The abandonment mechanism covers both the owner's stake and delegated DMD in the
 
 The Diamond UI provides an action to trigger the transfer of abandoned funds and an indicator for pools already marked as abandoned. This is a protocol mechanism for abandoned validator stakes, not a general recovery service for lost wallet keys. The [Coin Economy](https://github.com/DMDcoin/whitepaper/wiki/F.-Coin-Economy) explains the roles of the receiving pots.
 
-### D.6.2.5 Validator reward
+#### D.6.2.5 Validator reward
 
 Epoch rewards are funded by the Delta Pot and Reinsert Pot. A configurable share is allocated to the Governance Pot, and eligible active pools receive their validator allocation. A pool must meet the reward conditions; being registered or selected does not make the reward unconditional.
 
