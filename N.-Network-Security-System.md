@@ -26,9 +26,9 @@ Reports include a block number and block hash to identify the chain state to whi
 
 ### N.1.2 Early Epoch Termination
 
-A validator is considered faulty when it has been reported as faulty by **2/3 + 1 of the validators not already flagged**. The **Early Epoch End Trigger (t)** is the threshold number of faulty validators above which a decision on early epoch termination is made.
+A validator is considered faulty when it has been reported as faulty by **2/3 + 1 of the validators not already flagged**. The **Early Epoch End Trigger (t)** is the threshold number of faulty validators that triggers early epoch termination when reached.
 
-**HBBFT fault tolerance (f)** is the maximum number of faulty participants tolerated for a validator set of size **N**, subject to **N > 3f**. The **Early Epoch End Trigger (t)** provides a margin below that limit using **Early Stop Tolerance (S) = 2**. The relationship is **t = f − S**. The trigger values for each validator set size are listed below.
+**HBBFT fault tolerance (f)** is the maximum number of faulty participants tolerated for a validator set of size **N**, subject to **N > 3f**. The **Early Epoch End Trigger (t)** provides a margin below that limit using **Early Stop Tolerance (S) = 2**. The relationship is **t = max(0, f − S)**: if **f − S ≤ 0**, the threshold is **t = 0**. A zero threshold triggers early epoch termination even when no validators have been classified as faulty. This applies to the validator sets with fewer than 10 validators listed in the table below.
 
 | Validator Set Size (N) | HBBFT Fault Tolerance (f) | Early Epoch End Trigger (t) |
 | --- | --- | --- |
