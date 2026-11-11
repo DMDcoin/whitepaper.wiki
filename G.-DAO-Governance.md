@@ -1,3 +1,13 @@
+This section explains how governance decisions are proposed, voted on, and carried out in DMD Diamond. It covers participation, proposal types, voting weight and approval thresholds, configurable parameters, and the proposal lifecycle and fees.
+
+**On this page**
+
+- [Governance Model and Participation](#g1-governance-model-and-participation)
+- [Proposal Types](#g2-proposal-types)
+- [Voting Weight and Approval Thresholds](#g3-voting-weight-and-approval-thresholds)
+- [Governance Parameters](#g4-governance-parameters)
+- [Proposal Lifecycle and Fees](#g5-proposal-lifecycle-and-fees)
+
 <a id="dao"></a>
 <a id="g1-general-information"></a>
 <a id="g11-system-overview"></a>
