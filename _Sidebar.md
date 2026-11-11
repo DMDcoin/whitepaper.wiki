@@ -1,4 +1,4 @@
-[Home](https://github.com/DMDcoin/whitepaper/wiki/A.-Home) · [Table of Contents](https://github.com/DMDcoin/whitepaper/wiki/A.-Home#wiki-table-of-contents)
+[Home](https://github.com/DMDcoin/whitepaper/wiki/A.-Home) · [Table of Contents](https://github.com/DMDcoin/whitepaper/wiki/A.-Home#a7-wiki-table-of-contents)
 
 ### Whitepaper
 
