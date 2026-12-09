@@ -87,15 +87,17 @@ If the validity window elapses without the required activity, the name expires a
 
 ## R.6 Moderation and Display Filtering
 
+A name can reach the hosted Diamond UI’s blocklist through a report to the moderation team or a DAO vote. In either case, the hosted UI deactivates the name if it is active and displays the wallet address in its place. While the name is on the blocklist, its owner cannot activate it through the hosted UI. The owner retains the name NFT, and the name and its history remain on the blockchain.
+
 ### R.6.1 Reports and Hosted UI Filtering
 
-Users can report an inappropriate name to the moderation team through Diamond UI. A report requests review; submitting it does not immediately hide the name or change ownership.
+Select **Report Username** in Diamond UI to send an email to the community moderator for review by the moderation team. If the team upholds the report, it adds the name to the hosted UI’s blocklist. Filing the report alone leaves the name’s status unchanged.
 
-The hosted Diamond UI can hide names through its server-side filtering list and display the associated wallet address instead. This display-level filtering is distinct from DAO-governed blacklisting. Locally hosted UI installations can manage their own display-filtering preferences.
+Locally hosted UI installations can manage their own display-filtering preferences.
 
 ### R.6.2 DAO-Governed Blacklisting
 
-DAO Names Moderation proposals allow the community to decide on name blacklisting. Approved and executed moderation actions add the name to a blacklist that prevents its creation; the hosted UI hides blacklisted names.
+A community member can submit a **Usernames Moderation** proposal to block a name. The community votes under the applicable DAO rules. Once an approved proposal is executed, the name is added to the same hosted UI blocklist. A rejected proposal leaves the name’s status unchanged.
 
 See [Voting Weight and Approval Thresholds](https://github.com/DMDcoin/whitepaper/wiki/G.-DAO-Governance#g3-voting-weight-and-approval-thresholds) for the applicable voting thresholds and [DAO Proposal and Voting Guide](https://github.com/DMDcoin/whitepaper/wiki/Q.-DAO-Proposal-and-Voting-Guide) for submission, voting, finalization, and execution.
 
@@ -129,4 +131,4 @@ A synchronization interval of approximately 15 minutes has been proposed. This i
 
 When a name changes ownership, its existing website and email forwarding settings are automatically cleared on-chain. The synchronization service removes the corresponding provider configuration, subject to synchronization delays and DNS caching. The new owner can configure fresh settings.
 
-Names on the server-side hidden or blocked list are not published to DNS. If a previously published name is subsequently blocked, its existing DNS records are removed through synchronization. This filtering remains separate from DAO-governed name blacklisting.
+Names on the server-side hidden or blocked list are not published to DNS. If a previously published name is subsequently blocked, its existing DNS records are removed through synchronization. See [Moderation and Display Filtering](#r6-moderation-and-display-filtering) for the two ways a name can reach the blocklist.
